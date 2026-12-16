@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "Monster_Master_Backtest_v15.csv (2026-27 Season)",
-    "updated_utc": "2026-12-16T16:50:41Z",
+    "updated_utc": "2026-12-16T17:50:34Z",
     "leagues": [
       "E0_2026",
       "E1_2026",
@@ -23,76 +23,32 @@
       "league": "G1_2026",
       "games": [
         {
-          "id": "csv_G1_2026_2026-08-22_AEK_Iraklis",
-          "date": "2026-08-22",
-          "opp": "Iraklis",
-          "is_home": true,
-          "hts": 2,
-          "htc": 0,
-          "fts": 4,
-          "ftc": 0,
-          "own_odds": 1.17,
-          "cor_ft": 5
-        },
-        {
-          "id": "csv_G1_2026_2026-08-30_Kifisia_AEK",
-          "date": "2026-08-30",
-          "opp": "Kifisia",
-          "is_home": false,
-          "hts": 0,
-          "htc": 0,
-          "fts": 1,
-          "ftc": 1,
-          "own_odds": 1.33,
-          "cor_ft": 2
-        },
-        {
-          "id": "csv_G1_2026_2026-09-05_AEK_Aris",
-          "date": "2026-09-05",
-          "opp": "Aris",
-          "is_home": true,
-          "hts": 1,
-          "htc": 0,
-          "fts": 5,
-          "ftc": 0,
-          "own_odds": 1.35,
-          "cor_ft": 2
-        },
-        {
-          "id": "csv_G1_2026_2026-09-13_Asteras_Tripolis_AEK",
-          "date": "2026-09-13",
-          "opp": "Asteras Tripolis",
+          "id": "espn_sched_401915406",
+          "date": "2026-10-14",
+          "kickoff_utc": "2026-10-14T19:00Z",
+          "comp": "uefa.champions",
+          "opp": "Shakhtar Donetsk",
           "is_home": false,
           "hts": 1,
           "htc": 1,
           "fts": 1,
-          "ftc": 1,
-          "own_odds": 1.37,
-          "cor_ft": 5
+          "ftc": 3,
+          "own_odds": 0.0,
+          "cor_ft": 0
         },
         {
-          "id": "csv_G1_2026_2026-09-20_Volos_NFC_AEK",
-          "date": "2026-09-20",
-          "opp": "Volos NFC",
+          "id": "espn_sched_401915401",
+          "date": "2026-10-20",
+          "kickoff_utc": "2026-10-20T19:00Z",
+          "comp": "uefa.champions",
+          "opp": "Manchester City",
           "is_home": false,
           "hts": 0,
-          "htc": 0,
-          "fts": 2,
-          "ftc": 1,
-          "own_odds": 1.33,
-          "cor_ft": 5
-        },
-        {
-          "id": "csv_G1_2026_2026-10-10_AEK_OFI_Crete",
-          "date": "2026-10-10",
-          "opp": "OFI Crete",
-          "is_home": true,
-          "hts": 1,
-          "htc": 0,
-          "fts": 3,
-          "ftc": 0,
-          "own_odds": 1.19,
-          "cor_ft": 9
+          "htc": 2,
+          "fts": 1,
+          "ftc": 5,
+          "own_odds": 0.0,
+          "cor_ft": 0
         },
         {
           "id": "csv_G1_2026_2026-10-24_AEK_Panetolikos",
@@ -104,7 +60,9 @@
           "fts": 5,
           "ftc": 0,
           "own_odds": 1.1,
-          "cor_ft": 9
+          "cor_ft": 9,
+          "kickoff_utc": "2026-10-24T00:00:00Z",
+          "comp": "gre.1"
         },
         {
           "id": "csv_G1_2026_2026-11-01_Panathinaikos_AEK",
@@ -116,7 +74,23 @@
           "fts": 0,
           "ftc": 2,
           "own_odds": 3.1,
-          "cor_ft": 6
+          "cor_ft": 6,
+          "kickoff_utc": "2026-11-01T00:00:00Z",
+          "comp": "gre.1"
+        },
+        {
+          "id": "espn_sched_401915383",
+          "date": "2026-11-04",
+          "kickoff_utc": "2026-11-04T17:45Z",
+          "comp": "uefa.champions",
+          "opp": "Real Madrid",
+          "is_home": true,
+          "hts": 1,
+          "htc": 1,
+          "fts": 2,
+          "ftc": 3,
+          "own_odds": 0.0,
+          "cor_ft": 0
         },
         {
           "id": "csv_G1_2026_2026-11-08_AEK_Levadeiakos",
@@ -128,7 +102,22 @@
           "fts": 2,
           "ftc": 1,
           "own_odds": 1.17,
-          "cor_ft": 10
+          "cor_ft": 10,
+          "kickoff_utc": "2026-11-08T00:00:00Z"
+        },
+        {
+          "id": "espn_sched_401896733",
+          "date": "2026-11-08",
+          "kickoff_utc": "2026-11-08T15:00Z",
+          "comp": "gre.1",
+          "opp": "Levadiakos",
+          "is_home": true,
+          "hts": 0,
+          "htc": 1,
+          "fts": 2,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
         },
         {
           "id": "csv_G1_2026_2026-11-21_Kalamata_AEK",
@@ -140,9 +129,68 @@
           "fts": 1,
           "ftc": 0,
           "own_odds": 1.35,
-          "cor_ft": 8
+          "cor_ft": 8,
+          "kickoff_utc": "2026-11-21T00:00:00Z",
+          "comp": "gre.1"
+        },
+        {
+          "id": "espn_sched_401915296",
+          "date": "2026-11-24",
+          "kickoff_utc": "2026-11-24T20:00Z",
+          "comp": "uefa.champions",
+          "opp": "Como",
+          "is_home": false,
+          "hts": 0,
+          "htc": 0,
+          "fts": 0,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401896721",
+          "date": "2026-11-29",
+          "kickoff_utc": "2026-11-29T19:00Z",
+          "comp": "gre.1",
+          "opp": "PAOK",
+          "is_home": true,
+          "hts": 1,
+          "htc": 0,
+          "fts": 3,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401915289",
+          "date": "2026-12-08",
+          "kickoff_utc": "2026-12-08T20:00Z",
+          "comp": "uefa.champions",
+          "opp": "Galatasaray",
+          "is_home": true,
+          "hts": 1,
+          "htc": 1,
+          "fts": 3,
+          "ftc": 3,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401896713",
+          "date": "2026-12-13",
+          "kickoff_utc": "2026-12-13T17:00Z",
+          "comp": "gre.1",
+          "opp": "Volos NFC",
+          "is_home": true,
+          "hts": 2,
+          "htc": 0,
+          "fts": 4,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
         }
-      ]
+      ],
+      "last_espn_sync_utc": "2026-12-16T17:50:34Z"
     },
     "AZ Alkmaar": {
       "league": "N1_2026",
@@ -2523,42 +2571,6 @@
       "league": "G1_2026",
       "games": [
         {
-          "id": "csv_G1_2026_2026-08-22_Olympiakos_Atromitos",
-          "date": "2026-08-22",
-          "opp": "Olympiakos",
-          "is_home": false,
-          "hts": 0,
-          "htc": 0,
-          "fts": 0,
-          "ftc": 1,
-          "own_odds": 12.0,
-          "cor_ft": 4
-        },
-        {
-          "id": "csv_G1_2026_2026-08-30_Atromitos_PAOK",
-          "date": "2026-08-30",
-          "opp": "PAOK",
-          "is_home": true,
-          "hts": 1,
-          "htc": 1,
-          "fts": 1,
-          "ftc": 2,
-          "own_odds": 5.0,
-          "cor_ft": 2
-        },
-        {
-          "id": "csv_G1_2026_2026-09-06_Atromitos_Kalamata",
-          "date": "2026-09-06",
-          "opp": "Kalamata",
-          "is_home": true,
-          "hts": 1,
-          "htc": 0,
-          "fts": 1,
-          "ftc": 1,
-          "own_odds": 1.81,
-          "cor_ft": 8
-        },
-        {
           "id": "csv_G1_2026_2026-09-12_Iraklis_Atromitos",
           "date": "2026-09-12",
           "opp": "Iraklis",
@@ -2568,7 +2580,9 @@
           "fts": 1,
           "ftc": 1,
           "own_odds": 2.4,
-          "cor_ft": 0
+          "cor_ft": 0,
+          "kickoff_utc": "2026-09-12T00:00:00Z",
+          "comp": "gre.1"
         },
         {
           "id": "csv_G1_2026_2026-09-19_Atromitos_Kifisia",
@@ -2580,7 +2594,9 @@
           "fts": 1,
           "ftc": 2,
           "own_odds": 1.96,
-          "cor_ft": 3
+          "cor_ft": 3,
+          "kickoff_utc": "2026-09-19T00:00:00Z",
+          "comp": "gre.1"
         },
         {
           "id": "csv_G1_2026_2026-10-10_Asteras_Tripolis_Atromitos",
@@ -2592,7 +2608,22 @@
           "fts": 1,
           "ftc": 2,
           "own_odds": 3.0,
-          "cor_ft": 6
+          "cor_ft": 6,
+          "kickoff_utc": "2026-10-10T00:00:00Z"
+        },
+        {
+          "id": "espn_sched_401896753",
+          "date": "2026-10-10",
+          "kickoff_utc": "2026-10-10T16:30Z",
+          "comp": "gre.1",
+          "opp": "Asteras Tripoli",
+          "is_home": false,
+          "hts": 1,
+          "htc": 2,
+          "fts": 1,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
         },
         {
           "id": "csv_G1_2026_2026-10-25_Aris_Atromitos",
@@ -2604,7 +2635,9 @@
           "fts": 1,
           "ftc": 3,
           "own_odds": 5.25,
-          "cor_ft": 1
+          "cor_ft": 1,
+          "kickoff_utc": "2026-10-25T00:00:00Z",
+          "comp": "gre.1"
         },
         {
           "id": "csv_G1_2026_2026-11-02_Atromitos_Volos_NFC",
@@ -2616,7 +2649,9 @@
           "fts": 3,
           "ftc": 0,
           "own_odds": 1.81,
-          "cor_ft": 1
+          "cor_ft": 1,
+          "kickoff_utc": "2026-11-02T00:00:00Z",
+          "comp": "gre.1"
         },
         {
           "id": "csv_G1_2026_2026-11-08_OFI_Crete_Atromitos",
@@ -2628,7 +2663,9 @@
           "fts": 0,
           "ftc": 0,
           "own_odds": 3.5,
-          "cor_ft": 5
+          "cor_ft": 5,
+          "kickoff_utc": "2026-11-08T00:00:00Z",
+          "comp": "gre.1"
         },
         {
           "id": "csv_G1_2026_2026-11-22_Levadeiakos_Atromitos",
@@ -2640,9 +2677,67 @@
           "fts": 1,
           "ftc": 1,
           "own_odds": 2.87,
-          "cor_ft": 1
+          "cor_ft": 1,
+          "kickoff_utc": "2026-11-22T00:00:00Z"
+        },
+        {
+          "id": "espn_sched_401896727",
+          "date": "2026-11-22",
+          "kickoff_utc": "2026-11-22T14:00Z",
+          "comp": "gre.1",
+          "opp": "Levadiakos",
+          "is_home": false,
+          "hts": 0,
+          "htc": 1,
+          "fts": 1,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401896719",
+          "date": "2026-11-29",
+          "kickoff_utc": "2026-11-29T15:00Z",
+          "comp": "gre.1",
+          "opp": "Panathinaikos",
+          "is_home": true,
+          "hts": 0,
+          "htc": 1,
+          "fts": 0,
+          "ftc": 4,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401896715",
+          "date": "2026-12-07",
+          "kickoff_utc": "2026-12-07T17:00Z",
+          "comp": "gre.1",
+          "opp": "Panetolikos",
+          "is_home": false,
+          "hts": 1,
+          "htc": 2,
+          "fts": 1,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401896712",
+          "date": "2026-12-13",
+          "kickoff_utc": "2026-12-13T15:00Z",
+          "comp": "gre.1",
+          "opp": "Olympiacos",
+          "is_home": true,
+          "hts": 1,
+          "htc": 1,
+          "fts": 1,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
         }
-      ]
+      ],
+      "last_espn_sync_utc": "2026-12-16T17:50:34Z"
     },
     "Augsburg": {
       "league": "D1_2026",
