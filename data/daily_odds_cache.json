@@ -32,6 +32,22 @@
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       }
+    },
+    "COL": {
+      "atletico bucaramanga__independiente santa fe": {
+        "event_id": "401940757",
+        "home_team": "Atlético Bucaramanga",
+        "away_team": "Independiente Santa Fe",
+        "oh": 2.2,
+        "od": 3.15,
+        "oa": 3.25,
+        "opening_oh": 2.2,
+        "opening_oa": 3.25,
+        "commence_time": "2026-12-17T00:30Z",
+        "captured_utc": "2026-12-16T19:35:28Z",
+        "source": "espn_closing_prematch",
+        "is_prematch_locked": true
+      }
     }
   },
   "fetched_leagues_today": []
