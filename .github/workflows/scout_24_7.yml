@@ -1,0 +1,74 @@
+name: HEAD COACH 24/7 Full-Tracker Scout (v4.2 Zero-API)
+
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Run mode (test = ping, demo = sample HT & FT cards, scout = live scan, stats = full Win-Rate report, sync = sync finished games)'
+        required: true
+        default: 'test'
+        type: choice
+        options:
+          - test
+          - demo
+          - scout
+          - stats
+          - sync
+
+permissions:
+  contents: write
+
+concurrency:
+  group: head-coach-scout-v42-state
+  cancel-in-progress: false
+
+jobs:
+  scout-24-7:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Dependencies
+        run: pip install -r requirements.txt
+
+      - name: Ensure Data Files Exist
+        run: |
+          mkdir -p data
+          [ -f data/daily_odds_cache.json ] || echo '{"date": "", "leagues": {}, "fetched_leagues_today": []}' > data/daily_odds_cache.json
+          [ -f data/pending_matches.json ] || echo '{"pending": {}}' > data/pending_matches.json
+          [ -f data/sent_alerts.json ] || echo '{"sent": {}}' > data/sent_alerts.json
+          [ -f data/settled_history.json ] || echo '{"settled": []}' > data/settled_history.json
+          [ -f data/live_backtest_dataset.csv ] || echo 'EventID,DateUTC,KickoffUTC,League,Home,Away,HT,FT,G2H,O05_Result,O15_Result,OddsH,OddsA,InvSum,EntryLight,HasOverConfirm,SH_Tier,DG_Rules,O15_Diamond,GR_Tier,GRT_Rules,G_Reasons,Red_Shields,AlertedHT,Shots1H,SOT1H,Corners1H,Red1H,Home7G_Range,Away7G_Range,Home7G,Away7G' > data/live_backtest_dataset.csv
+
+      - name: Run Automated Safety & Integrity Tests
+        run: python -m unittest test_agent.py
+
+      - name: Run HEAD COACH v4.2 Autonomous Scout (Zero-API)
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          ALERT_LEVEL: ${{ vars.ALERT_LEVEL || 'all' }}
+          FT_NOTIFY_LEVEL: ${{ vars.FT_NOTIFY_LEVEL || 'all_confirmed' }}
+        run: |
+          MODE="${{ github.event.inputs.mode || 'scout' }}"
+          echo "Running scout_agent.py --mode $MODE"
+          python scout_agent.py --mode "$MODE"
+
+      - name: Persist Chronological CSV, Win Rates & Fresh 7G Cache
+        run: |
+          git config user.name "HEAD COACH Scout Bot"
+          git config user.email "bot@headcoach.local"
+          git add data/daily_odds_cache.json data/pending_matches.json data/settled_history.json data/live_backtest_dataset.csv data/sent_alerts.json data/team_history_7g.json
+          if ! git diff --cached --quiet; then
+            git commit -m "data: live v4.2 scout, FT multi-light settlement & sorted CSV"
+            git pull --rebase --autostash || true
+            git push
+          fi
