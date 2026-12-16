@@ -12,7 +12,7 @@
         "opening_oh": 7.0,
         "opening_oa": 1.41,
         "commence_time": "2026-12-16T17:00Z",
-        "captured_utc": "2026-12-16T14:53:15Z",
+        "captured_utc": "2026-12-16T15:01:02Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       }
@@ -23,12 +23,12 @@
         "home_team": "Al Fayha",
         "away_team": "Al Nassr",
         "oh": 8.5,
-        "od": 6.0,
-        "oa": 1.29,
+        "od": 6.5,
+        "oa": 1.27,
         "opening_oh": 8.5,
         "opening_oa": 1.29,
         "commence_time": "2026-12-16T16:00Z",
-        "captured_utc": "2026-12-16T14:53:15Z",
+        "captured_utc": "2026-12-16T15:01:02Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       }
