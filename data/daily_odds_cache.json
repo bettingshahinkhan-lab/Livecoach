@@ -6,13 +6,13 @@
         "event_id": "401896749",
         "home_team": "Atromitos",
         "away_team": "AEK Athens",
-        "oh": 7.5,
-        "od": 4.9,
-        "oa": 1.39,
+        "oh": 7.0,
+        "od": 4.8,
+        "oa": 1.42,
         "opening_oh": 7.0,
         "opening_oa": 1.41,
         "commence_time": "2026-12-16T17:00Z",
-        "captured_utc": "2026-12-16T16:19:42Z",
+        "captured_utc": "2026-12-16T16:42:31Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       }
