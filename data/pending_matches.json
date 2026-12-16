@@ -1,1 +1,48 @@
-{"pending": {}}
+{
+  "pending": {
+    "KSA_401900852": {
+      "event_id": "401900852",
+      "league_code": "KSA",
+      "league_name_fa": "لیگ حرفه‌ای عربستان",
+      "espn_slug": "ksa.1",
+      "date_utc": "2026-12-16",
+      "kickoff_utc": "2026-12-16T16:00Z",
+      "evaluated_utc": "2026-12-16T16:50:41Z",
+      "home_name": "Al Fayha",
+      "away_name": "Al Nassr",
+      "lh": 1,
+      "la": 2,
+      "oh": 9.0,
+      "oa": 1.26,
+      "inv_sum": 0.905,
+      "odds_source": "espn_closing_prematch",
+      "signal_grade": "GOLD",
+      "has_over_confirm": true,
+      "is_titanium": false,
+      "is_dual_green": false,
+      "is_red_shield": false,
+      "sh_tier": "GOLD",
+      "dg_rules": [],
+      "o15_diamond": false,
+      "gr_tier": "ENTRY",
+      "grt_rules": [],
+      "g_reasons": [
+        "G4"
+      ],
+      "red_shields": [],
+      "was_alerted": true,
+      "shots_h": 4,
+      "shots_a": 4,
+      "sot_h": 1,
+      "sot_a": 2,
+      "corners_h": 1,
+      "corners_a": 9,
+      "red_h": 0,
+      "red_a": 0,
+      "home_7g_range": "2026-10-15..2026-12-10 (7G)",
+      "away_7g_range": "2026-11-02..2026-12-12 (7G)",
+      "home_7g": "1111 0131 0002 1141 1122 1123 0002",
+      "away_7g": "0121 0031 0010 1010 1121 1113 3162"
+    }
+  }
+}
