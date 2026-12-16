@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "Monster_Master_Backtest_v15.csv (2026-27 Season)",
-    "updated_utc": "2026-12-16T18:45:38Z",
+    "updated_utc": "2026-12-16T18:55:24Z",
     "leagues": [
       "E0_2026",
       "E1_2026",
@@ -22,20 +22,6 @@
     "AEK": {
       "league": "G1_2026",
       "games": [
-        {
-          "id": "espn_sched_401915406",
-          "date": "2026-10-14",
-          "kickoff_utc": "2026-10-14T19:00Z",
-          "comp": "uefa.champions",
-          "opp": "Shakhtar Donetsk",
-          "is_home": false,
-          "hts": 1,
-          "htc": 1,
-          "fts": 1,
-          "ftc": 3,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
         {
           "id": "espn_sched_401915401",
           "date": "2026-10-20",
@@ -187,6 +173,20 @@
           "fts": 4,
           "ftc": 0,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_G1_401896749",
+          "date": "2026-12-16",
+          "kickoff_utc": "2026-12-16T17:00Z",
+          "comp": "G1",
+          "opp": "Atromitos",
+          "is_home": false,
+          "hts": 0,
+          "htc": 0,
+          "fts": 3,
+          "ftc": 0,
+          "own_odds": 1.43,
           "cor_ft": 0
         }
       ],
@@ -2571,20 +2571,6 @@
       "league": "G1_2026",
       "games": [
         {
-          "id": "csv_G1_2026_2026-09-12_Iraklis_Atromitos",
-          "date": "2026-09-12",
-          "opp": "Iraklis",
-          "is_home": false,
-          "hts": 1,
-          "htc": 0,
-          "fts": 1,
-          "ftc": 1,
-          "own_odds": 2.4,
-          "cor_ft": 0,
-          "kickoff_utc": "2026-09-12T00:00:00Z",
-          "comp": "gre.1"
-        },
-        {
           "id": "csv_G1_2026_2026-09-19_Atromitos_Kifisia",
           "date": "2026-09-19",
           "opp": "Kifisia",
@@ -2734,6 +2720,20 @@
           "fts": 1,
           "ftc": 2,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_G1_401896749",
+          "date": "2026-12-16",
+          "kickoff_utc": "2026-12-16T17:00Z",
+          "comp": "G1",
+          "opp": "AEK",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 0,
+          "ftc": 3,
+          "own_odds": 7.0,
           "cor_ft": 0
         }
       ],
