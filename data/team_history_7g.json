@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "Monster_Master_Backtest_v15.csv (2026-27 Season)",
-    "updated_utc": "2026-12-17T20:50:49Z",
+    "updated_utc": "2026-12-17T20:55:29Z",
     "leagues": [
       "E0_2026",
       "E1_2026",
@@ -16,7 +16,7 @@
       "SC0_2026",
       "G1_2026"
     ],
-    "teams_count": 248
+    "teams_count": 253
   },
   "teams": {
     "AEK": {
@@ -2409,7 +2409,7 @@
           "cor_ft": 0
         }
       ],
-      "last_espn_sync_utc": "2026-12-17T20:50:49Z"
+      "last_espn_sync_utc": "2026-12-17T20:55:29Z"
     },
     "Ath Bilbao": {
       "league": "SP1_2026",
@@ -9884,100 +9884,32 @@
       "league": "D1_2026",
       "games": [
         {
-          "id": "csv_D1_2026_2026-08-30_Freiburg_Werder_Bremen",
-          "date": "2026-08-30",
-          "opp": "Werder Bremen",
-          "is_home": true,
-          "hts": 2,
-          "htc": 0,
-          "fts": 4,
-          "ftc": 1,
-          "own_odds": 1.91,
-          "cor_ft": 6
-        },
-        {
-          "id": "csv_D1_2026_2026-09-05_Paderborn_Freiburg",
-          "date": "2026-09-05",
-          "opp": "Paderborn",
-          "is_home": false,
-          "hts": 1,
-          "htc": 0,
-          "fts": 1,
-          "ftc": 0,
-          "own_odds": 1.95,
-          "cor_ft": 4
-        },
-        {
-          "id": "csv_D1_2026_2026-09-12_Freiburg_M'gladbach",
-          "date": "2026-09-12",
-          "opp": "M'gladbach",
-          "is_home": true,
-          "hts": 2,
-          "htc": 0,
-          "fts": 5,
-          "ftc": 0,
-          "own_odds": 1.67,
-          "cor_ft": 6
-        },
-        {
-          "id": "csv_D1_2026_2026-09-19_Ein_Frankfurt_Freiburg",
-          "date": "2026-09-19",
-          "opp": "Ein Frankfurt",
-          "is_home": false,
-          "hts": 1,
-          "htc": 2,
-          "fts": 2,
-          "ftc": 2,
-          "own_odds": 2.63,
-          "cor_ft": 5
-        },
-        {
-          "id": "csv_D1_2026_2026-10-11_Freiburg_Schalke_04",
-          "date": "2026-10-11",
-          "opp": "Schalke 04",
-          "is_home": true,
-          "hts": 1,
-          "htc": 1,
-          "fts": 2,
-          "ftc": 1,
-          "own_odds": 1.65,
-          "cor_ft": 7
-        },
-        {
-          "id": "csv_D1_2026_2026-10-18_Leverkusen_Freiburg",
-          "date": "2026-10-18",
-          "opp": "Leverkusen",
-          "is_home": false,
-          "hts": 1,
-          "htc": 1,
-          "fts": 1,
-          "ftc": 2,
-          "own_odds": 4.2,
-          "cor_ft": 3
-        },
-        {
-          "id": "csv_D1_2026_2026-10-25_Freiburg_Bayern_Munich",
-          "date": "2026-10-25",
-          "opp": "Bayern Munich",
-          "is_home": true,
-          "hts": 0,
-          "htc": 2,
-          "fts": 1,
-          "ftc": 3,
-          "own_odds": 6.5,
-          "cor_ft": 5
-        },
-        {
-          "id": "csv_D1_2026_2026-10-31_Augsburg_Freiburg",
+          "id": "espn_sched_401884751",
           "date": "2026-10-31",
-          "opp": "Augsburg",
+          "kickoff_utc": "2026-10-31T14:30Z",
+          "comp": "ger.1",
+          "opp": "FC Augsburg",
           "is_home": false,
           "hts": 0,
           "htc": 1,
           "fts": 2,
           "ftc": 1,
-          "own_odds": 2.15,
-          "cor_ft": 2
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401915825",
+          "date": "2026-11-05",
+          "kickoff_utc": "2026-11-05T17:45Z",
+          "comp": "uefa.europa.conf",
+          "opp": "Trabzonspor",
+          "is_home": false,
+          "hts": 1,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
         },
         {
           "id": "csv_D1_2026_2026-11-08_Freiburg_Union_Berlin",
@@ -9989,7 +9921,22 @@
           "fts": 2,
           "ftc": 0,
           "own_odds": 1.48,
-          "cor_ft": 5
+          "cor_ft": 5,
+          "kickoff_utc": "2026-11-08T00:00:00Z"
+        },
+        {
+          "id": "espn_sched_401884741",
+          "date": "2026-11-08",
+          "kickoff_utc": "2026-11-08T16:30Z",
+          "comp": "ger.1",
+          "opp": "1. FC Union Berlin",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 2,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
         },
         {
           "id": "csv_D1_2026_2026-11-21_Elversberg_Freiburg",
@@ -10001,9 +9948,109 @@
           "fts": 1,
           "ftc": 0,
           "own_odds": 1.95,
-          "cor_ft": 3
+          "cor_ft": 3,
+          "kickoff_utc": "2026-11-21T00:00:00Z"
+        },
+        {
+          "id": "espn_sched_401884728",
+          "date": "2026-11-21",
+          "kickoff_utc": "2026-11-21T14:30Z",
+          "comp": "ger.1",
+          "opp": "SV Elversberg",
+          "is_home": false,
+          "hts": 0,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401915801",
+          "date": "2026-11-26",
+          "kickoff_utc": "2026-11-26T20:00Z",
+          "comp": "uefa.europa.conf",
+          "opp": "FC Twente",
+          "is_home": true,
+          "hts": 1,
+          "htc": 0,
+          "fts": 2,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401884724",
+          "date": "2026-11-29",
+          "kickoff_utc": "2026-11-29T14:30Z",
+          "comp": "ger.1",
+          "opp": "RB Leipzig",
+          "is_home": true,
+          "hts": 2,
+          "htc": 0,
+          "fts": 2,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401932917",
+          "date": "2026-12-02",
+          "kickoff_utc": "2026-12-02T17:00Z",
+          "comp": "ger.dfb_pokal",
+          "opp": "Kaiserslautern",
+          "is_home": false,
+          "hts": 1,
+          "htc": 0,
+          "fts": 2,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401884715",
+          "date": "2026-12-05",
+          "kickoff_utc": "2026-12-05T14:30Z",
+          "comp": "ger.1",
+          "opp": "TSG Hoffenheim",
+          "is_home": true,
+          "hts": 1,
+          "htc": 1,
+          "fts": 1,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401915733",
+          "date": "2026-12-10",
+          "kickoff_utc": "2026-12-10T17:45Z",
+          "comp": "uefa.europa.conf",
+          "opp": "Panathinaikos",
+          "is_home": true,
+          "hts": 0,
+          "htc": 1,
+          "fts": 2,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401884706",
+          "date": "2026-12-13",
+          "kickoff_utc": "2026-12-13T14:30Z",
+          "comp": "ger.1",
+          "opp": "Mainz",
+          "is_home": false,
+          "hts": 2,
+          "htc": 1,
+          "fts": 4,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
         }
-      ]
+      ],
+      "last_espn_sync_utc": "2026-12-17T20:55:29Z"
     },
     "Frosinone": {
       "league": "I1_2026",
@@ -12099,7 +12146,7 @@
           "cor_ft": 0
         }
       ],
-      "last_espn_sync_utc": "2026-12-17T20:50:49Z"
+      "last_espn_sync_utc": "2026-12-17T20:55:29Z"
     },
     "Heerenveen": {
       "league": "N1_2026",
@@ -17522,7 +17569,7 @@
           "cor_ft": 0
         }
       ],
-      "last_espn_sync_utc": "2026-12-17T20:50:49Z"
+      "last_espn_sync_utc": "2026-12-17T20:55:29Z"
     },
     "Monza": {
       "league": "I1_2026",
@@ -23742,7 +23789,7 @@
           "cor_ft": 0
         }
       ],
-      "last_espn_sync_utc": "2026-12-17T20:50:49Z"
+      "last_espn_sync_utc": "2026-12-17T20:55:29Z"
     },
     "St. Gilloise": {
       "league": "B1_2026",
@@ -25290,7 +25337,7 @@
           "cor_ft": 0
         }
       ],
-      "last_espn_sync_utc": "2026-12-17T20:50:49Z"
+      "last_espn_sync_utc": "2026-12-17T20:55:29Z"
     },
     "Troyes": {
       "league": "F1_2026",
@@ -25588,7 +25635,7 @@
           "cor_ft": 0
         }
       ],
-      "last_espn_sync_utc": "2026-12-17T20:50:49Z"
+      "last_espn_sync_utc": "2026-12-17T20:55:29Z"
     },
     "Udinese": {
       "league": "I1_2026",
@@ -29626,7 +29673,7 @@
           "cor_ft": 0
         }
       ],
-      "last_espn_sync_utc": "2026-12-17T20:50:49Z"
+      "last_espn_sync_utc": "2026-12-17T20:55:29Z"
     },
     "Mjällby AIF": {
       "league": "UECL_2026",
@@ -29702,7 +29749,7 @@
           "cor_ft": 0
         }
       ],
-      "last_espn_sync_utc": "2026-12-17T20:50:49Z"
+      "last_espn_sync_utc": "2026-12-17T20:55:29Z"
     },
     "Borac Banja Luka": {
       "league": "UECL_2026",
@@ -29876,7 +29923,7 @@
           "cor_ft": 0
         }
       ],
-      "last_espn_sync_utc": "2026-12-17T20:50:49Z"
+      "last_espn_sync_utc": "2026-12-17T20:55:29Z"
     },
     "Riga FC": {
       "league": "UECL_2026",
@@ -30050,7 +30097,7 @@
           "cor_ft": 0
         }
       ],
-      "last_espn_sync_utc": "2026-12-17T20:50:49Z"
+      "last_espn_sync_utc": "2026-12-17T20:55:29Z"
     },
     "Braga": {
       "league": "UECL_2026",
@@ -30224,7 +30271,7 @@
           "cor_ft": 0
         }
       ],
-      "last_espn_sync_utc": "2026-12-17T20:50:49Z"
+      "last_espn_sync_utc": "2026-12-17T20:55:29Z"
     },
     "Egnatia": {
       "league": "UECL_2026",
@@ -30398,7 +30445,7 @@
           "cor_ft": 0
         }
       ],
-      "last_espn_sync_utc": "2026-12-17T20:50:49Z"
+      "last_espn_sync_utc": "2026-12-17T20:55:29Z"
     },
     "CSKA Sofia": {
       "league": "UECL_2026",
@@ -30572,7 +30619,7 @@
           "cor_ft": 0
         }
       ],
-      "last_espn_sync_utc": "2026-12-17T20:50:49Z"
+      "last_espn_sync_utc": "2026-12-17T20:55:29Z"
     },
     "FC Thun": {
       "league": "UECL_2026",
@@ -30732,7 +30779,7 @@
           "cor_ft": 0
         }
       ],
-      "last_espn_sync_utc": "2026-12-17T20:50:49Z"
+      "last_espn_sync_utc": "2026-12-17T20:55:29Z"
     },
     "FC Lugano": {
       "league": "UECL_2026",
@@ -30892,7 +30939,7 @@
           "cor_ft": 0
         }
       ],
-      "last_espn_sync_utc": "2026-12-17T20:50:49Z"
+      "last_espn_sync_utc": "2026-12-17T20:55:29Z"
     },
     "FC Nordsjælland": {
       "league": "UECL_2026",
@@ -30968,7 +31015,7 @@
           "cor_ft": 0
         }
       ],
-      "last_espn_sync_utc": "2026-12-17T20:50:49Z"
+      "last_espn_sync_utc": "2026-12-17T20:55:29Z"
     },
     "KuPS Kuopio": {
       "league": "UECL_2026",
@@ -31142,7 +31189,7 @@
           "cor_ft": 0
         }
       ],
-      "last_espn_sync_utc": "2026-12-17T20:50:49Z"
+      "last_espn_sync_utc": "2026-12-17T20:55:29Z"
     },
     "Kairat Almaty": {
       "league": "UECL_2026",
@@ -31316,7 +31363,7 @@
           "cor_ft": 0
         }
       ],
-      "last_espn_sync_utc": "2026-12-17T20:50:49Z"
+      "last_espn_sync_utc": "2026-12-17T20:55:29Z"
     },
     "Inter D'Escaldes": {
       "league": "UECL_2026",
@@ -31476,7 +31523,7 @@
           "cor_ft": 0
         }
       ],
-      "last_espn_sync_utc": "2026-12-17T20:50:49Z"
+      "last_espn_sync_utc": "2026-12-17T20:55:29Z"
     },
     "AGF": {
       "league": "UECL_2026",
@@ -31552,7 +31599,7 @@
           "cor_ft": 0
         }
       ],
-      "last_espn_sync_utc": "2026-12-17T20:50:49Z"
+      "last_espn_sync_utc": "2026-12-17T20:55:29Z"
     },
     "Pafos": {
       "league": "UECL_2026",
@@ -31712,7 +31759,7 @@
           "cor_ft": 0
         }
       ],
-      "last_espn_sync_utc": "2026-12-17T20:50:49Z"
+      "last_espn_sync_utc": "2026-12-17T20:55:29Z"
     },
     "Red Star Belgrade": {
       "league": "UECL_2026",
@@ -31886,7 +31933,7 @@
           "cor_ft": 0
         }
       ],
-      "last_espn_sync_utc": "2026-12-17T20:50:49Z"
+      "last_espn_sync_utc": "2026-12-17T20:55:29Z"
     },
     "Universitatea Craiova": {
       "league": "UECL_2026",
@@ -31962,7 +32009,7 @@
           "cor_ft": 0
         }
       ],
-      "last_espn_sync_utc": "2026-12-17T20:50:49Z"
+      "last_espn_sync_utc": "2026-12-17T20:55:29Z"
     },
     "F.C. København": {
       "league": "UECL_2026",
@@ -32136,7 +32183,7 @@
           "cor_ft": 0
         }
       ],
-      "last_espn_sync_utc": "2026-12-17T20:50:49Z"
+      "last_espn_sync_utc": "2026-12-17T20:55:29Z"
     },
     "Crewe Alexandra": {
       "league": "E3_2026",
@@ -32485,6 +32532,862 @@
         }
       ],
       "last_espn_sync_utc": "2026-12-17T20:50:49Z"
+    },
+    "Jablonec": {
+      "league": "UECL_2026",
+      "games": [
+        {
+          "id": "espn_sched_401883597",
+          "date": "2026-07-23",
+          "kickoff_utc": "2026-07-23T18:00Z",
+          "comp": "uefa.europa.conf_qual",
+          "opp": "Varteks",
+          "is_home": false,
+          "hts": 1,
+          "htc": 1,
+          "fts": 2,
+          "ftc": 3,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401883598",
+          "date": "2026-07-30",
+          "kickoff_utc": "2026-07-30T16:00Z",
+          "comp": "uefa.europa.conf_qual",
+          "opp": "Varteks",
+          "is_home": true,
+          "hts": 1,
+          "htc": 0,
+          "fts": 2,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401903144",
+          "date": "2026-08-06",
+          "kickoff_utc": "2026-08-06T16:00Z",
+          "comp": "uefa.europa.conf_qual",
+          "opp": "Rigas Futbola Skola",
+          "is_home": true,
+          "hts": 1,
+          "htc": 0,
+          "fts": 2,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401903110",
+          "date": "2026-08-13",
+          "kickoff_utc": "2026-08-13T16:30Z",
+          "comp": "uefa.europa.conf_qual",
+          "opp": "Rigas Futbola Skola",
+          "is_home": false,
+          "hts": 2,
+          "htc": 1,
+          "fts": 2,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401909637",
+          "date": "2026-08-20",
+          "kickoff_utc": "2026-08-20T18:45Z",
+          "comp": "uefa.europa.conf_qual",
+          "opp": "Rangers",
+          "is_home": false,
+          "hts": 0,
+          "htc": 0,
+          "fts": 0,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401910984",
+          "date": "2026-08-27",
+          "kickoff_utc": "2026-08-27T16:00Z",
+          "comp": "uefa.europa.conf_qual",
+          "opp": "Rangers",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401915848",
+          "date": "2026-10-15",
+          "kickoff_utc": "2026-10-15T19:00Z",
+          "comp": "uefa.europa.conf",
+          "opp": "SC Freiburg",
+          "is_home": false,
+          "hts": 1,
+          "htc": 1,
+          "fts": 2,
+          "ftc": 3,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401915842",
+          "date": "2026-10-22",
+          "kickoff_utc": "2026-10-22T16:45Z",
+          "comp": "uefa.europa.conf",
+          "opp": "Brighton & Hove Albion",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 0,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401915818",
+          "date": "2026-11-05",
+          "kickoff_utc": "2026-11-05T20:00Z",
+          "comp": "uefa.europa.conf",
+          "opp": "Riga FC",
+          "is_home": false,
+          "hts": 0,
+          "htc": 1,
+          "fts": 1,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401915812",
+          "date": "2026-11-26",
+          "kickoff_utc": "2026-11-26T17:45Z",
+          "comp": "uefa.europa.conf",
+          "opp": "FC Lugano",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 2,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401915796",
+          "date": "2026-12-10",
+          "kickoff_utc": "2026-12-10T17:45Z",
+          "comp": "uefa.europa.conf",
+          "opp": "Trabzonspor",
+          "is_home": false,
+          "hts": 0,
+          "htc": 1,
+          "fts": 0,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        }
+      ],
+      "last_espn_sync_utc": "2026-12-17T20:55:29Z"
+    },
+    "Iberia 1999": {
+      "league": "UECL_2026",
+      "games": [
+        {
+          "id": "espn_sched_401877813",
+          "date": "2026-07-14",
+          "kickoff_utc": "2026-07-14T16:00Z",
+          "comp": "uefa.champions_qual",
+          "opp": "Flora",
+          "is_home": true,
+          "hts": 2,
+          "htc": 0,
+          "fts": 2,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401891563",
+          "date": "2026-07-21",
+          "kickoff_utc": "2026-07-21T16:00Z",
+          "comp": "uefa.champions_qual",
+          "opp": "Slovan Bratislava",
+          "is_home": true,
+          "hts": 0,
+          "htc": 2,
+          "fts": 0,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401891561",
+          "date": "2026-07-29",
+          "kickoff_utc": "2026-07-29T18:15Z",
+          "comp": "uefa.champions_qual",
+          "opp": "Slovan Bratislava",
+          "is_home": false,
+          "hts": 0,
+          "htc": 1,
+          "fts": 1,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401902704",
+          "date": "2026-08-04",
+          "kickoff_utc": "2026-08-04T19:00Z",
+          "comp": "uefa.europa_qual",
+          "opp": "Larne",
+          "is_home": false,
+          "hts": 0,
+          "htc": 0,
+          "fts": 0,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401902679",
+          "date": "2026-08-11",
+          "kickoff_utc": "2026-08-11T16:00Z",
+          "comp": "uefa.europa_qual",
+          "opp": "Larne",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 2,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401910973",
+          "date": "2026-08-20",
+          "kickoff_utc": "2026-08-20T16:00Z",
+          "comp": "uefa.europa_qual",
+          "opp": "Jagiellonia Bialystok",
+          "is_home": false,
+          "hts": 0,
+          "htc": 2,
+          "fts": 0,
+          "ftc": 4,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401909627",
+          "date": "2026-08-27",
+          "kickoff_utc": "2026-08-27T16:00Z",
+          "comp": "uefa.europa_qual",
+          "opp": "Jagiellonia Bialystok",
+          "is_home": true,
+          "hts": 1,
+          "htc": 1,
+          "fts": 1,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401915849",
+          "date": "2026-10-15",
+          "kickoff_utc": "2026-10-15T19:00Z",
+          "comp": "uefa.europa.conf",
+          "opp": "Sint-Truidense",
+          "is_home": false,
+          "hts": 0,
+          "htc": 1,
+          "fts": 0,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401915845",
+          "date": "2026-10-22",
+          "kickoff_utc": "2026-10-22T16:45Z",
+          "comp": "uefa.europa.conf",
+          "opp": "Mjällby AIF",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401915740",
+          "date": "2026-11-05",
+          "kickoff_utc": "2026-11-05T20:00Z",
+          "comp": "uefa.europa.conf",
+          "opp": "F.C. København",
+          "is_home": false,
+          "hts": 1,
+          "htc": 2,
+          "fts": 1,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401915813",
+          "date": "2026-11-26",
+          "kickoff_utc": "2026-11-26T17:45Z",
+          "comp": "uefa.europa.conf",
+          "opp": "Getafe",
+          "is_home": true,
+          "hts": 1,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401915799",
+          "date": "2026-12-10",
+          "kickoff_utc": "2026-12-10T17:45Z",
+          "comp": "uefa.europa.conf",
+          "opp": "Red Star Belgrade",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 0,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        }
+      ],
+      "last_espn_sync_utc": "2026-12-17T20:55:29Z"
+    },
+    "KAA Gent": {
+      "league": "UECL_2026",
+      "games": [
+        {
+          "id": "espn_sched_401878974",
+          "date": "2026-10-10",
+          "kickoff_utc": "2026-10-10T18:45Z",
+          "comp": "bel.1",
+          "opp": "Zulte-Waregem",
+          "is_home": false,
+          "hts": 1,
+          "htc": 0,
+          "fts": 2,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401915860",
+          "date": "2026-10-15",
+          "kickoff_utc": "2026-10-15T16:45Z",
+          "comp": "uefa.europa.conf",
+          "opp": "AGF",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401915832",
+          "date": "2026-10-22",
+          "kickoff_utc": "2026-10-22T19:00Z",
+          "comp": "uefa.europa.conf",
+          "opp": "Braga",
+          "is_home": false,
+          "hts": 0,
+          "htc": 1,
+          "fts": 0,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401878962",
+          "date": "2026-10-25",
+          "kickoff_utc": "2026-10-25T17:30Z",
+          "comp": "bel.1",
+          "opp": "Anderlecht",
+          "is_home": true,
+          "hts": 1,
+          "htc": 0,
+          "fts": 4,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401878954",
+          "date": "2026-11-01",
+          "kickoff_utc": "2026-11-01T17:30Z",
+          "comp": "bel.1",
+          "opp": "Lommel SK",
+          "is_home": false,
+          "hts": 0,
+          "htc": 0,
+          "fts": 0,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401915826",
+          "date": "2026-11-05",
+          "kickoff_utc": "2026-11-05T17:45Z",
+          "comp": "uefa.europa.conf",
+          "opp": "KuPS Kuopio",
+          "is_home": false,
+          "hts": 0,
+          "htc": 0,
+          "fts": 0,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401878945",
+          "date": "2026-11-08",
+          "kickoff_utc": "2026-11-08T15:00Z",
+          "comp": "bel.1",
+          "opp": "KV Kortrijk",
+          "is_home": true,
+          "hts": 1,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401878942",
+          "date": "2026-11-22",
+          "kickoff_utc": "2026-11-22T12:30Z",
+          "comp": "bel.1",
+          "opp": "Waasland-Beveren",
+          "is_home": false,
+          "hts": 0,
+          "htc": 0,
+          "fts": 0,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401915804",
+          "date": "2026-11-26",
+          "kickoff_utc": "2026-11-26T20:00Z",
+          "comp": "uefa.europa.conf",
+          "opp": "Red Star Belgrade",
+          "is_home": true,
+          "hts": 1,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401878925",
+          "date": "2026-11-29",
+          "kickoff_utc": "2026-11-29T18:15Z",
+          "comp": "bel.1",
+          "opp": "Union St.-Gilloise",
+          "is_home": false,
+          "hts": 0,
+          "htc": 1,
+          "fts": 1,
+          "ftc": 3,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401915794",
+          "date": "2026-12-10",
+          "kickoff_utc": "2026-12-10T20:00Z",
+          "comp": "uefa.europa.conf",
+          "opp": "FC Thun",
+          "is_home": false,
+          "hts": 2,
+          "htc": 2,
+          "fts": 3,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401878917",
+          "date": "2026-12-13",
+          "kickoff_utc": "2026-12-13T18:15Z",
+          "comp": "bel.1",
+          "opp": "Sint-Truidense",
+          "is_home": true,
+          "hts": 0,
+          "htc": 1,
+          "fts": 2,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        }
+      ],
+      "last_espn_sync_utc": "2026-12-17T20:55:29Z"
+    },
+    "SK Brann": {
+      "league": "UECL_2026",
+      "games": [
+        {
+          "id": "espn_sched_401843466",
+          "date": "2026-10-18",
+          "kickoff_utc": "2026-10-18T15:00Z",
+          "comp": "nor.1",
+          "opp": "Vålerenga",
+          "is_home": false,
+          "hts": 1,
+          "htc": 1,
+          "fts": 1,
+          "ftc": 3,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401915841",
+          "date": "2026-10-22",
+          "kickoff_utc": "2026-10-22T16:45Z",
+          "comp": "uefa.europa.conf",
+          "opp": "Kauno Zalgiris",
+          "is_home": false,
+          "hts": 3,
+          "htc": 1,
+          "fts": 4,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401843369",
+          "date": "2026-10-25",
+          "kickoff_utc": "2026-10-25T16:00Z",
+          "comp": "nor.1",
+          "opp": "Lillestrom",
+          "is_home": false,
+          "hts": 0,
+          "htc": 1,
+          "fts": 2,
+          "ftc": 3,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401843474",
+          "date": "2026-11-01",
+          "kickoff_utc": "2026-11-01T13:30Z",
+          "comp": "nor.1",
+          "opp": "Molde",
+          "is_home": true,
+          "hts": 1,
+          "htc": 1,
+          "fts": 3,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401915820",
+          "date": "2026-11-05",
+          "kickoff_utc": "2026-11-05T20:00Z",
+          "comp": "uefa.europa.conf",
+          "opp": "Sint-Truidense",
+          "is_home": false,
+          "hts": 0,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401843475",
+          "date": "2026-11-08",
+          "kickoff_utc": "2026-11-08T18:15Z",
+          "comp": "nor.1",
+          "opp": "Fredrikstad",
+          "is_home": false,
+          "hts": 0,
+          "htc": 0,
+          "fts": 2,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401843488",
+          "date": "2026-11-22",
+          "kickoff_utc": "2026-11-22T18:00Z",
+          "comp": "nor.1",
+          "opp": "KFUM Oslo",
+          "is_home": false,
+          "hts": 2,
+          "htc": 1,
+          "fts": 4,
+          "ftc": 3,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401915808",
+          "date": "2026-11-26",
+          "kickoff_utc": "2026-11-26T17:45Z",
+          "comp": "uefa.europa.conf",
+          "opp": "AGF",
+          "is_home": true,
+          "hts": 0,
+          "htc": 2,
+          "fts": 1,
+          "ftc": 4,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401843494",
+          "date": "2026-11-29",
+          "kickoff_utc": "2026-11-29T16:00Z",
+          "comp": "nor.1",
+          "opp": "Kristiansund BK",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 2,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401843501",
+          "date": "2026-12-06",
+          "kickoff_utc": "2026-12-06T13:30Z",
+          "comp": "nor.1",
+          "opp": "Sarpsborg FK",
+          "is_home": false,
+          "hts": 1,
+          "htc": 1,
+          "fts": 2,
+          "ftc": 3,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401915797",
+          "date": "2026-12-10",
+          "kickoff_utc": "2026-12-10T17:45Z",
+          "comp": "uefa.europa.conf",
+          "opp": "Braga",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401843508",
+          "date": "2026-12-13",
+          "kickoff_utc": "2026-12-13T16:00Z",
+          "comp": "nor.1",
+          "opp": "Aalesund",
+          "is_home": true,
+          "hts": 0,
+          "htc": 2,
+          "fts": 0,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        }
+      ],
+      "last_espn_sync_utc": "2026-12-17T20:55:29Z"
+    },
+    "Kauno Zalgiris": {
+      "league": "UECL_2026",
+      "games": [
+        {
+          "id": "espn_sched_401877819",
+          "date": "2026-07-14",
+          "kickoff_utc": "2026-07-14T18:00Z",
+          "comp": "uefa.champions_qual",
+          "opp": "Drita Gjilan",
+          "is_home": false,
+          "hts": 1,
+          "htc": 1,
+          "fts": 3,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401891845",
+          "date": "2026-07-21",
+          "kickoff_utc": "2026-07-21T18:45Z",
+          "comp": "uefa.champions_qual",
+          "opp": "KI Klaksvik",
+          "is_home": false,
+          "hts": 0,
+          "htc": 0,
+          "fts": 0,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401891844",
+          "date": "2026-07-29",
+          "kickoff_utc": "2026-07-29T16:00Z",
+          "comp": "uefa.champions_qual",
+          "opp": "KI Klaksvik",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401902668",
+          "date": "2026-08-04",
+          "kickoff_utc": "2026-08-04T18:00Z",
+          "comp": "uefa.champions_qual",
+          "opp": "Dinamo Zagreb",
+          "is_home": false,
+          "hts": 0,
+          "htc": 2,
+          "fts": 0,
+          "ftc": 5,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401902666",
+          "date": "2026-08-11",
+          "kickoff_utc": "2026-08-11T17:00Z",
+          "comp": "uefa.champions_qual",
+          "opp": "Dinamo Zagreb",
+          "is_home": true,
+          "hts": 0,
+          "htc": 2,
+          "fts": 1,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401909829",
+          "date": "2026-08-20",
+          "kickoff_utc": "2026-08-20T17:00Z",
+          "comp": "uefa.europa_qual",
+          "opp": "Besiktas",
+          "is_home": false,
+          "hts": 0,
+          "htc": 2,
+          "fts": 0,
+          "ftc": 3,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401909828",
+          "date": "2026-08-27",
+          "kickoff_utc": "2026-08-27T17:00Z",
+          "comp": "uefa.europa_qual",
+          "opp": "Besiktas",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401915853",
+          "date": "2026-10-15",
+          "kickoff_utc": "2026-10-15T19:00Z",
+          "comp": "uefa.europa.conf",
+          "opp": "Brighton & Hove Albion",
+          "is_home": false,
+          "hts": 0,
+          "htc": 2,
+          "fts": 0,
+          "ftc": 4,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401915841",
+          "date": "2026-10-22",
+          "kickoff_utc": "2026-10-22T16:45Z",
+          "comp": "uefa.europa.conf",
+          "opp": "SK Brann",
+          "is_home": true,
+          "hts": 1,
+          "htc": 3,
+          "fts": 1,
+          "ftc": 4,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401915823",
+          "date": "2026-11-05",
+          "kickoff_utc": "2026-11-05T20:00Z",
+          "comp": "uefa.europa.conf",
+          "opp": "FC Lugano",
+          "is_home": false,
+          "hts": 0,
+          "htc": 3,
+          "fts": 0,
+          "ftc": 3,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401915739",
+          "date": "2026-11-26",
+          "kickoff_utc": "2026-11-26T17:45Z",
+          "comp": "uefa.europa.conf",
+          "opp": "Riga FC",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 2,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401915629",
+          "date": "2026-12-10",
+          "kickoff_utc": "2026-12-10T20:00Z",
+          "comp": "uefa.europa.conf",
+          "opp": "Egnatia",
+          "is_home": false,
+          "hts": 0,
+          "htc": 1,
+          "fts": 1,
+          "ftc": 3,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        }
+      ],
+      "last_espn_sync_utc": "2026-12-17T20:55:29Z"
     }
   }
 }
