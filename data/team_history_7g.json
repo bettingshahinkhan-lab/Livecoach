@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "Monster_Master_Backtest_v15.csv (2026-27 Season)",
-    "updated_utc": "2026-12-17T16:50:35Z",
+    "updated_utc": "2026-12-17T18:00:48Z",
     "leagues": [
       "E0_2026",
       "E1_2026",
@@ -28634,20 +28634,6 @@
       "league": "KSA_2026",
       "games": [
         {
-          "id": "espn_sched_401900909",
-          "date": "2026-10-10",
-          "kickoff_utc": "2026-10-10T18:00Z",
-          "comp": "ksa.1",
-          "opp": "Al Ittihad",
-          "is_home": true,
-          "hts": 2,
-          "htc": 1,
-          "fts": 3,
-          "ftc": 2,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
-        {
           "id": "espn_sched_401912646",
           "date": "2026-10-13",
           "kickoff_utc": "2026-10-13T16:00Z",
@@ -28800,6 +28786,20 @@
           "ftc": 2,
           "own_odds": 0.0,
           "cor_ft": 0
+        },
+        {
+          "id": "espn_KSA_401900850",
+          "date": "2026-12-17",
+          "kickoff_utc": "2026-12-17T16:00Z",
+          "comp": "KSA",
+          "opp": "Abha",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 0,
+          "own_odds": 1.06,
+          "cor_ft": 0
         }
       ],
       "last_espn_sync_utc": "2026-12-17T16:50:35Z"
@@ -28807,20 +28807,6 @@
     "Abha": {
       "league": "KSA_2026",
       "games": [
-        {
-          "id": "espn_sched_401900383",
-          "date": "2026-08-28",
-          "kickoff_utc": "2026-08-28T16:00Z",
-          "comp": "ksa.1",
-          "opp": "Al Fayha",
-          "is_home": false,
-          "hts": 0,
-          "htc": 1,
-          "fts": 2,
-          "ftc": 3,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
         {
           "id": "espn_sched_401900371",
           "date": "2026-09-04",
@@ -28973,6 +28959,20 @@
           "fts": 0,
           "ftc": 0,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_KSA_401900850",
+          "date": "2026-12-17",
+          "kickoff_utc": "2026-12-17T16:00Z",
+          "comp": "KSA",
+          "opp": "Al Hilal",
+          "is_home": false,
+          "hts": 0,
+          "htc": 0,
+          "fts": 0,
+          "ftc": 1,
+          "own_odds": 23.0,
           "cor_ft": 0
         }
       ],
