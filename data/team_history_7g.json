@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "Monster_Master_Backtest_v15.csv (2026-27 Season)",
-    "updated_utc": "2026-12-17T21:16:29Z",
+    "updated_utc": "2026-12-17T22:00:57Z",
     "leagues": [
       "E0_2026",
       "E1_2026",
@@ -571,20 +571,6 @@
       "league": "N1_2026",
       "games": [
         {
-          "id": "espn_sched_401875589",
-          "date": "2026-10-10",
-          "kickoff_utc": "2026-10-10T19:00Z",
-          "comp": "ned.1",
-          "opp": "NEC Nijmegen",
-          "is_home": true,
-          "hts": 1,
-          "htc": 1,
-          "fts": 1,
-          "ftc": 1,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
-        {
           "id": "csv_N1_2026_2026-10-18_Groningen_Ajax",
           "date": "2026-10-18",
           "opp": "Groningen",
@@ -733,6 +719,20 @@
           "fts": 2,
           "ftc": 1,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_UECL_401915731",
+          "date": "2026-12-17",
+          "kickoff_utc": "2026-12-17T20:00Z",
+          "comp": "UECL",
+          "opp": "Getafe",
+          "is_home": true,
+          "hts": 1,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 2,
+          "own_odds": 1.44,
           "cor_ft": 0
         }
       ],
@@ -4712,19 +4712,6 @@
       "league": "E0_2026",
       "games": [
         {
-          "id": "csv_E0_2026_2026-10-31_Man_City_Brighton",
-          "date": "2026-10-31",
-          "opp": "Man City",
-          "is_home": false,
-          "hts": 1,
-          "htc": 0,
-          "fts": 1,
-          "ftc": 0,
-          "own_odds": 4.75,
-          "cor_ft": 2,
-          "kickoff_utc": "2026-10-31T00:00:00Z"
-        },
-        {
           "id": "espn_sched_401879245",
           "date": "2026-10-31",
           "kickoff_utc": "2026-10-31T15:00Z",
@@ -4875,6 +4862,20 @@
           "fts": 2,
           "ftc": 1,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_UECL_401915616",
+          "date": "2026-12-17",
+          "kickoff_utc": "2026-12-17T20:00Z",
+          "comp": "UECL",
+          "opp": "Panathinaikos",
+          "is_home": false,
+          "hts": 1,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 1,
+          "own_odds": 1.8,
           "cor_ft": 0
         }
       ],
@@ -11056,20 +11057,6 @@
       "league": "SP1_2026",
       "games": [
         {
-          "id": "csv_SP1_2026_2026-11-01_Getafe_Sevilla",
-          "date": "2026-11-01",
-          "opp": "Sevilla",
-          "is_home": true,
-          "hts": 0,
-          "htc": 1,
-          "fts": 3,
-          "ftc": 1,
-          "own_odds": 3.1,
-          "cor_ft": 2,
-          "kickoff_utc": "2026-11-01T00:00:00Z",
-          "comp": "esp.1"
-        },
-        {
           "id": "espn_sched_401915821",
           "date": "2026-11-05",
           "kickoff_utc": "2026-11-05T20:00Z",
@@ -11219,6 +11206,20 @@
           "fts": 0,
           "ftc": 2,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_UECL_401915731",
+          "date": "2026-12-17",
+          "kickoff_utc": "2026-12-17T20:00Z",
+          "comp": "UECL",
+          "opp": "Ajax",
+          "is_home": false,
+          "hts": 0,
+          "htc": 1,
+          "fts": 2,
+          "ftc": 1,
+          "own_odds": 6.5,
           "cor_ft": 0
         }
       ],
@@ -19700,20 +19701,6 @@
       "league": "G1_2026",
       "games": [
         {
-          "id": "espn_sched_401915846",
-          "date": "2026-10-22",
-          "kickoff_utc": "2026-10-22T14:30Z",
-          "comp": "uefa.europa.conf",
-          "opp": "Kairat Almaty",
-          "is_home": false,
-          "hts": 2,
-          "htc": 0,
-          "fts": 5,
-          "ftc": 1,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
-        {
           "id": "csv_G1_2026_2026-10-25_Volos_NFC_Panathinaikos",
           "date": "2026-10-25",
           "opp": "Volos NFC",
@@ -19864,6 +19851,20 @@
           "fts": 2,
           "ftc": 1,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_UECL_401915616",
+          "date": "2026-12-17",
+          "kickoff_utc": "2026-12-17T20:00Z",
+          "comp": "UECL",
+          "opp": "Brighton",
+          "is_home": true,
+          "hts": 0,
+          "htc": 1,
+          "fts": 1,
+          "ftc": 1,
+          "own_odds": 4.3,
           "cor_ft": 0
         }
       ],
@@ -32189,20 +32190,6 @@
       "league": "E3_2026",
       "games": [
         {
-          "id": "espn_sched_401881322",
-          "date": "2026-10-17",
-          "kickoff_utc": "2026-10-17T14:00Z",
-          "comp": "eng.4",
-          "opp": "Rochdale",
-          "is_home": true,
-          "hts": 2,
-          "htc": 0,
-          "fts": 3,
-          "ftc": 2,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
-        {
           "id": "espn_sched_401881307",
           "date": "2026-10-20",
           "kickoff_utc": "2026-10-20T18:45Z",
@@ -32355,6 +32342,20 @@
           "ftc": 4,
           "own_odds": 0.0,
           "cor_ft": 0
+        },
+        {
+          "id": "espn_E3_401881214",
+          "date": "2026-12-17",
+          "kickoff_utc": "2026-12-17T20:00Z",
+          "comp": "E3",
+          "opp": "Salford City",
+          "is_home": true,
+          "hts": 0,
+          "htc": 1,
+          "fts": 1,
+          "ftc": 1,
+          "own_odds": 3.25,
+          "cor_ft": 0
         }
       ],
       "last_espn_sync_utc": "2026-12-17T20:50:49Z"
@@ -32362,20 +32363,6 @@
     "Salford City": {
       "league": "E3_2026",
       "games": [
-        {
-          "id": "espn_sched_401881335",
-          "date": "2026-10-10",
-          "kickoff_utc": "2026-10-10T14:00Z",
-          "comp": "eng.4",
-          "opp": "Cheltenham Town",
-          "is_home": false,
-          "hts": 0,
-          "htc": 0,
-          "fts": 2,
-          "ftc": 0,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
         {
           "id": "espn_sched_401881316",
           "date": "2026-10-17",
@@ -32528,6 +32515,20 @@
           "fts": 1,
           "ftc": 0,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_E3_401881214",
+          "date": "2026-12-17",
+          "kickoff_utc": "2026-12-17T20:00Z",
+          "comp": "E3",
+          "opp": "Crewe Alexandra",
+          "is_home": false,
+          "hts": 1,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 1,
+          "own_odds": 2.1,
           "cor_ft": 0
         }
       ],
@@ -32871,20 +32872,6 @@
       "league": "UECL_2026",
       "games": [
         {
-          "id": "espn_sched_401878974",
-          "date": "2026-10-10",
-          "kickoff_utc": "2026-10-10T18:45Z",
-          "comp": "bel.1",
-          "opp": "Zulte-Waregem",
-          "is_home": false,
-          "hts": 1,
-          "htc": 0,
-          "fts": 2,
-          "ftc": 0,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
-        {
           "id": "espn_sched_401915860",
           "date": "2026-10-15",
           "kickoff_utc": "2026-10-15T16:45Z",
@@ -33037,6 +33024,20 @@
           "ftc": 2,
           "own_odds": 0.0,
           "cor_ft": 0
+        },
+        {
+          "id": "espn_UECL_401915618",
+          "date": "2026-12-17",
+          "kickoff_utc": "2026-12-17T20:00Z",
+          "comp": "UECL",
+          "opp": "SK Brann",
+          "is_home": true,
+          "hts": 1,
+          "htc": 0,
+          "fts": 2,
+          "ftc": 0,
+          "own_odds": 1.87,
+          "cor_ft": 0
         }
       ],
       "last_espn_sync_utc": "2026-12-17T20:55:29Z"
@@ -33044,20 +33045,6 @@
     "SK Brann": {
       "league": "UECL_2026",
       "games": [
-        {
-          "id": "espn_sched_401843466",
-          "date": "2026-10-18",
-          "kickoff_utc": "2026-10-18T15:00Z",
-          "comp": "nor.1",
-          "opp": "Vålerenga",
-          "is_home": false,
-          "hts": 1,
-          "htc": 1,
-          "fts": 1,
-          "ftc": 3,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
         {
           "id": "espn_sched_401915841",
           "date": "2026-10-22",
@@ -33210,6 +33197,20 @@
           "fts": 0,
           "ftc": 2,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_UECL_401915618",
+          "date": "2026-12-17",
+          "kickoff_utc": "2026-12-17T20:00Z",
+          "comp": "UECL",
+          "opp": "KAA Gent",
+          "is_home": false,
+          "hts": 0,
+          "htc": 1,
+          "fts": 0,
+          "ftc": 2,
+          "own_odds": 3.9,
           "cor_ft": 0
         }
       ],
