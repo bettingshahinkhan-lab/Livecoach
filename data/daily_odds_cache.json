@@ -88,7 +88,7 @@
         "opening_oh": 1.44,
         "opening_oa": 6.5,
         "commence_time": "2026-12-17T20:00Z",
-        "captured_utc": "2026-12-17T17:15:39Z",
+        "captured_utc": "2026-12-17T17:20:43Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       },
@@ -102,7 +102,7 @@
         "opening_oh": 1.05,
         "opening_oa": 29.0,
         "commence_time": "2026-12-17T20:00Z",
-        "captured_utc": "2026-12-17T17:15:39Z",
+        "captured_utc": "2026-12-17T17:20:43Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       },
@@ -116,7 +116,7 @@
         "opening_oh": 1.19,
         "opening_oa": 13.0,
         "commence_time": "2026-12-17T20:00Z",
-        "captured_utc": "2026-12-17T17:15:39Z",
+        "captured_utc": "2026-12-17T17:20:43Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       },
@@ -130,7 +130,7 @@
         "opening_oh": 1.87,
         "opening_oa": 3.85,
         "commence_time": "2026-12-17T20:00Z",
-        "captured_utc": "2026-12-17T17:15:39Z",
+        "captured_utc": "2026-12-17T17:20:43Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       },
@@ -138,13 +138,13 @@
         "event_id": "401915614",
         "home_team": "Braga",
         "away_team": "Egnatia",
-        "oh": 1.22,
+        "oh": 1.24,
         "od": 6.5,
         "oa": 12.0,
         "opening_oh": 1.24,
         "opening_oa": 12.0,
         "commence_time": "2026-12-17T20:00Z",
-        "captured_utc": "2026-12-17T17:15:39Z",
+        "captured_utc": "2026-12-17T17:20:43Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       },
@@ -158,7 +158,7 @@
         "opening_oh": 1.67,
         "opening_oa": 4.7,
         "commence_time": "2026-12-17T20:00Z",
-        "captured_utc": "2026-12-17T17:15:39Z",
+        "captured_utc": "2026-12-17T17:20:43Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       },
@@ -172,7 +172,7 @@
         "opening_oh": 2.15,
         "opening_oa": 3.15,
         "commence_time": "2026-12-17T20:00Z",
-        "captured_utc": "2026-12-17T17:15:39Z",
+        "captured_utc": "2026-12-17T17:20:43Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       },
@@ -186,7 +186,7 @@
         "opening_oh": 1.12,
         "opening_oa": 17.0,
         "commence_time": "2026-12-17T20:00Z",
-        "captured_utc": "2026-12-17T17:15:39Z",
+        "captured_utc": "2026-12-17T17:20:43Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       },
@@ -200,7 +200,7 @@
         "opening_oh": 1.15,
         "opening_oa": 15.0,
         "commence_time": "2026-12-17T20:00Z",
-        "captured_utc": "2026-12-17T17:15:39Z",
+        "captured_utc": "2026-12-17T17:20:43Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       },
@@ -214,7 +214,7 @@
         "opening_oh": 5.75,
         "opening_oa": 1.51,
         "commence_time": "2026-12-17T20:00Z",
-        "captured_utc": "2026-12-17T17:15:39Z",
+        "captured_utc": "2026-12-17T17:20:43Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       },
@@ -228,7 +228,7 @@
         "opening_oh": 1.43,
         "opening_oa": 7.0,
         "commence_time": "2026-12-17T20:00Z",
-        "captured_utc": "2026-12-17T17:15:39Z",
+        "captured_utc": "2026-12-17T17:20:43Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       },
@@ -242,7 +242,7 @@
         "opening_oh": 1.67,
         "opening_oa": 4.7,
         "commence_time": "2026-12-17T20:00Z",
-        "captured_utc": "2026-12-17T17:15:39Z",
+        "captured_utc": "2026-12-17T17:20:43Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       },
@@ -250,13 +250,13 @@
         "event_id": "401915620",
         "home_team": "Kauno Zalgiris",
         "away_team": "SC Freiburg",
-        "oh": 17.0,
+        "oh": 18.0,
         "od": 7.5,
         "oa": 1.17,
         "opening_oh": 12.0,
         "opening_oa": 1.22,
         "commence_time": "2026-12-17T20:00Z",
-        "captured_utc": "2026-12-17T17:15:39Z",
+        "captured_utc": "2026-12-17T17:20:43Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       },
@@ -270,7 +270,7 @@
         "opening_oh": 2.3,
         "opening_oa": 2.8,
         "commence_time": "2026-12-17T20:00Z",
-        "captured_utc": "2026-12-17T17:15:39Z",
+        "captured_utc": "2026-12-17T17:20:43Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       },
@@ -278,13 +278,13 @@
         "event_id": "401915616",
         "home_team": "Panathinaikos",
         "away_team": "Brighton & Hove Albion",
-        "oh": 3.8,
+        "oh": 3.95,
         "od": 3.85,
-        "oa": 1.91,
+        "oa": 1.87,
         "opening_oh": 4.1,
         "opening_oa": 1.87,
         "commence_time": "2026-12-17T20:00Z",
-        "captured_utc": "2026-12-17T17:15:39Z",
+        "captured_utc": "2026-12-17T17:20:43Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       },
@@ -298,7 +298,7 @@
         "opening_oh": 2.25,
         "opening_oa": 3.0,
         "commence_time": "2026-12-17T20:00Z",
-        "captured_utc": "2026-12-17T17:15:39Z",
+        "captured_utc": "2026-12-17T17:20:43Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       },
@@ -312,7 +312,7 @@
         "opening_oh": 2.45,
         "opening_oa": 2.9,
         "commence_time": "2026-12-17T20:00Z",
-        "captured_utc": "2026-12-17T17:15:39Z",
+        "captured_utc": "2026-12-17T17:20:43Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       }
@@ -328,7 +328,7 @@
         "opening_oh": 3.1,
         "opening_oa": 2.1,
         "commence_time": "2026-12-17T20:00Z",
-        "captured_utc": "2026-12-17T17:15:39Z",
+        "captured_utc": "2026-12-17T17:20:43Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       }
