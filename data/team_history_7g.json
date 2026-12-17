@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "Monster_Master_Backtest_v15.csv (2026-27 Season)",
-    "updated_utc": "2026-12-16T18:55:24Z",
+    "updated_utc": "2026-12-17T12:20:35Z",
     "leagues": [
       "E0_2026",
       "E1_2026",
@@ -16,7 +16,7 @@
       "SC0_2026",
       "G1_2026"
     ],
-    "teams_count": 220
+    "teams_count": 222
   },
   "teams": {
     "AEK": {
@@ -27711,6 +27711,256 @@
         }
       ],
       "last_espn_sync_utc": "2026-12-16T16:50:41Z"
+    },
+    "Mumbai City FC": {
+      "league": "IND_2026",
+      "games": [
+        {
+          "id": "espn_sched_401925437",
+          "date": "2026-10-11",
+          "kickoff_utc": "2026-10-11T14:00Z",
+          "comp": "ind.1",
+          "opp": "Churchill Brothers",
+          "is_home": false,
+          "hts": 0,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401925429",
+          "date": "2026-10-19",
+          "kickoff_utc": "2026-10-19T14:00Z",
+          "comp": "ind.1",
+          "opp": "Punjab FC",
+          "is_home": false,
+          "hts": 0,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401925425",
+          "date": "2026-10-25",
+          "kickoff_utc": "2026-10-25T14:00Z",
+          "comp": "ind.1",
+          "opp": "Kerala Blasters FC",
+          "is_home": false,
+          "hts": 0,
+          "htc": 0,
+          "fts": 0,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401925419",
+          "date": "2026-11-01",
+          "kickoff_utc": "2026-11-01T11:30Z",
+          "comp": "ind.1",
+          "opp": "Sporting Club Delhi",
+          "is_home": true,
+          "hts": 2,
+          "htc": 0,
+          "fts": 2,
+          "ftc": 3,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401925411",
+          "date": "2026-11-20",
+          "kickoff_utc": "2026-11-20T14:00Z",
+          "comp": "ind.1",
+          "opp": "Bengaluru FC",
+          "is_home": false,
+          "hts": 0,
+          "htc": 0,
+          "fts": 0,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401935553",
+          "date": "2026-11-28",
+          "kickoff_utc": "2026-11-28T14:00Z",
+          "comp": "ind.1",
+          "opp": "Chennaiyin FC",
+          "is_home": false,
+          "hts": 0,
+          "htc": 2,
+          "fts": 0,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401925399",
+          "date": "2026-12-05",
+          "kickoff_utc": "2026-12-05T11:30Z",
+          "comp": "ind.1",
+          "opp": "FC GOA",
+          "is_home": false,
+          "hts": 0,
+          "htc": 0,
+          "fts": 0,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401925390",
+          "date": "2026-12-13",
+          "kickoff_utc": "2026-12-13T11:30Z",
+          "comp": "ind.1",
+          "opp": "East Bengal FC",
+          "is_home": true,
+          "hts": 0,
+          "htc": 2,
+          "fts": 0,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        }
+      ],
+      "last_espn_sync_utc": "2026-12-17T12:20:35Z"
+    },
+    "Mohun Bagan Super Giant": {
+      "league": "IND_2026",
+      "games": [
+        {
+          "id": "espn_sched_401925436",
+          "date": "2026-10-12",
+          "kickoff_utc": "2026-10-12T14:00Z",
+          "comp": "ind.1",
+          "opp": "NorthEast United FC",
+          "is_home": false,
+          "hts": 0,
+          "htc": 0,
+          "fts": 0,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401925434",
+          "date": "2026-10-16",
+          "kickoff_utc": "2026-10-16T14:00Z",
+          "comp": "ind.1",
+          "opp": "Sporting Club Delhi",
+          "is_home": false,
+          "hts": 0,
+          "htc": 1,
+          "fts": 2,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401925424",
+          "date": "2026-10-26",
+          "kickoff_utc": "2026-10-26T14:00Z",
+          "comp": "ind.1",
+          "opp": "Chennaiyin FC",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401925420",
+          "date": "2026-10-31",
+          "kickoff_utc": "2026-10-31T14:00Z",
+          "comp": "ind.1",
+          "opp": "Punjab FC",
+          "is_home": true,
+          "hts": 2,
+          "htc": 1,
+          "fts": 2,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401925416",
+          "date": "2026-11-05",
+          "kickoff_utc": "2026-11-05T14:00Z",
+          "comp": "ind.1",
+          "opp": "Odisha FC",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 3,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401925408",
+          "date": "2026-11-22",
+          "kickoff_utc": "2026-11-22T14:00Z",
+          "comp": "ind.1",
+          "opp": "Churchill Brothers",
+          "is_home": false,
+          "hts": 1,
+          "htc": 0,
+          "fts": 2,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401925404",
+          "date": "2026-11-29",
+          "kickoff_utc": "2026-11-29T14:00Z",
+          "comp": "ind.1",
+          "opp": "East Bengal FC",
+          "is_home": false,
+          "hts": 0,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401925398",
+          "date": "2026-12-05",
+          "kickoff_utc": "2026-12-05T14:00Z",
+          "comp": "ind.1",
+          "opp": "Inter Kashi",
+          "is_home": false,
+          "hts": 1,
+          "htc": 0,
+          "fts": 2,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401925394",
+          "date": "2026-12-09",
+          "kickoff_utc": "2026-12-09T14:00Z",
+          "comp": "ind.1",
+          "opp": "Bengaluru FC",
+          "is_home": true,
+          "hts": 0,
+          "htc": 1,
+          "fts": 0,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        }
+      ],
+      "last_espn_sync_utc": "2026-12-17T12:20:35Z"
     }
   }
 }
