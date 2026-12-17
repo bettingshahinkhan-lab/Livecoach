@@ -36,13 +36,13 @@
         "event_id": "401900848",
         "home_team": "Al Riyadh",
         "away_team": "Al Ittihad",
-        "oh": 5.0,
+        "oh": 4.9,
         "od": 4.7,
-        "oa": 1.54,
+        "oa": 1.56,
         "opening_oh": 5.5,
         "opening_oa": 1.5,
         "commence_time": "2026-12-17T14:45Z",
-        "captured_utc": "2026-12-17T13:35:25Z",
+        "captured_utc": "2026-12-17T13:45:31Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       },
@@ -56,7 +56,7 @@
         "opening_oh": 1.06,
         "opening_oa": 23.0,
         "commence_time": "2026-12-17T16:00Z",
-        "captured_utc": "2026-12-17T13:35:25Z",
+        "captured_utc": "2026-12-17T13:45:31Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       }
@@ -88,7 +88,7 @@
         "opening_oh": 1.44,
         "opening_oa": 6.5,
         "commence_time": "2026-12-17T20:00Z",
-        "captured_utc": "2026-12-17T13:35:25Z",
+        "captured_utc": "2026-12-17T13:45:31Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       },
@@ -96,13 +96,13 @@
         "event_id": "401915627",
         "home_team": "AS Monaco",
         "away_team": "Lincoln Red Imps",
-        "oh": 1.04,
-        "od": 18.0,
+        "oh": 1.05,
+        "od": 17.0,
         "oa": 31.0,
         "opening_oh": 1.05,
         "opening_oa": 29.0,
         "commence_time": "2026-12-17T20:00Z",
-        "captured_utc": "2026-12-17T13:35:25Z",
+        "captured_utc": "2026-12-17T13:45:31Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       },
@@ -110,13 +110,13 @@
         "event_id": "401915626",
         "home_team": "Atalanta",
         "away_team": "Mjällby AIF",
-        "oh": 1.14,
-        "od": 9.0,
+        "oh": 1.13,
+        "od": 9.5,
         "oa": 17.0,
         "opening_oh": 1.19,
         "opening_oa": 13.0,
         "commence_time": "2026-12-17T20:00Z",
-        "captured_utc": "2026-12-17T13:35:25Z",
+        "captured_utc": "2026-12-17T13:45:31Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       },
@@ -130,7 +130,7 @@
         "opening_oh": 1.87,
         "opening_oa": 3.85,
         "commence_time": "2026-12-17T20:00Z",
-        "captured_utc": "2026-12-17T13:35:25Z",
+        "captured_utc": "2026-12-17T13:45:31Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       },
@@ -138,13 +138,13 @@
         "event_id": "401915614",
         "home_team": "Braga",
         "away_team": "Egnatia",
-        "oh": 1.22,
-        "od": 6.5,
+        "oh": 1.21,
+        "od": 7.0,
         "oa": 13.0,
         "opening_oh": 1.24,
         "opening_oa": 12.0,
         "commence_time": "2026-12-17T20:00Z",
-        "captured_utc": "2026-12-17T13:35:25Z",
+        "captured_utc": "2026-12-17T13:45:31Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       },
@@ -152,13 +152,13 @@
         "event_id": "401915615",
         "home_team": "CSKA Sofia",
         "away_team": "FC Thun",
-        "oh": 1.65,
-        "od": 4.3,
-        "oa": 4.8,
+        "oh": 1.62,
+        "od": 4.5,
+        "oa": 4.9,
         "opening_oh": 1.67,
         "opening_oa": 4.7,
         "commence_time": "2026-12-17T20:00Z",
-        "captured_utc": "2026-12-17T13:35:25Z",
+        "captured_utc": "2026-12-17T13:45:31Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       },
@@ -172,7 +172,7 @@
         "opening_oh": 2.15,
         "opening_oa": 3.15,
         "commence_time": "2026-12-17T20:00Z",
-        "captured_utc": "2026-12-17T13:35:25Z",
+        "captured_utc": "2026-12-17T13:45:31Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       },
@@ -186,7 +186,7 @@
         "opening_oh": 1.12,
         "opening_oa": 17.0,
         "commence_time": "2026-12-17T20:00Z",
-        "captured_utc": "2026-12-17T13:35:25Z",
+        "captured_utc": "2026-12-17T13:45:31Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       },
@@ -200,7 +200,7 @@
         "opening_oh": 1.15,
         "opening_oa": 15.0,
         "commence_time": "2026-12-17T20:00Z",
-        "captured_utc": "2026-12-17T13:35:25Z",
+        "captured_utc": "2026-12-17T13:45:31Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       },
@@ -214,7 +214,7 @@
         "opening_oh": 5.75,
         "opening_oa": 1.51,
         "commence_time": "2026-12-17T20:00Z",
-        "captured_utc": "2026-12-17T13:35:25Z",
+        "captured_utc": "2026-12-17T13:45:31Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       },
@@ -228,7 +228,7 @@
         "opening_oh": 1.43,
         "opening_oa": 7.0,
         "commence_time": "2026-12-17T20:00Z",
-        "captured_utc": "2026-12-17T13:35:25Z",
+        "captured_utc": "2026-12-17T13:45:31Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       },
@@ -242,7 +242,7 @@
         "opening_oh": 1.67,
         "opening_oa": 4.7,
         "commence_time": "2026-12-17T20:00Z",
-        "captured_utc": "2026-12-17T13:35:25Z",
+        "captured_utc": "2026-12-17T13:45:31Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       },
@@ -256,7 +256,7 @@
         "opening_oh": 12.0,
         "opening_oa": 1.22,
         "commence_time": "2026-12-17T20:00Z",
-        "captured_utc": "2026-12-17T13:35:25Z",
+        "captured_utc": "2026-12-17T13:45:31Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       },
@@ -270,7 +270,7 @@
         "opening_oh": 2.3,
         "opening_oa": 2.8,
         "commence_time": "2026-12-17T20:00Z",
-        "captured_utc": "2026-12-17T13:35:25Z",
+        "captured_utc": "2026-12-17T13:45:31Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       },
@@ -284,7 +284,7 @@
         "opening_oh": 4.1,
         "opening_oa": 1.87,
         "commence_time": "2026-12-17T20:00Z",
-        "captured_utc": "2026-12-17T13:35:25Z",
+        "captured_utc": "2026-12-17T13:45:31Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       },
@@ -298,7 +298,7 @@
         "opening_oh": 2.25,
         "opening_oa": 3.0,
         "commence_time": "2026-12-17T20:00Z",
-        "captured_utc": "2026-12-17T13:35:25Z",
+        "captured_utc": "2026-12-17T13:45:31Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       },
@@ -312,7 +312,7 @@
         "opening_oh": 2.45,
         "opening_oa": 2.9,
         "commence_time": "2026-12-17T20:00Z",
-        "captured_utc": "2026-12-17T13:35:25Z",
+        "captured_utc": "2026-12-17T13:45:31Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       }
@@ -328,7 +328,7 @@
         "opening_oh": 3.1,
         "opening_oa": 2.1,
         "commence_time": "2026-12-17T20:00Z",
-        "captured_utc": "2026-12-17T13:35:25Z",
+        "captured_utc": "2026-12-17T13:45:31Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       }
@@ -358,7 +358,7 @@
         "opening_oh": 1.8,
         "opening_oa": 3.7,
         "commence_time": "2026-12-17T14:00Z",
-        "captured_utc": "2026-12-17T13:35:25Z",
+        "captured_utc": "2026-12-17T13:45:31Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       }
