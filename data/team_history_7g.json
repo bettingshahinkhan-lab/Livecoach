@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "Monster_Master_Backtest_v15.csv (2026-27 Season)",
-    "updated_utc": "2026-12-17T15:35:30Z",
+    "updated_utc": "2026-12-17T16:00:53Z",
     "leagues": [
       "E0_2026",
       "E1_2026",
@@ -28090,6 +28090,20 @@
           "ftc": 0,
           "own_odds": 0.0,
           "cor_ft": 0
+        },
+        {
+          "id": "espn_IND_401925384",
+          "date": "2026-12-17",
+          "kickoff_utc": "2026-12-17T14:00Z",
+          "comp": "IND",
+          "opp": "East Bengal FC",
+          "is_home": true,
+          "hts": 2,
+          "htc": 3,
+          "fts": 3,
+          "ftc": 3,
+          "own_odds": 1.69,
+          "cor_ft": 0
         }
       ],
       "last_espn_sync_utc": "2026-12-17T14:50:34Z"
@@ -28097,20 +28111,6 @@
     "East Bengal FC": {
       "league": "IND_2026",
       "games": [
-        {
-          "id": "espn_sched_401912803",
-          "date": "2026-10-13",
-          "kickoff_utc": "2026-10-13T13:45Z",
-          "comp": "afc.cup",
-          "opp": "Al-Shorta SC",
-          "is_home": true,
-          "hts": 2,
-          "htc": 1,
-          "fts": 2,
-          "ftc": 3,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
         {
           "id": "espn_sched_401925431",
           "date": "2026-10-18",
@@ -28263,6 +28263,20 @@
           "fts": 2,
           "ftc": 0,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_IND_401925384",
+          "date": "2026-12-17",
+          "kickoff_utc": "2026-12-17T14:00Z",
+          "comp": "IND",
+          "opp": "Bengaluru FC",
+          "is_home": false,
+          "hts": 3,
+          "htc": 2,
+          "fts": 3,
+          "ftc": 3,
+          "own_odds": 4.4,
           "cor_ft": 0
         }
       ],
