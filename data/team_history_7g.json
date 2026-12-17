@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "Monster_Master_Backtest_v15.csv (2026-27 Season)",
-    "updated_utc": "2026-12-17T21:05:51Z",
+    "updated_utc": "2026-12-17T21:10:38Z",
     "leagues": [
       "E0_2026",
       "E1_2026",
@@ -2409,7 +2409,7 @@
           "cor_ft": 0
         }
       ],
-      "last_espn_sync_utc": "2026-12-17T21:05:51Z"
+      "last_espn_sync_utc": "2026-12-17T21:10:38Z"
     },
     "Ath Bilbao": {
       "league": "SP1_2026",
@@ -10050,7 +10050,7 @@
           "cor_ft": 0
         }
       ],
-      "last_espn_sync_utc": "2026-12-17T21:05:51Z"
+      "last_espn_sync_utc": "2026-12-17T21:10:38Z"
     },
     "Frosinone": {
       "league": "I1_2026",
@@ -12146,7 +12146,7 @@
           "cor_ft": 0
         }
       ],
-      "last_espn_sync_utc": "2026-12-17T21:05:51Z"
+      "last_espn_sync_utc": "2026-12-17T21:10:38Z"
     },
     "Heerenveen": {
       "league": "N1_2026",
@@ -17569,7 +17569,7 @@
           "cor_ft": 0
         }
       ],
-      "last_espn_sync_utc": "2026-12-17T21:05:51Z"
+      "last_espn_sync_utc": "2026-12-17T21:10:38Z"
     },
     "Monza": {
       "league": "I1_2026",
@@ -23789,7 +23789,7 @@
           "cor_ft": 0
         }
       ],
-      "last_espn_sync_utc": "2026-12-17T21:05:51Z"
+      "last_espn_sync_utc": "2026-12-17T21:10:38Z"
     },
     "St. Gilloise": {
       "league": "B1_2026",
@@ -25337,7 +25337,7 @@
           "cor_ft": 0
         }
       ],
-      "last_espn_sync_utc": "2026-12-17T21:05:51Z"
+      "last_espn_sync_utc": "2026-12-17T21:10:38Z"
     },
     "Troyes": {
       "league": "F1_2026",
@@ -25635,7 +25635,7 @@
           "cor_ft": 0
         }
       ],
-      "last_espn_sync_utc": "2026-12-17T21:05:51Z"
+      "last_espn_sync_utc": "2026-12-17T21:10:38Z"
     },
     "Udinese": {
       "league": "I1_2026",
@@ -29673,7 +29673,7 @@
           "cor_ft": 0
         }
       ],
-      "last_espn_sync_utc": "2026-12-17T21:05:51Z"
+      "last_espn_sync_utc": "2026-12-17T21:10:38Z"
     },
     "Mjällby AIF": {
       "league": "UECL_2026",
@@ -29749,7 +29749,7 @@
           "cor_ft": 0
         }
       ],
-      "last_espn_sync_utc": "2026-12-17T21:05:51Z"
+      "last_espn_sync_utc": "2026-12-17T21:10:38Z"
     },
     "Borac Banja Luka": {
       "league": "UECL_2026",
@@ -29923,7 +29923,7 @@
           "cor_ft": 0
         }
       ],
-      "last_espn_sync_utc": "2026-12-17T21:05:51Z"
+      "last_espn_sync_utc": "2026-12-17T21:10:38Z"
     },
     "Riga FC": {
       "league": "UECL_2026",
@@ -30097,7 +30097,7 @@
           "cor_ft": 0
         }
       ],
-      "last_espn_sync_utc": "2026-12-17T21:05:51Z"
+      "last_espn_sync_utc": "2026-12-17T21:10:38Z"
     },
     "Braga": {
       "league": "UECL_2026",
@@ -30271,7 +30271,7 @@
           "cor_ft": 0
         }
       ],
-      "last_espn_sync_utc": "2026-12-17T21:05:51Z"
+      "last_espn_sync_utc": "2026-12-17T21:10:38Z"
     },
     "Egnatia": {
       "league": "UECL_2026",
@@ -30445,7 +30445,7 @@
           "cor_ft": 0
         }
       ],
-      "last_espn_sync_utc": "2026-12-17T21:05:51Z"
+      "last_espn_sync_utc": "2026-12-17T21:10:38Z"
     },
     "CSKA Sofia": {
       "league": "UECL_2026",
@@ -30619,7 +30619,7 @@
           "cor_ft": 0
         }
       ],
-      "last_espn_sync_utc": "2026-12-17T21:05:51Z"
+      "last_espn_sync_utc": "2026-12-17T21:10:38Z"
     },
     "FC Thun": {
       "league": "UECL_2026",
@@ -30779,7 +30779,7 @@
           "cor_ft": 0
         }
       ],
-      "last_espn_sync_utc": "2026-12-17T21:05:51Z"
+      "last_espn_sync_utc": "2026-12-17T21:10:38Z"
     },
     "FC Lugano": {
       "league": "UECL_2026",
@@ -30939,7 +30939,7 @@
           "cor_ft": 0
         }
       ],
-      "last_espn_sync_utc": "2026-12-17T21:05:51Z"
+      "last_espn_sync_utc": "2026-12-17T21:10:38Z"
     },
     "FC Nordsjælland": {
       "league": "UECL_2026",
@@ -31015,7 +31015,7 @@
           "cor_ft": 0
         }
       ],
-      "last_espn_sync_utc": "2026-12-17T21:05:51Z"
+      "last_espn_sync_utc": "2026-12-17T21:10:38Z"
     },
     "KuPS Kuopio": {
       "league": "UECL_2026",
@@ -31189,7 +31189,7 @@
           "cor_ft": 0
         }
       ],
-      "last_espn_sync_utc": "2026-12-17T21:05:51Z"
+      "last_espn_sync_utc": "2026-12-17T21:10:38Z"
     },
     "Kairat Almaty": {
       "league": "UECL_2026",
@@ -31363,7 +31363,7 @@
           "cor_ft": 0
         }
       ],
-      "last_espn_sync_utc": "2026-12-17T21:05:51Z"
+      "last_espn_sync_utc": "2026-12-17T21:10:38Z"
     },
     "Inter D'Escaldes": {
       "league": "UECL_2026",
@@ -31523,7 +31523,7 @@
           "cor_ft": 0
         }
       ],
-      "last_espn_sync_utc": "2026-12-17T21:05:51Z"
+      "last_espn_sync_utc": "2026-12-17T21:10:38Z"
     },
     "AGF": {
       "league": "UECL_2026",
@@ -31599,7 +31599,7 @@
           "cor_ft": 0
         }
       ],
-      "last_espn_sync_utc": "2026-12-17T21:05:51Z"
+      "last_espn_sync_utc": "2026-12-17T21:10:38Z"
     },
     "Pafos": {
       "league": "UECL_2026",
@@ -31759,7 +31759,7 @@
           "cor_ft": 0
         }
       ],
-      "last_espn_sync_utc": "2026-12-17T21:05:51Z"
+      "last_espn_sync_utc": "2026-12-17T21:10:38Z"
     },
     "Red Star Belgrade": {
       "league": "UECL_2026",
@@ -31933,7 +31933,7 @@
           "cor_ft": 0
         }
       ],
-      "last_espn_sync_utc": "2026-12-17T21:05:51Z"
+      "last_espn_sync_utc": "2026-12-17T21:10:38Z"
     },
     "Universitatea Craiova": {
       "league": "UECL_2026",
@@ -32009,7 +32009,7 @@
           "cor_ft": 0
         }
       ],
-      "last_espn_sync_utc": "2026-12-17T21:05:51Z"
+      "last_espn_sync_utc": "2026-12-17T21:10:38Z"
     },
     "F.C. København": {
       "league": "UECL_2026",
@@ -32183,7 +32183,7 @@
           "cor_ft": 0
         }
       ],
-      "last_espn_sync_utc": "2026-12-17T21:05:51Z"
+      "last_espn_sync_utc": "2026-12-17T21:10:38Z"
     },
     "Crewe Alexandra": {
       "league": "E3_2026",
@@ -32691,7 +32691,7 @@
           "cor_ft": 0
         }
       ],
-      "last_espn_sync_utc": "2026-12-17T21:05:51Z"
+      "last_espn_sync_utc": "2026-12-17T21:10:38Z"
     },
     "Iberia 1999": {
       "league": "UECL_2026",
@@ -32865,7 +32865,7 @@
           "cor_ft": 0
         }
       ],
-      "last_espn_sync_utc": "2026-12-17T21:05:51Z"
+      "last_espn_sync_utc": "2026-12-17T21:10:38Z"
     },
     "KAA Gent": {
       "league": "UECL_2026",
@@ -33387,7 +33387,7 @@
           "cor_ft": 0
         }
       ],
-      "last_espn_sync_utc": "2026-12-17T21:05:51Z"
+      "last_espn_sync_utc": "2026-12-17T21:10:38Z"
     }
   }
 }
