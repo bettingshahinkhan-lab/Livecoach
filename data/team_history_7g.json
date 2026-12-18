@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "Monster_Master_Backtest_v15.csv (2026-27 Season)",
-    "updated_utc": "2026-12-18T20:54:28Z",
+    "updated_utc": "2026-12-18T21:25:34Z",
     "leagues": [
       "E0_2026",
       "E1_2026",
@@ -3257,20 +3257,6 @@
       "league": "D1_2026",
       "games": [
         {
-          "id": "espn_sched_401884759",
-          "date": "2026-10-25",
-          "kickoff_utc": "2026-10-25T16:30Z",
-          "comp": "ger.1",
-          "opp": "SC Freiburg",
-          "is_home": false,
-          "hts": 2,
-          "htc": 0,
-          "fts": 3,
-          "ftc": 1,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
-        {
           "id": "csv_D1_2026_2026-10-31_Bayern_Munich_Dortmund",
           "date": "2026-10-31",
           "opp": "Dortmund",
@@ -3417,6 +3403,20 @@
           "fts": 1,
           "ftc": 3,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_D1_401884700",
+          "date": "2026-12-18",
+          "kickoff_utc": "2026-12-18T19:30Z",
+          "comp": "D1",
+          "opp": "Werder Bremen",
+          "is_home": true,
+          "hts": 1,
+          "htc": 0,
+          "fts": 2,
+          "ftc": 0,
+          "own_odds": 1.24,
           "cor_ft": 0
         }
       ],
@@ -27405,20 +27405,6 @@
       "league": "D1_2026",
       "games": [
         {
-          "id": "csv_D1_2026_2026-10-24_Mainz_Werder_Bremen",
-          "date": "2026-10-24",
-          "opp": "Mainz",
-          "is_home": false,
-          "hts": 2,
-          "htc": 1,
-          "fts": 3,
-          "ftc": 2,
-          "own_odds": 4.5,
-          "cor_ft": 6,
-          "kickoff_utc": "2026-10-24T00:00:00Z",
-          "comp": "ger.1"
-        },
-        {
           "id": "espn_sched_401917030",
           "date": "2026-10-27",
           "kickoff_utc": "2026-10-27T19:45Z",
@@ -27566,6 +27552,20 @@
           "fts": 0,
           "ftc": 3,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_D1_401884700",
+          "date": "2026-12-18",
+          "kickoff_utc": "2026-12-18T19:30Z",
+          "comp": "D1",
+          "opp": "Bayern Munich",
+          "is_home": false,
+          "hts": 0,
+          "htc": 1,
+          "fts": 0,
+          "ftc": 2,
+          "own_odds": 8.5,
           "cor_ft": 0
         }
       ],
@@ -38108,20 +38108,6 @@
       "league": "I2_2026",
       "games": [
         {
-          "id": "espn_sched_401899603",
-          "date": "2026-10-11",
-          "kickoff_utc": "2026-10-11T17:30Z",
-          "comp": "ita.2",
-          "opp": "Modena",
-          "is_home": false,
-          "hts": 2,
-          "htc": 1,
-          "fts": 2,
-          "ftc": 3,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
-        {
           "id": "espn_sched_401899595",
           "date": "2026-10-16",
           "kickoff_utc": "2026-10-16T18:30Z",
@@ -38274,6 +38260,20 @@
           "ftc": 1,
           "own_odds": 0.0,
           "cor_ft": 0
+        },
+        {
+          "id": "espn_I2_401899484",
+          "date": "2026-12-18",
+          "kickoff_utc": "2026-12-18T19:30Z",
+          "comp": "I2",
+          "opp": "Cremonese",
+          "is_home": true,
+          "hts": 0,
+          "htc": 1,
+          "fts": 2,
+          "ftc": 2,
+          "own_odds": 1.87,
+          "cor_ft": 0
         }
       ],
       "last_espn_sync_utc": "2026-12-18T20:20:33Z"
@@ -38281,20 +38281,6 @@
     "Cremonese": {
       "league": "I2_2026",
       "games": [
-        {
-          "id": "espn_sched_401899591",
-          "date": "2026-10-17",
-          "kickoff_utc": "2026-10-17T17:30Z",
-          "comp": "ita.2",
-          "opp": "Pisa",
-          "is_home": false,
-          "hts": 1,
-          "htc": 1,
-          "fts": 1,
-          "ftc": 3,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
         {
           "id": "espn_sched_401899586",
           "date": "2026-10-24",
@@ -38448,6 +38434,20 @@
           "ftc": 2,
           "own_odds": 0.0,
           "cor_ft": 0
+        },
+        {
+          "id": "espn_I2_401899484",
+          "date": "2026-12-18",
+          "kickoff_utc": "2026-12-18T19:30Z",
+          "comp": "I2",
+          "opp": "Hellas Verona",
+          "is_home": false,
+          "hts": 1,
+          "htc": 0,
+          "fts": 2,
+          "ftc": 2,
+          "own_odds": 4.2,
+          "cor_ft": 0
         }
       ],
       "last_espn_sync_utc": "2026-12-18T20:20:33Z"
@@ -38455,20 +38455,6 @@
     "Queen's Park": {
       "league": "SC1_2026",
       "games": [
-        {
-          "id": "espn_sched_401878553",
-          "date": "2026-10-13",
-          "kickoff_utc": "2026-10-13T18:45Z",
-          "comp": "sco.2",
-          "opp": "Inverness Caledonian Thistle",
-          "is_home": true,
-          "hts": 2,
-          "htc": 1,
-          "fts": 2,
-          "ftc": 1,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
         {
           "id": "espn_sched_401878544",
           "date": "2026-10-17",
@@ -38622,6 +38608,20 @@
           "ftc": 3,
           "own_odds": 0.0,
           "cor_ft": 0
+        },
+        {
+          "id": "espn_SC1_401878503",
+          "date": "2026-12-18",
+          "kickoff_utc": "2026-12-18T19:30Z",
+          "comp": "SC1",
+          "opp": "Raith Rovers",
+          "is_home": true,
+          "hts": 1,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 1,
+          "own_odds": 5.75,
+          "cor_ft": 0
         }
       ],
       "last_espn_sync_utc": "2026-12-18T20:25:32Z"
@@ -38629,20 +38629,6 @@
     "Raith Rovers": {
       "league": "SC1_2026",
       "games": [
-        {
-          "id": "espn_sched_401878556",
-          "date": "2026-10-03",
-          "kickoff_utc": "2026-10-03T14:00Z",
-          "comp": "sco.2",
-          "opp": "Greenock Morton",
-          "is_home": false,
-          "hts": 1,
-          "htc": 0,
-          "fts": 2,
-          "ftc": 1,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
         {
           "id": "espn_sched_401878547",
           "date": "2026-10-10",
@@ -38795,6 +38781,20 @@
           "fts": 2,
           "ftc": 3,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_SC1_401878503",
+          "date": "2026-12-18",
+          "kickoff_utc": "2026-12-18T19:30Z",
+          "comp": "SC1",
+          "opp": "Queen's Park",
+          "is_home": false,
+          "hts": 0,
+          "htc": 1,
+          "fts": 1,
+          "ftc": 1,
+          "own_odds": 1.61,
           "cor_ft": 0
         }
       ],
