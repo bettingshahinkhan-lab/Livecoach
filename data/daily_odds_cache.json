@@ -676,7 +676,7 @@
         "opening_oh": 2.5,
         "opening_oa": 2.7,
         "commence_time": "2026-12-19T04:00Z",
-        "captured_utc": "2026-12-18T19:40:37Z",
+        "captured_utc": "2026-12-18T21:10:36Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       },
@@ -690,7 +690,7 @@
         "opening_oh": 2.45,
         "opening_oa": 2.95,
         "commence_time": "2026-12-19T04:00Z",
-        "captured_utc": "2026-12-18T19:40:37Z",
+        "captured_utc": "2026-12-18T21:10:36Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       }
@@ -714,13 +714,13 @@
         "event_id": "401892121",
         "home_team": "Wellington Phoenix",
         "away_team": "Auckland FC",
-        "oh": 2.1,
-        "od": 3.55,
-        "oa": 3.4,
+        "oh": 2.05,
+        "od": 3.5,
+        "oa": 3.5,
         "opening_oh": 2.05,
         "opening_oa": 3.35,
         "commence_time": "2026-12-19T04:00Z",
-        "captured_utc": "2026-12-18T19:40:37Z",
+        "captured_utc": "2026-12-18T21:10:36Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       }
@@ -736,7 +736,7 @@
         "opening_oh": 1.48,
         "opening_oa": 5.75,
         "commence_time": "2026-12-19T02:00Z",
-        "captured_utc": "2026-12-18T19:40:37Z",
+        "captured_utc": "2026-12-18T21:10:36Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       }
