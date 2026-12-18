@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "Monster_Master_Backtest_v15.csv (2026-27 Season)",
-    "updated_utc": "2026-12-18T13:50:41Z",
+    "updated_utc": "2026-12-18T14:55:28Z",
     "leagues": [
       "E0_2026",
       "E1_2026",
@@ -28810,20 +28810,6 @@
       "league": "KSA_2026",
       "games": [
         {
-          "id": "espn_sched_401900893",
-          "date": "2026-10-20",
-          "kickoff_utc": "2026-10-20T15:00Z",
-          "comp": "ksa.1",
-          "opp": "Al Riyadh",
-          "is_home": true,
-          "hts": 1,
-          "htc": 0,
-          "fts": 1,
-          "ftc": 0,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
-        {
           "id": "espn_sched_401900890",
           "date": "2026-10-23",
           "kickoff_utc": "2026-10-23T15:30Z",
@@ -28975,6 +28961,20 @@
           "fts": 0,
           "ftc": 2,
           "own_odds": 5.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_KSA_401900849",
+          "date": "2026-12-18",
+          "kickoff_utc": "2026-12-18T13:00Z",
+          "comp": "KSA",
+          "opp": "Al Khaleej",
+          "is_home": false,
+          "hts": 3,
+          "htc": 0,
+          "fts": 5,
+          "ftc": 1,
+          "own_odds": 2.2,
           "cor_ft": 0
         }
       ],
@@ -33630,20 +33630,6 @@
       "league": "KSA_2026",
       "games": [
         {
-          "id": "espn_sched_401900382",
-          "date": "2026-08-28",
-          "kickoff_utc": "2026-08-28T18:00Z",
-          "comp": "ksa.1",
-          "opp": "Al Hilal",
-          "is_home": true,
-          "hts": 1,
-          "htc": 5,
-          "fts": 1,
-          "ftc": 5,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
-        {
           "id": "espn_sched_401900373",
           "date": "2026-09-03",
           "kickoff_utc": "2026-09-03T16:30Z",
@@ -33795,6 +33781,20 @@
           "fts": 1,
           "ftc": 3,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_KSA_401900849",
+          "date": "2026-12-18",
+          "kickoff_utc": "2026-12-18T13:00Z",
+          "comp": "KSA",
+          "opp": "Al Riyadh",
+          "is_home": true,
+          "hts": 0,
+          "htc": 3,
+          "fts": 1,
+          "ftc": 5,
+          "own_odds": 3.0,
           "cor_ft": 0
         }
       ],
