@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "Monster_Master_Backtest_v15.csv (2026-27 Season)",
-    "updated_utc": "2026-12-18T20:20:33Z",
+    "updated_utc": "2026-12-18T20:25:32Z",
     "leagues": [
       "E0_2026",
       "E1_2026",
@@ -16,7 +16,7 @@
       "SC0_2026",
       "G1_2026"
     ],
-    "teams_count": 279
+    "teams_count": 281
   },
   "teams": {
     "AEK": {
@@ -36829,20 +36829,6 @@
       "league": "N2_2026",
       "games": [
         {
-          "id": "espn_sched_401875906",
-          "date": "2026-10-03",
-          "kickoff_utc": "2026-10-03T14:30Z",
-          "comp": "ned.2",
-          "opp": "TOP Oss",
-          "is_home": false,
-          "hts": 1,
-          "htc": 1,
-          "fts": 1,
-          "ftc": 4,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
-        {
           "id": "espn_sched_401875898",
           "date": "2026-10-09",
           "kickoff_utc": "2026-10-09T18:00Z",
@@ -36995,6 +36981,20 @@
           "ftc": 4,
           "own_odds": 0.0,
           "cor_ft": 0
+        },
+        {
+          "id": "espn_N2_401876074",
+          "date": "2026-12-18",
+          "kickoff_utc": "2026-12-18T19:00Z",
+          "comp": "N2",
+          "opp": "TOP Oss",
+          "is_home": true,
+          "hts": 1,
+          "htc": 2,
+          "fts": 1,
+          "ftc": 4,
+          "own_odds": 2.35,
+          "cor_ft": 0
         }
       ],
       "last_espn_sync_utc": "2026-12-18T19:50:34Z"
@@ -37002,20 +37002,6 @@
     "TOP Oss": {
       "league": "N2_2026",
       "games": [
-        {
-          "id": "espn_sched_401875896",
-          "date": "2026-10-09",
-          "kickoff_utc": "2026-10-09T18:00Z",
-          "comp": "ned.2",
-          "opp": "Helmond Sport",
-          "is_home": true,
-          "hts": 2,
-          "htc": 1,
-          "fts": 3,
-          "ftc": 1,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
         {
           "id": "espn_sched_401875894",
           "date": "2026-10-16",
@@ -37168,6 +37154,20 @@
           "fts": 2,
           "ftc": 0,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_N2_401876074",
+          "date": "2026-12-18",
+          "kickoff_utc": "2026-12-18T19:00Z",
+          "comp": "N2",
+          "opp": "MVV Maastricht",
+          "is_home": false,
+          "hts": 2,
+          "htc": 1,
+          "fts": 4,
+          "ftc": 1,
+          "own_odds": 2.8,
           "cor_ft": 0
         }
       ],
@@ -38216,6 +38216,354 @@
         }
       ],
       "last_espn_sync_utc": "2026-12-18T20:20:33Z"
+    },
+    "Queen's Park": {
+      "league": "SC1_2026",
+      "games": [
+        {
+          "id": "espn_sched_401878553",
+          "date": "2026-10-13",
+          "kickoff_utc": "2026-10-13T18:45Z",
+          "comp": "sco.2",
+          "opp": "Inverness Caledonian Thistle",
+          "is_home": true,
+          "hts": 2,
+          "htc": 1,
+          "fts": 2,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401878544",
+          "date": "2026-10-17",
+          "kickoff_utc": "2026-10-17T14:00Z",
+          "comp": "sco.2",
+          "opp": "Greenock Morton",
+          "is_home": false,
+          "hts": 0,
+          "htc": 2,
+          "fts": 0,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401878538",
+          "date": "2026-10-24",
+          "kickoff_utc": "2026-10-24T14:00Z",
+          "comp": "sco.2",
+          "opp": "Dunfermline Athletic",
+          "is_home": true,
+          "hts": 0,
+          "htc": 1,
+          "fts": 0,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401878535",
+          "date": "2026-10-31",
+          "kickoff_utc": "2026-10-31T15:00Z",
+          "comp": "sco.2",
+          "opp": "Ayr United",
+          "is_home": false,
+          "hts": 0,
+          "htc": 1,
+          "fts": 2,
+          "ftc": 3,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401930422",
+          "date": "2026-11-03",
+          "kickoff_utc": "2026-11-03T19:45Z",
+          "comp": "sco.challenge",
+          "opp": "Aberdeen B",
+          "is_home": false,
+          "hts": 1,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401878528",
+          "date": "2026-11-07",
+          "kickoff_utc": "2026-11-07T15:00Z",
+          "comp": "sco.2",
+          "opp": "Partick Thistle",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 0,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401878522",
+          "date": "2026-11-14",
+          "kickoff_utc": "2026-11-14T15:00Z",
+          "comp": "sco.2",
+          "opp": "Stenhousemuir",
+          "is_home": false,
+          "hts": 0,
+          "htc": 1,
+          "fts": 0,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401878518",
+          "date": "2026-11-21",
+          "kickoff_utc": "2026-11-21T15:00Z",
+          "comp": "sco.2",
+          "opp": "Livingston",
+          "is_home": true,
+          "hts": 1,
+          "htc": 1,
+          "fts": 1,
+          "ftc": 4,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401933258",
+          "date": "2026-11-24",
+          "kickoff_utc": "2026-11-24T19:45Z",
+          "comp": "sco.challenge",
+          "opp": "Clydebank",
+          "is_home": false,
+          "hts": 1,
+          "htc": 2,
+          "fts": 3,
+          "ftc": 3,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401931683",
+          "date": "2026-11-28",
+          "kickoff_utc": "2026-11-28T15:00Z",
+          "comp": "sco.tennents",
+          "opp": "Spartans FC",
+          "is_home": true,
+          "hts": 1,
+          "htc": 1,
+          "fts": 4,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401878513",
+          "date": "2026-12-05",
+          "kickoff_utc": "2026-12-05T15:00Z",
+          "comp": "sco.2",
+          "opp": "Arbroath",
+          "is_home": true,
+          "hts": 0,
+          "htc": 3,
+          "fts": 1,
+          "ftc": 3,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401878508",
+          "date": "2026-12-12",
+          "kickoff_utc": "2026-12-12T15:00Z",
+          "comp": "sco.2",
+          "opp": "Inverness Caledonian Thistle",
+          "is_home": false,
+          "hts": 0,
+          "htc": 1,
+          "fts": 0,
+          "ftc": 3,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        }
+      ],
+      "last_espn_sync_utc": "2026-12-18T20:25:32Z"
+    },
+    "Raith Rovers": {
+      "league": "SC1_2026",
+      "games": [
+        {
+          "id": "espn_sched_401878556",
+          "date": "2026-10-03",
+          "kickoff_utc": "2026-10-03T14:00Z",
+          "comp": "sco.2",
+          "opp": "Greenock Morton",
+          "is_home": false,
+          "hts": 1,
+          "htc": 0,
+          "fts": 2,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401878547",
+          "date": "2026-10-10",
+          "kickoff_utc": "2026-10-10T14:00Z",
+          "comp": "sco.2",
+          "opp": "Queen's Park",
+          "is_home": true,
+          "hts": 1,
+          "htc": 0,
+          "fts": 2,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401878542",
+          "date": "2026-10-17",
+          "kickoff_utc": "2026-10-17T14:00Z",
+          "comp": "sco.2",
+          "opp": "Stenhousemuir",
+          "is_home": false,
+          "hts": 0,
+          "htc": 1,
+          "fts": 1,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401878537",
+          "date": "2026-10-24",
+          "kickoff_utc": "2026-10-24T14:00Z",
+          "comp": "sco.2",
+          "opp": "Inverness Caledonian Thistle",
+          "is_home": true,
+          "hts": 0,
+          "htc": 2,
+          "fts": 0,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401878536",
+          "date": "2026-10-31",
+          "kickoff_utc": "2026-10-31T15:00Z",
+          "comp": "sco.2",
+          "opp": "Arbroath",
+          "is_home": false,
+          "hts": 3,
+          "htc": 0,
+          "fts": 4,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401930409",
+          "date": "2026-11-03",
+          "kickoff_utc": "2026-11-03T19:45Z",
+          "comp": "sco.challenge",
+          "opp": "Hamilton Academical",
+          "is_home": false,
+          "hts": 1,
+          "htc": 1,
+          "fts": 1,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401878527",
+          "date": "2026-11-06",
+          "kickoff_utc": "2026-11-06T19:30Z",
+          "comp": "sco.2",
+          "opp": "Dunfermline Athletic",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 0,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401878526",
+          "date": "2026-11-14",
+          "kickoff_utc": "2026-11-14T15:00Z",
+          "comp": "sco.2",
+          "opp": "Ayr United",
+          "is_home": false,
+          "hts": 0,
+          "htc": 2,
+          "fts": 1,
+          "ftc": 3,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401878517",
+          "date": "2026-11-21",
+          "kickoff_utc": "2026-11-21T15:00Z",
+          "comp": "sco.2",
+          "opp": "Partick Thistle",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 0,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401931691",
+          "date": "2026-11-28",
+          "kickoff_utc": "2026-11-28T15:00Z",
+          "comp": "sco.tennents",
+          "opp": "Troon",
+          "is_home": false,
+          "hts": 1,
+          "htc": 0,
+          "fts": 3,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401878515",
+          "date": "2026-12-04",
+          "kickoff_utc": "2026-12-04T19:30Z",
+          "comp": "sco.2",
+          "opp": "Livingston",
+          "is_home": false,
+          "hts": 1,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 3,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401878507",
+          "date": "2026-12-12",
+          "kickoff_utc": "2026-12-12T15:00Z",
+          "comp": "sco.2",
+          "opp": "Greenock Morton",
+          "is_home": true,
+          "hts": 0,
+          "htc": 1,
+          "fts": 2,
+          "ftc": 3,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        }
+      ],
+      "last_espn_sync_utc": "2026-12-18T20:25:32Z"
     }
   }
 }
