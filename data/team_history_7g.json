@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "Monster_Master_Backtest_v15.csv (2026-27 Season)",
-    "updated_utc": "2026-12-18T16:45:36Z",
+    "updated_utc": "2026-12-18T17:50:35Z",
     "leagues": [
       "E0_2026",
       "E1_2026",
@@ -9385,78 +9385,6 @@
       "league": "T1_2026",
       "games": [
         {
-          "id": "csv_T1_2026_2026-08-30_Samsunspor_Fenerbahce",
-          "date": "2026-08-30",
-          "opp": "Samsunspor",
-          "is_home": false,
-          "hts": 1,
-          "htc": 0,
-          "fts": 2,
-          "ftc": 0,
-          "own_odds": 1.56,
-          "cor_ft": 6
-        },
-        {
-          "id": "csv_T1_2026_2026-09-05_Fenerbahce_Besiktas",
-          "date": "2026-09-05",
-          "opp": "Besiktas",
-          "is_home": true,
-          "hts": 1,
-          "htc": 1,
-          "fts": 1,
-          "ftc": 2,
-          "own_odds": 1.76,
-          "cor_ft": 2
-        },
-        {
-          "id": "csv_T1_2026_2026-09-14_Gaziantep_Fenerbahce",
-          "date": "2026-09-14",
-          "opp": "Gaziantep",
-          "is_home": false,
-          "hts": 0,
-          "htc": 0,
-          "fts": 0,
-          "ftc": 0,
-          "own_odds": 1.51,
-          "cor_ft": 6
-        },
-        {
-          "id": "csv_T1_2026_2026-09-20_Fenerbahce_Eyupspor",
-          "date": "2026-09-20",
-          "opp": "Eyupspor",
-          "is_home": true,
-          "hts": 5,
-          "htc": 0,
-          "fts": 8,
-          "ftc": 0,
-          "own_odds": 1.15,
-          "cor_ft": 8
-        },
-        {
-          "id": "csv_T1_2026_2026-10-10_Rizespor_Fenerbahce",
-          "date": "2026-10-10",
-          "opp": "Rizespor",
-          "is_home": false,
-          "hts": 1,
-          "htc": 0,
-          "fts": 3,
-          "ftc": 0,
-          "own_odds": 1.62,
-          "cor_ft": 5
-        },
-        {
-          "id": "csv_T1_2026_2026-10-17_Fenerbahce_Alanyaspor",
-          "date": "2026-10-17",
-          "opp": "Alanyaspor",
-          "is_home": true,
-          "hts": 1,
-          "htc": 0,
-          "fts": 3,
-          "ftc": 0,
-          "own_odds": 1.25,
-          "cor_ft": 4
-        },
-        {
           "id": "csv_T1_2026_2026-10-26_Galatasaray_Fenerbahce",
           "date": "2026-10-26",
           "opp": "Galatasaray",
@@ -9466,7 +9394,9 @@
           "fts": 1,
           "ftc": 2,
           "own_odds": 2.75,
-          "cor_ft": 4
+          "cor_ft": 4,
+          "kickoff_utc": "2026-10-26T00:00:00Z",
+          "comp": "tur.1"
         },
         {
           "id": "csv_T1_2026_2026-10-31_Fenerbahce_Goztep",
@@ -9478,7 +9408,36 @@
           "fts": 1,
           "ftc": 2,
           "own_odds": 1.27,
-          "cor_ft": 5
+          "cor_ft": 5,
+          "kickoff_utc": "2026-10-31T00:00:00Z"
+        },
+        {
+          "id": "espn_sched_401888258",
+          "date": "2026-10-31",
+          "kickoff_utc": "2026-10-31T16:00Z",
+          "comp": "tur.1",
+          "opp": "Goztepe",
+          "is_home": true,
+          "hts": 1,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401915382",
+          "date": "2026-11-04",
+          "kickoff_utc": "2026-11-04T17:45Z",
+          "comp": "uefa.champions",
+          "opp": "Liverpool",
+          "is_home": true,
+          "hts": 1,
+          "htc": 1,
+          "fts": 3,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
         },
         {
           "id": "csv_T1_2026_2026-11-08_Corum_Fenerbahce",
@@ -9490,7 +9449,22 @@
           "fts": 5,
           "ftc": 0,
           "own_odds": 1.68,
-          "cor_ft": 1
+          "cor_ft": 1,
+          "kickoff_utc": "2026-11-08T00:00:00Z"
+        },
+        {
+          "id": "espn_sched_401888372",
+          "date": "2026-11-08",
+          "kickoff_utc": "2026-11-08T13:00Z",
+          "comp": "tur.1",
+          "opp": "Çorum FK",
+          "is_home": false,
+          "hts": 2,
+          "htc": 0,
+          "fts": 5,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
         },
         {
           "id": "csv_T1_2026_2026-11-21_Kocaelispor_Fenerbahce",
@@ -9502,9 +9476,82 @@
           "fts": 2,
           "ftc": 2,
           "own_odds": 1.51,
-          "cor_ft": 5
+          "cor_ft": 5,
+          "kickoff_utc": "2026-11-21T00:00:00Z",
+          "comp": "tur.1"
+        },
+        {
+          "id": "espn_sched_401915375",
+          "date": "2026-11-25",
+          "kickoff_utc": "2026-11-25T20:00Z",
+          "comp": "uefa.champions",
+          "opp": "Shakhtar Donetsk",
+          "is_home": false,
+          "hts": 0,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401888238",
+          "date": "2026-11-29",
+          "kickoff_utc": "2026-11-29T16:00Z",
+          "comp": "tur.1",
+          "opp": "Erzurum BB",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 3,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401888234",
+          "date": "2026-12-05",
+          "kickoff_utc": "2026-12-05T16:00Z",
+          "comp": "tur.1",
+          "opp": "Istanbul Basaksehir",
+          "is_home": false,
+          "hts": 0,
+          "htc": 1,
+          "fts": 2,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401915281",
+          "date": "2026-12-09",
+          "kickoff_utc": "2026-12-09T20:00Z",
+          "comp": "uefa.champions",
+          "opp": "LASK Linz",
+          "is_home": false,
+          "hts": 1,
+          "htc": 0,
+          "fts": 2,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401888223",
+          "date": "2026-12-13",
+          "kickoff_utc": "2026-12-13T16:00Z",
+          "comp": "tur.1",
+          "opp": "Trabzonspor",
+          "is_home": true,
+          "hts": 1,
+          "htc": 1,
+          "fts": 3,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
         }
-      ]
+      ],
+      "last_espn_sync_utc": "2026-12-18T17:50:35Z"
     },
     "Feyenoord": {
       "league": "N1_2026",
@@ -13278,30 +13325,6 @@
       "league": "T1_2026",
       "games": [
         {
-          "id": "csv_T1_2026_2026-08-30_Buyuksehyr_Kasimpasa",
-          "date": "2026-08-30",
-          "opp": "Buyuksehyr",
-          "is_home": false,
-          "hts": 0,
-          "htc": 1,
-          "fts": 1,
-          "ftc": 1,
-          "own_odds": 5.25,
-          "cor_ft": 3
-        },
-        {
-          "id": "csv_T1_2026_2026-09-06_Kasimpasa_Amedspor",
-          "date": "2026-09-06",
-          "opp": "Amedspor",
-          "is_home": true,
-          "hts": 1,
-          "htc": 0,
-          "fts": 2,
-          "ftc": 2,
-          "own_odds": 2.1,
-          "cor_ft": 2
-        },
-        {
           "id": "csv_T1_2026_2026-09-13_Genclerbirligi_Kasimpasa",
           "date": "2026-09-13",
           "opp": "Genclerbirligi",
@@ -13311,7 +13334,9 @@
           "fts": 2,
           "ftc": 1,
           "own_odds": 3.1,
-          "cor_ft": 9
+          "cor_ft": 9,
+          "kickoff_utc": "2026-09-13T00:00:00Z",
+          "comp": "tur.1"
         },
         {
           "id": "csv_T1_2026_2026-09-18_Kasimpasa_Konyaspor",
@@ -13323,7 +13348,9 @@
           "fts": 0,
           "ftc": 0,
           "own_odds": 2.3,
-          "cor_ft": 6
+          "cor_ft": 6,
+          "kickoff_utc": "2026-09-18T00:00:00Z",
+          "comp": "tur.1"
         },
         {
           "id": "csv_T1_2026_2026-10-09_Galatasaray_Kasimpasa",
@@ -13335,7 +13362,9 @@
           "fts": 1,
           "ftc": 3,
           "own_odds": 10.0,
-          "cor_ft": 1
+          "cor_ft": 1,
+          "kickoff_utc": "2026-10-09T00:00:00Z",
+          "comp": "tur.1"
         },
         {
           "id": "csv_T1_2026_2026-10-18_Kasimpasa_Samsunspor",
@@ -13347,7 +13376,9 @@
           "fts": 4,
           "ftc": 1,
           "own_odds": 2.35,
-          "cor_ft": 9
+          "cor_ft": 9,
+          "kickoff_utc": "2026-10-18T00:00:00Z",
+          "comp": "tur.1"
         },
         {
           "id": "csv_T1_2026_2026-10-24_Eyupspor_Kasimpasa",
@@ -13359,7 +13390,9 @@
           "fts": 1,
           "ftc": 0,
           "own_odds": 1.53,
-          "cor_ft": 5
+          "cor_ft": 5,
+          "kickoff_utc": "2026-10-24T00:00:00Z",
+          "comp": "tur.1"
         },
         {
           "id": "csv_T1_2026_2026-11-01_Kasimpasa_Besiktas",
@@ -13371,7 +13404,9 @@
           "fts": 2,
           "ftc": 2,
           "own_odds": 4.75,
-          "cor_ft": 5
+          "cor_ft": 5,
+          "kickoff_utc": "2026-11-01T00:00:00Z",
+          "comp": "tur.1"
         },
         {
           "id": "csv_T1_2026_2026-11-06_Gaziantep_Kasimpasa",
@@ -13383,7 +13418,22 @@
           "fts": 2,
           "ftc": 0,
           "own_odds": 2.65,
-          "cor_ft": 2
+          "cor_ft": 2,
+          "kickoff_utc": "2026-11-06T00:00:00Z"
+        },
+        {
+          "id": "espn_sched_401888256",
+          "date": "2026-11-06",
+          "kickoff_utc": "2026-11-06T17:00Z",
+          "comp": "tur.1",
+          "opp": "Gaziantep FK",
+          "is_home": false,
+          "hts": 2,
+          "htc": 0,
+          "fts": 2,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
         },
         {
           "id": "csv_T1_2026_2026-11-22_Kasimpasa_Alanyaspor",
@@ -13395,9 +13445,54 @@
           "fts": 2,
           "ftc": 1,
           "own_odds": 1.9,
-          "cor_ft": 4
+          "cor_ft": 4,
+          "kickoff_utc": "2026-11-22T00:00:00Z",
+          "comp": "tur.1"
+        },
+        {
+          "id": "espn_sched_401888240",
+          "date": "2026-11-27",
+          "kickoff_utc": "2026-11-27T17:00Z",
+          "comp": "tur.1",
+          "opp": "Caykur Rizespor",
+          "is_home": false,
+          "hts": 1,
+          "htc": 1,
+          "fts": 2,
+          "ftc": 3,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401888235",
+          "date": "2026-12-07",
+          "kickoff_utc": "2026-12-07T17:00Z",
+          "comp": "tur.1",
+          "opp": "Goztepe",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401888221",
+          "date": "2026-12-12",
+          "kickoff_utc": "2026-12-12T10:30Z",
+          "comp": "tur.1",
+          "opp": "Erzurum BB",
+          "is_home": false,
+          "hts": 1,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
         }
-      ]
+      ],
+      "last_espn_sync_utc": "2026-12-18T17:50:35Z"
     },
     "Kifisia": {
       "league": "G1_2026",
