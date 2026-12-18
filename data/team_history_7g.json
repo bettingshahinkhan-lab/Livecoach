@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "Monster_Master_Backtest_v15.csv (2026-27 Season)",
-    "updated_utc": "2026-12-18T17:50:35Z",
+    "updated_utc": "2026-12-18T18:20:32Z",
     "leagues": [
       "E0_2026",
       "E1_2026",
@@ -16,7 +16,7 @@
       "SC0_2026",
       "G1_2026"
     ],
-    "teams_count": 258
+    "teams_count": 262
   },
   "teams": {
     "AEK": {
@@ -10104,30 +10104,6 @@
       "league": "I1_2026",
       "games": [
         {
-          "id": "csv_I1_2026_2026-09-12_Genoa_Frosinone",
-          "date": "2026-09-12",
-          "opp": "Genoa",
-          "is_home": false,
-          "hts": 1,
-          "htc": 0,
-          "fts": 1,
-          "ftc": 1,
-          "own_odds": 3.6,
-          "cor_ft": 9
-        },
-        {
-          "id": "csv_I1_2026_2026-09-20_Frosinone_Como",
-          "date": "2026-09-20",
-          "opp": "Como",
-          "is_home": true,
-          "hts": 2,
-          "htc": 0,
-          "fts": 2,
-          "ftc": 0,
-          "own_odds": 6.0,
-          "cor_ft": 7
-        },
-        {
           "id": "csv_I1_2026_2026-10-10_Napoli_Frosinone",
           "date": "2026-10-10",
           "opp": "Napoli",
@@ -10137,7 +10113,9 @@
           "fts": 0,
           "ftc": 3,
           "own_odds": 7.0,
-          "cor_ft": 4
+          "cor_ft": 4,
+          "kickoff_utc": "2026-10-10T00:00:00Z",
+          "comp": "ita.1"
         },
         {
           "id": "csv_I1_2026_2026-10-16_Frosinone_Sassuolo",
@@ -10149,7 +10127,9 @@
           "fts": 4,
           "ftc": 2,
           "own_odds": 2.3,
-          "cor_ft": 5
+          "cor_ft": 5,
+          "kickoff_utc": "2026-10-16T00:00:00Z",
+          "comp": "ita.1"
         },
         {
           "id": "csv_I1_2026_2026-10-25_Atalanta_Frosinone",
@@ -10161,7 +10141,9 @@
           "fts": 4,
           "ftc": 4,
           "own_odds": 3.8,
-          "cor_ft": 9
+          "cor_ft": 9,
+          "kickoff_utc": "2026-10-25T00:00:00Z",
+          "comp": "ita.1"
         },
         {
           "id": "csv_I1_2026_2026-10-29_Frosinone_Lecce",
@@ -10173,7 +10155,9 @@
           "fts": 5,
           "ftc": 1,
           "own_odds": 1.65,
-          "cor_ft": 10
+          "cor_ft": 10,
+          "kickoff_utc": "2026-10-29T00:00:00Z",
+          "comp": "ita.1"
         },
         {
           "id": "csv_I1_2026_2026-11-01_Frosinone_Torino",
@@ -10185,7 +10169,9 @@
           "fts": 2,
           "ftc": 0,
           "own_odds": 2.15,
-          "cor_ft": 7
+          "cor_ft": 7,
+          "kickoff_utc": "2026-11-01T00:00:00Z",
+          "comp": "ita.1"
         },
         {
           "id": "csv_I1_2026_2026-11-07_Cagliari_Frosinone",
@@ -10197,7 +10183,9 @@
           "fts": 0,
           "ftc": 1,
           "own_odds": 2.5,
-          "cor_ft": 13
+          "cor_ft": 13,
+          "kickoff_utc": "2026-11-07T00:00:00Z",
+          "comp": "ita.1"
         },
         {
           "id": "csv_I1_2026_2026-11-22_Milan_Frosinone",
@@ -10209,7 +10197,36 @@
           "fts": 1,
           "ftc": 5,
           "own_odds": 5.25,
-          "cor_ft": 9
+          "cor_ft": 9,
+          "kickoff_utc": "2026-11-22T00:00:00Z"
+        },
+        {
+          "id": "espn_sched_401874989",
+          "date": "2026-11-22",
+          "kickoff_utc": "2026-11-22T17:00Z",
+          "comp": "ita.1",
+          "opp": "AC Milan",
+          "is_home": false,
+          "hts": 1,
+          "htc": 2,
+          "fts": 1,
+          "ftc": 5,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401875081",
+          "date": "2026-11-28",
+          "kickoff_utc": "2026-11-28T14:00Z",
+          "comp": "ita.1",
+          "opp": "Parma",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 3,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
         },
         {
           "id": "csv_I1_2026_2026-12-05_Frosinone_Inter",
@@ -10221,9 +10238,39 @@
           "fts": 4,
           "ftc": 4,
           "own_odds": 5.2,
+          "cor_ft": 0,
+          "kickoff_utc": "2026-12-05T00:00:00Z"
+        },
+        {
+          "id": "espn_sched_401875023",
+          "date": "2026-12-05",
+          "kickoff_utc": "2026-12-05T17:00Z",
+          "comp": "ita.1",
+          "opp": "Internazionale",
+          "is_home": true,
+          "hts": 4,
+          "htc": 1,
+          "fts": 4,
+          "ftc": 4,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401874775",
+          "date": "2026-12-11",
+          "kickoff_utc": "2026-12-11T19:45Z",
+          "comp": "ita.1",
+          "opp": "Udinese",
+          "is_home": false,
+          "hts": 2,
+          "htc": 1,
+          "fts": 3,
+          "ftc": 2,
+          "own_odds": 0.0,
           "cor_ft": 0
         }
-      ]
+      ],
+      "last_espn_sync_utc": "2026-12-18T18:20:32Z"
     },
     "Fulham": {
       "league": "E0_2026",
@@ -14248,18 +14295,6 @@
       "league": "I1_2026",
       "games": [
         {
-          "id": "csv_I1_2026_2026-09-12_Lazio_Milan",
-          "date": "2026-09-12",
-          "opp": "Milan",
-          "is_home": true,
-          "hts": 2,
-          "htc": 0,
-          "fts": 2,
-          "ftc": 2,
-          "own_odds": 3.4,
-          "cor_ft": 2
-        },
-        {
           "id": "csv_I1_2026_2026-09-19_Venezia_Lazio",
           "date": "2026-09-19",
           "opp": "Venezia",
@@ -14269,7 +14304,9 @@
           "fts": 2,
           "ftc": 0,
           "own_odds": 1.91,
-          "cor_ft": 2
+          "cor_ft": 2,
+          "kickoff_utc": "2026-09-19T00:00:00Z",
+          "comp": "ita.1"
         },
         {
           "id": "csv_I1_2026_2026-10-11_Lazio_Monza",
@@ -14281,7 +14318,9 @@
           "fts": 3,
           "ftc": 1,
           "own_odds": 1.57,
-          "cor_ft": 7
+          "cor_ft": 7,
+          "kickoff_utc": "2026-10-11T00:00:00Z",
+          "comp": "ita.1"
         },
         {
           "id": "csv_I1_2026_2026-10-18_Juventus_Lazio",
@@ -14293,7 +14332,9 @@
           "fts": 3,
           "ftc": 0,
           "own_odds": 5.25,
-          "cor_ft": 7
+          "cor_ft": 7,
+          "kickoff_utc": "2026-10-18T00:00:00Z",
+          "comp": "ita.1"
         },
         {
           "id": "csv_I1_2026_2026-10-24_Lazio_Parma",
@@ -14305,7 +14346,9 @@
           "fts": 2,
           "ftc": 1,
           "own_odds": 1.36,
-          "cor_ft": 8
+          "cor_ft": 8,
+          "kickoff_utc": "2026-10-24T00:00:00Z",
+          "comp": "ita.1"
         },
         {
           "id": "csv_I1_2026_2026-10-27_Sassuolo_Lazio",
@@ -14317,7 +14360,9 @@
           "fts": 6,
           "ftc": 2,
           "own_odds": 2.05,
-          "cor_ft": 1
+          "cor_ft": 1,
+          "kickoff_utc": "2026-10-27T00:00:00Z",
+          "comp": "ita.1"
         },
         {
           "id": "csv_I1_2026_2026-11-01_Lazio_Cagliari",
@@ -14329,7 +14374,9 @@
           "fts": 2,
           "ftc": 1,
           "own_odds": 1.44,
-          "cor_ft": 2
+          "cor_ft": 2,
+          "kickoff_utc": "2026-11-01T00:00:00Z",
+          "comp": "ita.1"
         },
         {
           "id": "csv_I1_2026_2026-11-08_Napoli_Lazio",
@@ -14341,7 +14388,9 @@
           "fts": 1,
           "ftc": 1,
           "own_odds": 3.0,
-          "cor_ft": 6
+          "cor_ft": 6,
+          "kickoff_utc": "2026-11-08T00:00:00Z",
+          "comp": "ita.1"
         },
         {
           "id": "csv_I1_2026_2026-11-21_Lazio_Lecce",
@@ -14353,7 +14402,37 @@
           "fts": 3,
           "ftc": 0,
           "own_odds": 1.36,
-          "cor_ft": 9
+          "cor_ft": 9,
+          "kickoff_utc": "2026-11-21T00:00:00Z",
+          "comp": "ita.1"
+        },
+        {
+          "id": "espn_sched_401874826",
+          "date": "2026-11-28",
+          "kickoff_utc": "2026-11-28T17:00Z",
+          "comp": "ita.1",
+          "opp": "Torino",
+          "is_home": false,
+          "hts": 2,
+          "htc": 0,
+          "fts": 2,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401875029",
+          "date": "2026-12-06",
+          "kickoff_utc": "2026-12-06T14:00Z",
+          "comp": "ita.1",
+          "opp": "Atalanta",
+          "is_home": true,
+          "hts": 1,
+          "htc": 2,
+          "fts": 2,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
         },
         {
           "id": "csv_I1_2026_2026-12-13_Lazio_Roma",
@@ -14365,9 +14444,25 @@
           "fts": 2,
           "ftc": 1,
           "own_odds": 3.2,
+          "cor_ft": 0,
+          "kickoff_utc": "2026-12-13T00:00:00Z"
+        },
+        {
+          "id": "espn_sched_401875007",
+          "date": "2026-12-13",
+          "kickoff_utc": "2026-12-13T11:30Z",
+          "comp": "ita.1",
+          "opp": "AS Roma",
+          "is_home": true,
+          "hts": 1,
+          "htc": 1,
+          "fts": 2,
+          "ftc": 1,
+          "own_odds": 0.0,
           "cor_ft": 0
         }
-      ]
+      ],
+      "last_espn_sync_utc": "2026-12-18T18:20:32Z"
     },
     "Le Havre": {
       "league": "F1_2026",
@@ -34242,6 +34337,702 @@
         }
       ],
       "last_espn_sync_utc": "2026-12-18T15:40:37Z"
+    },
+    "1. FC Nürnberg": {
+      "league": "D2_2026",
+      "games": [
+        {
+          "id": "espn_sched_401885116",
+          "date": "2026-09-11",
+          "kickoff_utc": "2026-09-11T16:30Z",
+          "comp": "ger.2",
+          "opp": "Hannover 96",
+          "is_home": true,
+          "hts": 1,
+          "htc": 1,
+          "fts": 2,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401885107",
+          "date": "2026-09-19",
+          "kickoff_utc": "2026-09-19T11:00Z",
+          "comp": "ger.2",
+          "opp": "Karlsruher SC",
+          "is_home": false,
+          "hts": 1,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401885097",
+          "date": "2026-10-10",
+          "kickoff_utc": "2026-10-10T18:30Z",
+          "comp": "ger.2",
+          "opp": "VfL Wolfsburg",
+          "is_home": true,
+          "hts": 0,
+          "htc": 2,
+          "fts": 4,
+          "ftc": 4,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401885084",
+          "date": "2026-10-16",
+          "kickoff_utc": "2026-10-16T16:30Z",
+          "comp": "ger.2",
+          "opp": "Energie Cottbus",
+          "is_home": false,
+          "hts": 0,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401885080",
+          "date": "2026-10-24",
+          "kickoff_utc": "2026-10-24T18:30Z",
+          "comp": "ger.2",
+          "opp": "Kaiserslautern",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 0,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401917033",
+          "date": "2026-10-28",
+          "kickoff_utc": "2026-10-28T19:45Z",
+          "comp": "ger.dfb_pokal",
+          "opp": "Bayer Leverkusen",
+          "is_home": false,
+          "hts": 2,
+          "htc": 1,
+          "fts": 2,
+          "ftc": 5,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401885073",
+          "date": "2026-11-01",
+          "kickoff_utc": "2026-11-01T12:30Z",
+          "comp": "ger.2",
+          "opp": "St. Pauli",
+          "is_home": false,
+          "hts": 1,
+          "htc": 0,
+          "fts": 3,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401885063",
+          "date": "2026-11-07",
+          "kickoff_utc": "2026-11-07T12:00Z",
+          "comp": "ger.2",
+          "opp": "SV Darmstadt 98",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 2,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401885051",
+          "date": "2026-11-21",
+          "kickoff_utc": "2026-11-21T12:00Z",
+          "comp": "ger.2",
+          "opp": "TSV Eintracht Braunschweig",
+          "is_home": true,
+          "hts": 1,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401885047",
+          "date": "2026-11-27",
+          "kickoff_utc": "2026-11-27T17:30Z",
+          "comp": "ger.2",
+          "opp": "1. FC Heidenheim 1846",
+          "is_home": false,
+          "hts": 1,
+          "htc": 1,
+          "fts": 1,
+          "ftc": 3,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401885033",
+          "date": "2026-12-05",
+          "kickoff_utc": "2026-12-05T12:00Z",
+          "comp": "ger.2",
+          "opp": "VfL Bochum",
+          "is_home": true,
+          "hts": 0,
+          "htc": 2,
+          "fts": 1,
+          "ftc": 3,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401885024",
+          "date": "2026-12-11",
+          "kickoff_utc": "2026-12-11T17:30Z",
+          "comp": "ger.2",
+          "opp": "1. FC Magdeburg",
+          "is_home": false,
+          "hts": 0,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        }
+      ],
+      "last_espn_sync_utc": "2026-12-18T18:20:32Z"
+    },
+    "VfL Osnabruck": {
+      "league": "D2_2026",
+      "games": [
+        {
+          "id": "espn_sched_401885120",
+          "date": "2026-09-06",
+          "kickoff_utc": "2026-09-06T11:30Z",
+          "comp": "ger.2",
+          "opp": "TSV Eintracht Braunschweig",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 3,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401885111",
+          "date": "2026-09-13",
+          "kickoff_utc": "2026-09-13T11:30Z",
+          "comp": "ger.2",
+          "opp": "Hertha Berlin",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 3,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401885105",
+          "date": "2026-09-19",
+          "kickoff_utc": "2026-09-19T11:00Z",
+          "comp": "ger.2",
+          "opp": "Holstein Kiel",
+          "is_home": false,
+          "hts": 0,
+          "htc": 1,
+          "fts": 1,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401885093",
+          "date": "2026-10-10",
+          "kickoff_utc": "2026-10-10T11:00Z",
+          "comp": "ger.2",
+          "opp": "Dynamo Dresden",
+          "is_home": true,
+          "hts": 0,
+          "htc": 1,
+          "fts": 1,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401885086",
+          "date": "2026-10-18",
+          "kickoff_utc": "2026-10-18T11:30Z",
+          "comp": "ger.2",
+          "opp": "Arminia Bielefeld",
+          "is_home": false,
+          "hts": 1,
+          "htc": 1,
+          "fts": 1,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401885075",
+          "date": "2026-10-25",
+          "kickoff_utc": "2026-10-25T12:30Z",
+          "comp": "ger.2",
+          "opp": "SpVgg Greuther Fürth",
+          "is_home": true,
+          "hts": 2,
+          "htc": 0,
+          "fts": 3,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401885074",
+          "date": "2026-10-31",
+          "kickoff_utc": "2026-10-31T12:00Z",
+          "comp": "ger.2",
+          "opp": "VfL Wolfsburg",
+          "is_home": false,
+          "hts": 0,
+          "htc": 1,
+          "fts": 0,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401885057",
+          "date": "2026-11-07",
+          "kickoff_utc": "2026-11-07T12:00Z",
+          "comp": "ger.2",
+          "opp": "Kaiserslautern",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 0,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401885050",
+          "date": "2026-11-22",
+          "kickoff_utc": "2026-11-22T12:30Z",
+          "comp": "ger.2",
+          "opp": "Karlsruher SC",
+          "is_home": false,
+          "hts": 0,
+          "htc": 0,
+          "fts": 0,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401885039",
+          "date": "2026-11-28",
+          "kickoff_utc": "2026-11-28T19:30Z",
+          "comp": "ger.2",
+          "opp": "Hannover 96",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 0,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401885030",
+          "date": "2026-12-04",
+          "kickoff_utc": "2026-12-04T17:30Z",
+          "comp": "ger.2",
+          "opp": "Energie Cottbus",
+          "is_home": false,
+          "hts": 1,
+          "htc": 1,
+          "fts": 1,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401885021",
+          "date": "2026-12-13",
+          "kickoff_utc": "2026-12-13T12:30Z",
+          "comp": "ger.2",
+          "opp": "St. Pauli",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 0,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        }
+      ],
+      "last_espn_sync_utc": "2026-12-18T18:20:32Z"
+    },
+    "Energie Cottbus": {
+      "league": "D2_2026",
+      "games": [
+        {
+          "id": "espn_sched_401885128",
+          "date": "2026-09-05",
+          "kickoff_utc": "2026-09-05T11:00Z",
+          "comp": "ger.2",
+          "opp": "VfL Wolfsburg",
+          "is_home": false,
+          "hts": 1,
+          "htc": 3,
+          "fts": 4,
+          "ftc": 4,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401885114",
+          "date": "2026-09-13",
+          "kickoff_utc": "2026-09-13T11:30Z",
+          "comp": "ger.2",
+          "opp": "Karlsruher SC",
+          "is_home": false,
+          "hts": 1,
+          "htc": 0,
+          "fts": 3,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401885102",
+          "date": "2026-09-20",
+          "kickoff_utc": "2026-09-20T11:30Z",
+          "comp": "ger.2",
+          "opp": "St. Pauli",
+          "is_home": true,
+          "hts": 1,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401885099",
+          "date": "2026-10-10",
+          "kickoff_utc": "2026-10-10T11:00Z",
+          "comp": "ger.2",
+          "opp": "SV Darmstadt 98",
+          "is_home": false,
+          "hts": 1,
+          "htc": 1,
+          "fts": 1,
+          "ftc": 3,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401885084",
+          "date": "2026-10-16",
+          "kickoff_utc": "2026-10-16T16:30Z",
+          "comp": "ger.2",
+          "opp": "1. FC Nürnberg",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401885083",
+          "date": "2026-10-24",
+          "kickoff_utc": "2026-10-24T11:00Z",
+          "comp": "ger.2",
+          "opp": "1. FC Heidenheim 1846",
+          "is_home": false,
+          "hts": 1,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401885066",
+          "date": "2026-10-30",
+          "kickoff_utc": "2026-10-30T17:30Z",
+          "comp": "ger.2",
+          "opp": "VfL Bochum",
+          "is_home": true,
+          "hts": 1,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401885058",
+          "date": "2026-11-06",
+          "kickoff_utc": "2026-11-06T17:30Z",
+          "comp": "ger.2",
+          "opp": "TSV Eintracht Braunschweig",
+          "is_home": false,
+          "hts": 0,
+          "htc": 0,
+          "fts": 0,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401885048",
+          "date": "2026-11-22",
+          "kickoff_utc": "2026-11-22T12:30Z",
+          "comp": "ger.2",
+          "opp": "Hertha Berlin",
+          "is_home": true,
+          "hts": 0,
+          "htc": 1,
+          "fts": 0,
+          "ftc": 4,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401885042",
+          "date": "2026-11-29",
+          "kickoff_utc": "2026-11-29T12:30Z",
+          "comp": "ger.2",
+          "opp": "1. FC Magdeburg",
+          "is_home": false,
+          "hts": 0,
+          "htc": 1,
+          "fts": 1,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401885030",
+          "date": "2026-12-04",
+          "kickoff_utc": "2026-12-04T17:30Z",
+          "comp": "ger.2",
+          "opp": "VfL Osnabruck",
+          "is_home": true,
+          "hts": 1,
+          "htc": 1,
+          "fts": 2,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401885027",
+          "date": "2026-12-12",
+          "kickoff_utc": "2026-12-12T19:30Z",
+          "comp": "ger.2",
+          "opp": "Dynamo Dresden",
+          "is_home": false,
+          "hts": 0,
+          "htc": 2,
+          "fts": 0,
+          "ftc": 3,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        }
+      ],
+      "last_espn_sync_utc": "2026-12-18T18:20:32Z"
+    },
+    "Holstein Kiel": {
+      "league": "D2_2026",
+      "games": [
+        {
+          "id": "espn_sched_401885123",
+          "date": "2026-09-05",
+          "kickoff_utc": "2026-09-05T11:00Z",
+          "comp": "ger.2",
+          "opp": "1. FC Nürnberg",
+          "is_home": true,
+          "hts": 1,
+          "htc": 1,
+          "fts": 2,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401885118",
+          "date": "2026-09-13",
+          "kickoff_utc": "2026-09-13T11:30Z",
+          "comp": "ger.2",
+          "opp": "1. FC Heidenheim 1846",
+          "is_home": false,
+          "hts": 0,
+          "htc": 0,
+          "fts": 0,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401885105",
+          "date": "2026-09-19",
+          "kickoff_utc": "2026-09-19T11:00Z",
+          "comp": "ger.2",
+          "opp": "VfL Osnabruck",
+          "is_home": true,
+          "hts": 1,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401885094",
+          "date": "2026-10-09",
+          "kickoff_utc": "2026-10-09T16:30Z",
+          "comp": "ger.2",
+          "opp": "TSV Eintracht Braunschweig",
+          "is_home": false,
+          "hts": 0,
+          "htc": 1,
+          "fts": 0,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401885087",
+          "date": "2026-10-16",
+          "kickoff_utc": "2026-10-16T16:30Z",
+          "comp": "ger.2",
+          "opp": "Hertha Berlin",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 0,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401885078",
+          "date": "2026-10-25",
+          "kickoff_utc": "2026-10-25T12:30Z",
+          "comp": "ger.2",
+          "opp": "Dynamo Dresden",
+          "is_home": true,
+          "hts": 1,
+          "htc": 0,
+          "fts": 3,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401885067",
+          "date": "2026-11-01",
+          "kickoff_utc": "2026-11-01T12:30Z",
+          "comp": "ger.2",
+          "opp": "SpVgg Greuther Fürth",
+          "is_home": false,
+          "hts": 0,
+          "htc": 0,
+          "fts": 0,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401885060",
+          "date": "2026-11-07",
+          "kickoff_utc": "2026-11-07T12:00Z",
+          "comp": "ger.2",
+          "opp": "Arminia Bielefeld",
+          "is_home": true,
+          "hts": 0,
+          "htc": 1,
+          "fts": 1,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401885056",
+          "date": "2026-11-21",
+          "kickoff_utc": "2026-11-21T12:00Z",
+          "comp": "ger.2",
+          "opp": "VfL Wolfsburg",
+          "is_home": false,
+          "hts": 0,
+          "htc": 0,
+          "fts": 0,
+          "ftc": 3,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401885043",
+          "date": "2026-11-28",
+          "kickoff_utc": "2026-11-28T12:00Z",
+          "comp": "ger.2",
+          "opp": "Kaiserslautern",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 3,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401885032",
+          "date": "2026-12-05",
+          "kickoff_utc": "2026-12-05T12:00Z",
+          "comp": "ger.2",
+          "opp": "Karlsruher SC",
+          "is_home": false,
+          "hts": 1,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401885026",
+          "date": "2026-12-12",
+          "kickoff_utc": "2026-12-12T12:00Z",
+          "comp": "ger.2",
+          "opp": "Hannover 96",
+          "is_home": true,
+          "hts": 4,
+          "htc": 0,
+          "fts": 4,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        }
+      ],
+      "last_espn_sync_utc": "2026-12-18T18:20:32Z"
     }
   }
 }
