@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "Monster_Master_Backtest_v15.csv (2026-27 Season)",
-    "updated_utc": "2026-12-18T18:55:28Z",
+    "updated_utc": "2026-12-18T19:25:32Z",
     "leagues": [
       "E0_2026",
       "E1_2026",
@@ -10104,20 +10104,6 @@
       "league": "I1_2026",
       "games": [
         {
-          "id": "csv_I1_2026_2026-10-10_Napoli_Frosinone",
-          "date": "2026-10-10",
-          "opp": "Napoli",
-          "is_home": false,
-          "hts": 0,
-          "htc": 2,
-          "fts": 0,
-          "ftc": 3,
-          "own_odds": 7.0,
-          "cor_ft": 4,
-          "kickoff_utc": "2026-10-10T00:00:00Z",
-          "comp": "ita.1"
-        },
-        {
           "id": "csv_I1_2026_2026-10-16_Frosinone_Sassuolo",
           "date": "2026-10-16",
           "opp": "Sassuolo",
@@ -10267,6 +10253,20 @@
           "fts": 3,
           "ftc": 2,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_I1_401875016",
+          "date": "2026-12-18",
+          "kickoff_utc": "2026-12-18T17:30Z",
+          "comp": "I1",
+          "opp": "Lazio",
+          "is_home": true,
+          "hts": 0,
+          "htc": 2,
+          "fts": 2,
+          "ftc": 6,
+          "own_odds": 2.75,
           "cor_ft": 0
         }
       ],
@@ -14295,20 +14295,6 @@
       "league": "I1_2026",
       "games": [
         {
-          "id": "csv_I1_2026_2026-09-19_Venezia_Lazio",
-          "date": "2026-09-19",
-          "opp": "Venezia",
-          "is_home": false,
-          "hts": 0,
-          "htc": 0,
-          "fts": 2,
-          "ftc": 0,
-          "own_odds": 1.91,
-          "cor_ft": 2,
-          "kickoff_utc": "2026-09-19T00:00:00Z",
-          "comp": "ita.1"
-        },
-        {
           "id": "csv_I1_2026_2026-10-11_Lazio_Monza",
           "date": "2026-10-11",
           "opp": "Monza",
@@ -14459,6 +14445,20 @@
           "fts": 2,
           "ftc": 1,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_I1_401875016",
+          "date": "2026-12-18",
+          "kickoff_utc": "2026-12-18T17:30Z",
+          "comp": "I1",
+          "opp": "Frosinone",
+          "is_home": false,
+          "hts": 2,
+          "htc": 0,
+          "fts": 6,
+          "ftc": 2,
+          "own_odds": 2.2,
           "cor_ft": 0
         }
       ],
