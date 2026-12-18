@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "Monster_Master_Backtest_v15.csv (2026-27 Season)",
-    "updated_utc": "2026-12-18T20:50:36Z",
+    "updated_utc": "2026-12-18T20:54:28Z",
     "leagues": [
       "E0_2026",
       "E1_2026",
@@ -19826,19 +19826,6 @@
       "league": "N1_2026",
       "games": [
         {
-          "id": "csv_N1_2026_2026-10-31_PSV_Eindhoven_Willem_II",
-          "date": "2026-10-31",
-          "opp": "Willem II",
-          "is_home": true,
-          "hts": 2,
-          "htc": 0,
-          "fts": 7,
-          "ftc": 0,
-          "own_odds": 1.08,
-          "cor_ft": 11,
-          "kickoff_utc": "2026-10-31T00:00:00Z"
-        },
-        {
           "id": "espn_sched_401875863",
           "date": "2026-11-06",
           "kickoff_utc": "2026-11-06T19:00Z",
@@ -19986,6 +19973,20 @@
           "fts": 0,
           "ftc": 4,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_N2_401876078",
+          "date": "2026-12-18",
+          "kickoff_utc": "2026-12-18T19:00Z",
+          "comp": "N2",
+          "opp": "Jong PSV",
+          "is_home": false,
+          "hts": 1,
+          "htc": 0,
+          "fts": 2,
+          "ftc": 1,
+          "own_odds": 2.75,
           "cor_ft": 0
         }
       ],
@@ -25137,20 +25138,6 @@
       "league": "N1_2026",
       "games": [
         {
-          "id": "espn_sched_401875580",
-          "date": "2026-10-17",
-          "kickoff_utc": "2026-10-17T18:00Z",
-          "comp": "ned.1",
-          "opp": "Feyenoord Rotterdam",
-          "is_home": true,
-          "hts": 2,
-          "htc": 3,
-          "fts": 3,
-          "ftc": 4,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
-        {
           "id": "csv_N1_2026_2026-10-23_Go_Ahead_Eagles_Telstar",
           "date": "2026-10-23",
           "opp": "Go Ahead Eagles",
@@ -25300,6 +25287,20 @@
           "cor_ft": 0,
           "kickoff_utc": "2026-12-13T00:00:00Z",
           "comp": "ned.1"
+        },
+        {
+          "id": "espn_N1_401875503",
+          "date": "2026-12-18",
+          "kickoff_utc": "2026-12-18T19:00Z",
+          "comp": "N1",
+          "opp": "Willem II",
+          "is_home": true,
+          "hts": 2,
+          "htc": 0,
+          "fts": 2,
+          "ftc": 0,
+          "own_odds": 1.74,
+          "cor_ft": 0
         }
       ],
       "last_espn_sync_utc": "2026-12-18T19:50:34Z"
@@ -27995,20 +27996,6 @@
       "league": "N1_2026",
       "games": [
         {
-          "id": "espn_sched_401875572",
-          "date": "2026-10-24",
-          "kickoff_utc": "2026-10-24T16:45Z",
-          "comp": "ned.1",
-          "opp": "SC Cambuur",
-          "is_home": true,
-          "hts": 0,
-          "htc": 3,
-          "fts": 1,
-          "ftc": 6,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
-        {
           "id": "espn_sched_401925235",
           "date": "2026-10-27",
           "kickoff_utc": "2026-10-27T19:00Z",
@@ -28157,6 +28144,20 @@
           "fts": 0,
           "ftc": 0,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_N1_401875503",
+          "date": "2026-12-18",
+          "kickoff_utc": "2026-12-18T19:00Z",
+          "comp": "N1",
+          "opp": "Telstar",
+          "is_home": false,
+          "hts": 0,
+          "htc": 2,
+          "fts": 0,
+          "ftc": 2,
+          "own_odds": 4.4,
           "cor_ft": 0
         }
       ],
@@ -35497,20 +35498,6 @@
       "league": "N2_2026",
       "games": [
         {
-          "id": "espn_sched_401875908",
-          "date": "2026-10-03",
-          "kickoff_utc": "2026-10-03T18:00Z",
-          "comp": "ned.2",
-          "opp": "FC Eindhoven",
-          "is_home": false,
-          "hts": 0,
-          "htc": 1,
-          "fts": 2,
-          "ftc": 2,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
-        {
           "id": "espn_sched_401875902",
           "date": "2026-10-09",
           "kickoff_utc": "2026-10-09T18:00Z",
@@ -35663,6 +35650,20 @@
           "ftc": 0,
           "own_odds": 0.0,
           "cor_ft": 0
+        },
+        {
+          "id": "espn_N2_401875480",
+          "date": "2026-12-18",
+          "kickoff_utc": "2026-12-18T19:00Z",
+          "comp": "N2",
+          "opp": "Heracles Almelo",
+          "is_home": true,
+          "hts": 0,
+          "htc": 1,
+          "fts": 0,
+          "ftc": 3,
+          "own_odds": 4.3,
+          "cor_ft": 0
         }
       ],
       "last_espn_sync_utc": "2026-12-18T19:50:34Z"
@@ -35670,20 +35671,6 @@
     "Heracles Almelo": {
       "league": "N2_2026",
       "games": [
-        {
-          "id": "espn_sched_401875912",
-          "date": "2026-10-02",
-          "kickoff_utc": "2026-10-02T19:00Z",
-          "comp": "ned.2",
-          "opp": "Helmond Sport",
-          "is_home": false,
-          "hts": 2,
-          "htc": 1,
-          "fts": 2,
-          "ftc": 2,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
         {
           "id": "espn_sched_401875901",
           "date": "2026-10-09",
@@ -35837,6 +35824,20 @@
           "ftc": 0,
           "own_odds": 0.0,
           "cor_ft": 0
+        },
+        {
+          "id": "espn_N2_401875480",
+          "date": "2026-12-18",
+          "kickoff_utc": "2026-12-18T19:00Z",
+          "comp": "N2",
+          "opp": "De Graafschap",
+          "is_home": false,
+          "hts": 1,
+          "htc": 0,
+          "fts": 3,
+          "ftc": 0,
+          "own_odds": 1.61,
+          "cor_ft": 0
         }
       ],
       "last_espn_sync_utc": "2026-12-18T19:50:34Z"
@@ -35844,20 +35845,6 @@
     "FC Dordrecht": {
       "league": "N2_2026",
       "games": [
-        {
-          "id": "espn_sched_401875909",
-          "date": "2026-10-03",
-          "kickoff_utc": "2026-10-03T18:00Z",
-          "comp": "ned.2",
-          "opp": "FC Den Bosch",
-          "is_home": false,
-          "hts": 0,
-          "htc": 0,
-          "fts": 1,
-          "ftc": 1,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
         {
           "id": "espn_sched_401875903",
           "date": "2026-10-09",
@@ -36011,6 +35998,20 @@
           "ftc": 2,
           "own_odds": 0.0,
           "cor_ft": 0
+        },
+        {
+          "id": "espn_N2_401875479",
+          "date": "2026-12-18",
+          "kickoff_utc": "2026-12-18T19:00Z",
+          "comp": "N2",
+          "opp": "FC Den Bosch",
+          "is_home": true,
+          "hts": 0,
+          "htc": 2,
+          "fts": 2,
+          "ftc": 2,
+          "own_odds": 2.5,
+          "cor_ft": 0
         }
       ],
       "last_espn_sync_utc": "2026-12-18T19:50:34Z"
@@ -36018,20 +36019,6 @@
     "FC Den Bosch": {
       "league": "N2_2026",
       "games": [
-        {
-          "id": "espn_sched_401875899",
-          "date": "2026-10-09",
-          "kickoff_utc": "2026-10-09T18:00Z",
-          "comp": "ned.2",
-          "opp": "Jong AZ",
-          "is_home": false,
-          "hts": 1,
-          "htc": 0,
-          "fts": 1,
-          "ftc": 0,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
         {
           "id": "espn_sched_401875894",
           "date": "2026-10-16",
@@ -36184,6 +36171,20 @@
           "fts": 0,
           "ftc": 3,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_N2_401875479",
+          "date": "2026-12-18",
+          "kickoff_utc": "2026-12-18T19:00Z",
+          "comp": "N2",
+          "opp": "FC Dordrecht",
+          "is_home": false,
+          "hts": 2,
+          "htc": 0,
+          "fts": 2,
+          "ftc": 2,
+          "own_odds": 2.65,
           "cor_ft": 0
         }
       ],
@@ -36541,20 +36542,6 @@
       "league": "N2_2026",
       "games": [
         {
-          "id": "espn_sched_401875912",
-          "date": "2026-10-02",
-          "kickoff_utc": "2026-10-02T19:00Z",
-          "comp": "ned.2",
-          "opp": "Heracles Almelo",
-          "is_home": true,
-          "hts": 1,
-          "htc": 2,
-          "fts": 2,
-          "ftc": 2,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
-        {
           "id": "espn_sched_401875896",
           "date": "2026-10-09",
           "kickoff_utc": "2026-10-09T18:00Z",
@@ -36707,6 +36694,20 @@
           "ftc": 2,
           "own_odds": 0.0,
           "cor_ft": 0
+        },
+        {
+          "id": "espn_N2_401875478",
+          "date": "2026-12-18",
+          "kickoff_utc": "2026-12-18T19:00Z",
+          "comp": "N2",
+          "opp": "Jong AZ",
+          "is_home": true,
+          "hts": 1,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 0,
+          "own_odds": 2.25,
+          "cor_ft": 0
         }
       ],
       "last_espn_sync_utc": "2026-12-18T19:50:34Z"
@@ -36714,20 +36715,6 @@
     "Jong AZ": {
       "league": "N2_2026",
       "games": [
-        {
-          "id": "espn_sched_401875932",
-          "date": "2026-09-14",
-          "kickoff_utc": "2026-09-14T18:00Z",
-          "comp": "ned.2",
-          "opp": "Jong PSV",
-          "is_home": false,
-          "hts": 0,
-          "htc": 1,
-          "fts": 1,
-          "ftc": 1,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
         {
           "id": "espn_sched_401875926",
           "date": "2026-09-18",
@@ -36881,6 +36868,20 @@
           "ftc": 2,
           "own_odds": 0.0,
           "cor_ft": 0
+        },
+        {
+          "id": "espn_N2_401875478",
+          "date": "2026-12-18",
+          "kickoff_utc": "2026-12-18T19:00Z",
+          "comp": "N2",
+          "opp": "Helmond Sport",
+          "is_home": false,
+          "hts": 0,
+          "htc": 1,
+          "fts": 0,
+          "ftc": 1,
+          "own_odds": 2.7,
+          "cor_ft": 0
         }
       ],
       "last_espn_sync_utc": "2026-12-18T19:50:34Z"
@@ -36888,20 +36889,6 @@
     "Jong PSV": {
       "league": "N2_2026",
       "games": [
-        {
-          "id": "espn_sched_401875932",
-          "date": "2026-09-14",
-          "kickoff_utc": "2026-09-14T18:00Z",
-          "comp": "ned.2",
-          "opp": "Jong AZ",
-          "is_home": true,
-          "hts": 1,
-          "htc": 0,
-          "fts": 1,
-          "ftc": 1,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
         {
           "id": "espn_sched_401875922",
           "date": "2026-09-19",
@@ -37054,6 +37041,20 @@
           "fts": 1,
           "ftc": 4,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_N2_401876078",
+          "date": "2026-12-18",
+          "kickoff_utc": "2026-12-18T19:00Z",
+          "comp": "N2",
+          "opp": "PSV Eindhoven",
+          "is_home": true,
+          "hts": 0,
+          "htc": 1,
+          "fts": 1,
+          "ftc": 2,
+          "own_odds": 2.25,
           "cor_ft": 0
         }
       ],
@@ -37411,20 +37412,6 @@
       "league": "N2_2026",
       "games": [
         {
-          "id": "espn_sched_401875898",
-          "date": "2026-10-09",
-          "kickoff_utc": "2026-10-09T18:00Z",
-          "comp": "ned.2",
-          "opp": "MVV Maastricht",
-          "is_home": true,
-          "hts": 1,
-          "htc": 0,
-          "fts": 1,
-          "ftc": 0,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
-        {
           "id": "espn_sched_401875892",
           "date": "2026-10-16",
           "kickoff_utc": "2026-10-16T18:00Z",
@@ -37577,6 +37564,20 @@
           "ftc": 1,
           "own_odds": 0.0,
           "cor_ft": 0
+        },
+        {
+          "id": "espn_N2_401876075",
+          "date": "2026-12-18",
+          "kickoff_utc": "2026-12-18T19:00Z",
+          "comp": "N2",
+          "opp": "Roda JC Kerkrade",
+          "is_home": true,
+          "hts": 1,
+          "htc": 0,
+          "fts": 2,
+          "ftc": 0,
+          "own_odds": 1.43,
+          "cor_ft": 0
         }
       ],
       "last_espn_sync_utc": "2026-12-18T19:50:34Z"
@@ -37584,20 +37585,6 @@
     "Roda JC Kerkrade": {
       "league": "N2_2026",
       "games": [
-        {
-          "id": "espn_sched_401875897",
-          "date": "2026-10-09",
-          "kickoff_utc": "2026-10-09T18:00Z",
-          "comp": "ned.2",
-          "opp": "Jong PSV",
-          "is_home": true,
-          "hts": 0,
-          "htc": 0,
-          "fts": 1,
-          "ftc": 1,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
         {
           "id": "espn_sched_401875886",
           "date": "2026-10-19",
@@ -37751,6 +37738,20 @@
           "ftc": 0,
           "own_odds": 0.0,
           "cor_ft": 0
+        },
+        {
+          "id": "espn_N2_401876075",
+          "date": "2026-12-18",
+          "kickoff_utc": "2026-12-18T19:00Z",
+          "comp": "N2",
+          "opp": "NAC Breda",
+          "is_home": false,
+          "hts": 0,
+          "htc": 1,
+          "fts": 0,
+          "ftc": 2,
+          "own_odds": 7.0,
+          "cor_ft": 0
         }
       ],
       "last_espn_sync_utc": "2026-12-18T19:50:34Z"
@@ -37758,20 +37759,6 @@
     "RKC Waalwijk": {
       "league": "N2_2026",
       "games": [
-        {
-          "id": "espn_sched_401875901",
-          "date": "2026-10-09",
-          "kickoff_utc": "2026-10-09T18:00Z",
-          "comp": "ned.2",
-          "opp": "Heracles Almelo",
-          "is_home": false,
-          "hts": 0,
-          "htc": 0,
-          "fts": 0,
-          "ftc": 3,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
         {
           "id": "espn_sched_401875889",
           "date": "2026-10-18",
@@ -37925,6 +37912,20 @@
           "ftc": 1,
           "own_odds": 0.0,
           "cor_ft": 0
+        },
+        {
+          "id": "espn_N2_401876076",
+          "date": "2026-12-18",
+          "kickoff_utc": "2026-12-18T19:00Z",
+          "comp": "N2",
+          "opp": "Jong Ajax",
+          "is_home": true,
+          "hts": 3,
+          "htc": 0,
+          "fts": 6,
+          "ftc": 1,
+          "own_odds": 1.56,
+          "cor_ft": 0
         }
       ],
       "last_espn_sync_utc": "2026-12-18T19:50:34Z"
@@ -37932,20 +37933,6 @@
     "Jong Ajax": {
       "league": "N2_2026",
       "games": [
-        {
-          "id": "espn_sched_401875931",
-          "date": "2026-09-14",
-          "kickoff_utc": "2026-09-14T18:00Z",
-          "comp": "ned.2",
-          "opp": "Jong FC Utrecht",
-          "is_home": false,
-          "hts": 0,
-          "htc": 3,
-          "fts": 1,
-          "ftc": 6,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
         {
           "id": "espn_sched_401875927",
           "date": "2026-09-18",
@@ -38098,6 +38085,20 @@
           "fts": 4,
           "ftc": 1,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_N2_401876076",
+          "date": "2026-12-18",
+          "kickoff_utc": "2026-12-18T19:00Z",
+          "comp": "N2",
+          "opp": "RKC Waalwijk",
+          "is_home": false,
+          "hts": 0,
+          "htc": 3,
+          "fts": 1,
+          "ftc": 6,
+          "own_odds": 5.0,
           "cor_ft": 0
         }
       ],
