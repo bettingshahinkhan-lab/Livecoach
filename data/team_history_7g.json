@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "Monster_Master_Backtest_v15.csv (2026-27 Season)",
-    "updated_utc": "2026-12-18T15:40:37Z",
+    "updated_utc": "2026-12-18T16:45:36Z",
     "leagues": [
       "E0_2026",
       "E1_2026",
@@ -33804,20 +33804,6 @@
       "league": "KSA_2026",
       "games": [
         {
-          "id": "espn_sched_401912796",
-          "date": "2026-10-14",
-          "kickoff_utc": "2026-10-14T16:00Z",
-          "comp": "afc.cup",
-          "opp": "Al-Rayyan SC",
-          "is_home": true,
-          "hts": 2,
-          "htc": 1,
-          "fts": 2,
-          "ftc": 1,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
-        {
           "id": "espn_sched_401900449",
           "date": "2026-10-17",
           "kickoff_utc": "2026-10-17T18:00Z",
@@ -33970,6 +33956,20 @@
           "ftc": 0,
           "own_odds": 0.0,
           "cor_ft": 0
+        },
+        {
+          "id": "espn_KSA_401900846",
+          "date": "2026-12-18",
+          "kickoff_utc": "2026-12-18T14:45Z",
+          "comp": "KSA",
+          "opp": "Al Faisaly",
+          "is_home": true,
+          "hts": 1,
+          "htc": 0,
+          "fts": 2,
+          "ftc": 0,
+          "own_odds": 2.15,
+          "cor_ft": 0
         }
       ],
       "last_espn_sync_utc": "2026-12-18T15:40:37Z"
@@ -33977,20 +33977,6 @@
     "Al Faisaly": {
       "league": "KSA_2026",
       "games": [
-        {
-          "id": "espn_sched_401900376",
-          "date": "2026-08-30",
-          "kickoff_utc": "2026-08-30T18:00Z",
-          "comp": "ksa.1",
-          "opp": "Al Qadsiah",
-          "is_home": false,
-          "hts": 1,
-          "htc": 2,
-          "fts": 1,
-          "ftc": 3,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
         {
           "id": "espn_sched_401900368",
           "date": "2026-09-05",
@@ -34143,6 +34129,20 @@
           "fts": 3,
           "ftc": 1,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_KSA_401900846",
+          "date": "2026-12-18",
+          "kickoff_utc": "2026-12-18T14:45Z",
+          "comp": "KSA",
+          "opp": "Al Taawoun",
+          "is_home": false,
+          "hts": 0,
+          "htc": 1,
+          "fts": 0,
+          "ftc": 2,
+          "own_odds": 3.25,
           "cor_ft": 0
         }
       ],
