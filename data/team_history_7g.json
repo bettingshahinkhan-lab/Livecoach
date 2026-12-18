@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "Monster_Master_Backtest_v15.csv (2026-27 Season)",
-    "updated_utc": "2026-12-18T19:25:32Z",
+    "updated_utc": "2026-12-18T19:30:10Z",
     "leagues": [
       "E0_2026",
       "E1_2026",
@@ -34342,20 +34342,6 @@
       "league": "D2_2026",
       "games": [
         {
-          "id": "espn_sched_401885116",
-          "date": "2026-09-11",
-          "kickoff_utc": "2026-09-11T16:30Z",
-          "comp": "ger.2",
-          "opp": "Hannover 96",
-          "is_home": true,
-          "hts": 1,
-          "htc": 1,
-          "fts": 2,
-          "ftc": 1,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
-        {
           "id": "espn_sched_401885107",
           "date": "2026-09-19",
           "kickoff_utc": "2026-09-19T11:00Z",
@@ -34508,6 +34494,20 @@
           "ftc": 1,
           "own_odds": 0.0,
           "cor_ft": 0
+        },
+        {
+          "id": "espn_D2_401885015",
+          "date": "2026-12-18",
+          "kickoff_utc": "2026-12-18T17:30Z",
+          "comp": "D2",
+          "opp": "VfL Osnabruck",
+          "is_home": true,
+          "hts": 1,
+          "htc": 0,
+          "fts": 2,
+          "ftc": 2,
+          "own_odds": 1.91,
+          "cor_ft": 0
         }
       ],
       "last_espn_sync_utc": "2026-12-18T18:20:32Z"
@@ -34515,20 +34515,6 @@
     "VfL Osnabruck": {
       "league": "D2_2026",
       "games": [
-        {
-          "id": "espn_sched_401885120",
-          "date": "2026-09-06",
-          "kickoff_utc": "2026-09-06T11:30Z",
-          "comp": "ger.2",
-          "opp": "TSV Eintracht Braunschweig",
-          "is_home": true,
-          "hts": 0,
-          "htc": 0,
-          "fts": 3,
-          "ftc": 1,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
         {
           "id": "espn_sched_401885111",
           "date": "2026-09-13",
@@ -34682,6 +34668,20 @@
           "ftc": 0,
           "own_odds": 0.0,
           "cor_ft": 0
+        },
+        {
+          "id": "espn_D2_401885015",
+          "date": "2026-12-18",
+          "kickoff_utc": "2026-12-18T17:30Z",
+          "comp": "D2",
+          "opp": "1. FC Nürnberg",
+          "is_home": false,
+          "hts": 0,
+          "htc": 1,
+          "fts": 2,
+          "ftc": 2,
+          "own_odds": 3.75,
+          "cor_ft": 0
         }
       ],
       "last_espn_sync_utc": "2026-12-18T18:20:32Z"
@@ -34689,20 +34689,6 @@
     "Energie Cottbus": {
       "league": "D2_2026",
       "games": [
-        {
-          "id": "espn_sched_401885128",
-          "date": "2026-09-05",
-          "kickoff_utc": "2026-09-05T11:00Z",
-          "comp": "ger.2",
-          "opp": "VfL Wolfsburg",
-          "is_home": false,
-          "hts": 1,
-          "htc": 3,
-          "fts": 4,
-          "ftc": 4,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
         {
           "id": "espn_sched_401885114",
           "date": "2026-09-13",
@@ -34856,6 +34842,20 @@
           "ftc": 3,
           "own_odds": 0.0,
           "cor_ft": 0
+        },
+        {
+          "id": "espn_D2_401885012",
+          "date": "2026-12-18",
+          "kickoff_utc": "2026-12-18T17:30Z",
+          "comp": "D2",
+          "opp": "Holstein Kiel",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 0,
+          "own_odds": 3.95,
+          "cor_ft": 0
         }
       ],
       "last_espn_sync_utc": "2026-12-18T18:20:32Z"
@@ -34863,20 +34863,6 @@
     "Holstein Kiel": {
       "league": "D2_2026",
       "games": [
-        {
-          "id": "espn_sched_401885123",
-          "date": "2026-09-05",
-          "kickoff_utc": "2026-09-05T11:00Z",
-          "comp": "ger.2",
-          "opp": "1. FC Nürnberg",
-          "is_home": true,
-          "hts": 1,
-          "htc": 1,
-          "fts": 2,
-          "ftc": 2,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
         {
           "id": "espn_sched_401885118",
           "date": "2026-09-13",
@@ -35029,6 +35015,20 @@
           "fts": 4,
           "ftc": 0,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_D2_401885012",
+          "date": "2026-12-18",
+          "kickoff_utc": "2026-12-18T17:30Z",
+          "comp": "D2",
+          "opp": "Energie Cottbus",
+          "is_home": false,
+          "hts": 0,
+          "htc": 0,
+          "fts": 0,
+          "ftc": 1,
+          "own_odds": 1.77,
           "cor_ft": 0
         }
       ],
