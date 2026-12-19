@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "Monster_Master_Backtest_v15.csv (2026-27 Season)",
-    "updated_utc": "2026-12-19T07:50:37Z",
+    "updated_utc": "2026-12-19T07:55:40Z",
     "leagues": [
       "E0_2026",
       "E1_2026",
@@ -41498,6 +41498,20 @@
           "ftc": 0,
           "own_odds": 0.0,
           "cor_ft": 0
+        },
+        {
+          "id": "espn_AUS_401892120",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T06:00Z",
+          "comp": "AUS",
+          "opp": "Western Sydney Wanderers FC",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 0,
+          "ftc": 3,
+          "own_odds": 2.7,
+          "cor_ft": 0
         }
       ],
       "last_espn_sync_utc": "2026-12-19T06:50:38Z"
@@ -41602,6 +41616,20 @@
           "ftc": 6,
           "own_odds": 0.0,
           "cor_ft": 0
+        },
+        {
+          "id": "espn_AUS_401892120",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T06:00Z",
+          "comp": "AUS",
+          "opp": "Brisbane Roar FC",
+          "is_home": false,
+          "hts": 0,
+          "htc": 0,
+          "fts": 3,
+          "ftc": 0,
+          "own_odds": 2.4,
+          "cor_ft": 0
         }
       ],
       "last_espn_sync_utc": "2026-12-19T06:50:38Z"
@@ -41609,20 +41637,6 @@
     "Kashima Antlers": {
       "league": "JPN_2026",
       "games": [
-        {
-          "id": "espn_sched_401877587",
-          "date": "2026-10-24",
-          "kickoff_utc": "2026-10-24T06:00Z",
-          "comp": "jpn.1",
-          "opp": "Kashiwa Reysol",
-          "is_home": true,
-          "hts": 1,
-          "htc": 2,
-          "fts": 2,
-          "ftc": 3,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
         {
           "id": "espn_sched_401912633",
           "date": "2026-10-28",
@@ -41776,6 +41790,20 @@
           "ftc": 0,
           "own_odds": 0.0,
           "cor_ft": 0
+        },
+        {
+          "id": "espn_JPN_401877503",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T06:00Z",
+          "comp": "JPN",
+          "opp": "Tokyo Verdy 1969",
+          "is_home": true,
+          "hts": 2,
+          "htc": 0,
+          "fts": 2,
+          "ftc": 1,
+          "own_odds": 1.65,
+          "cor_ft": 0
         }
       ],
       "last_espn_sync_utc": "2026-12-19T06:55:25Z"
@@ -41783,20 +41811,6 @@
     "Tokyo Verdy 1969": {
       "league": "JPN_2026",
       "games": [
-        {
-          "id": "espn_sched_401877615",
-          "date": "2026-09-19",
-          "kickoff_utc": "2026-09-19T09:30Z",
-          "comp": "jpn.1",
-          "opp": "Urawa Red Diamonds",
-          "is_home": false,
-          "hts": 0,
-          "htc": 3,
-          "fts": 1,
-          "ftc": 3,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
         {
           "id": "espn_sched_401877574",
           "date": "2026-10-11",
@@ -41949,6 +41963,20 @@
           "fts": 0,
           "ftc": 1,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_JPN_401877503",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T06:00Z",
+          "comp": "JPN",
+          "opp": "Kashima Antlers",
+          "is_home": false,
+          "hts": 0,
+          "htc": 2,
+          "fts": 1,
+          "ftc": 2,
+          "own_odds": 5.25,
           "cor_ft": 0
         }
       ],
