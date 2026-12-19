@@ -1,5 +1,5 @@
 """
-Free Public ESPN Soccer Multi-Task Client (v4 — Overall All-Comp 7G + Anti-Cup-Only Guard)
+Free Public ESPN Soccer Multi-Task Client (v4.4 — Overall All-Comp 7G + Strict Date Dedup + Anti-Cup-Only Guard)
 Tasks handled 100% free with ZERO API keys:
   1. Live Scoreboard Scan (HT / 46'-52' + Full Time FT)
   2. Free Pre-Match 1X2 Odds Extraction (locked strictly before kickoff!)
@@ -8,6 +8,8 @@ Tasks handled 100% free with ZERO API keys:
      - ALWAYS queries `soccer/all/teams/{id}/schedule` (domestic league + domestic cups + UCL/UEL!)
      - If `domestic_slug` is known (especially for UCL/UEL/UECL matches!), ALSO merges the team's
        domestic league schedule so we NEVER accidentally use "last 7 Champions League games only"!
+     - Strictly deduplicates by match date (+ adjacent-day UTC midnight shift with identical score)
+       so opponent-name differences between CSV and ESPN NEVER duplicate a match in 7G history!
      - Strictly sorts by exact UTC kickoff timestamp (YYYY-MM-DDTHH:MMZ) with zero out-of-order dates!
 """
 
@@ -23,7 +25,7 @@ from team_matcher import normalize_name
 ESPN_SCOREBOARD_URL = "https://site.api.espn.com/apis/site/v2/sports/soccer/{slug}/scoreboard"
 ESPN_SUMMARY_URL = "https://site.api.espn.com/apis/site/v2/sports/soccer/{slug}/summary"
 ESPN_TEAM_SCHED_URL = "https://site.api.espn.com/apis/site/v2/sports/soccer/{slug}/teams/{team_id}/schedule"
-HEADERS = {"User-Agent": "HeadCoachScoutAgent/4.0 (+github-actions)"}
+HEADERS = {"User-Agent": "HeadCoachScoutAgent/4.4 (+github-actions)"}
 
 
 @dataclass
@@ -349,41 +351,106 @@ def _parse_iso_date(d_str: str) -> Optional[dt.date]:
         return None
 
 
+def _score_tuple(g: Dict) -> Tuple[int, int, int, int]:
+    try:
+        return (
+            int(g.get("hts", 0)),
+            int(g.get("htc", 0)),
+            int(g.get("fts", 0)),
+            int(g.get("ftc", 0)),
+        )
+    except (ValueError, TypeError):
+        return (0, 0, 0, 0)
+
+
+def _has_real_kickoff_time(ko_str: str) -> bool:
+    s = str(ko_str or "").strip()
+    return len(s) >= 16 and not s.endswith("T00:00:00Z") and not s.endswith("T00:00Z")
+
+
+def _merge_two_game_records(prev: Dict, inc: Dict) -> Dict:
+    """Merges duplicate records of the same match, keeping the richest verified fields."""
+    merged = dict(prev)
+
+    prev_ko = str(prev.get("kickoff_utc", ""))
+    inc_ko = str(inc.get("kickoff_utc", ""))
+    if _has_real_kickoff_time(inc_ko) and not _has_real_kickoff_time(prev_ko):
+        merged["kickoff_utc"] = inc_ko
+        merged["date"] = inc_ko[:10]
+    elif len(inc_ko) > len(prev_ko):
+        merged["kickoff_utc"] = inc_ko
+
+    if float(inc.get("own_odds", 0) or 0) > 1.0 and float(prev.get("own_odds", 0) or 0) <= 1.0:
+        merged["own_odds"] = inc["own_odds"]
+
+    prev_comp = str(prev.get("comp", "") or "").strip()
+    inc_comp = str(inc.get("comp", "") or "").strip()
+    if inc_comp and (not prev_comp or prev_comp.lower() == "all"):
+        merged["comp"] = inc_comp
+
+    if int(inc.get("cor_ft", 0) or 0) > 0 and int(prev.get("cor_ft", 0) or 0) <= 0:
+        merged["cor_ft"] = inc["cor_ft"]
+
+    if str(inc.get("id", "")).startswith("espn_") and not str(prev.get("id", "")).startswith("espn_"):
+        merged["id"] = inc["id"]
+
+    if len(str(inc.get("opp", ""))) > len(str(prev.get("opp", ""))):
+        merged["opp"] = inc["opp"]
+
+    return merged
+
+
 def merge_and_sort_team_games(existing: List[Dict], incoming: List[Dict], max_keep: int = 12) -> List[Dict]:
     """
-    Strictly deduplicates by (event_id) AND (date, normalized_opp) and sorts chronologically
-    by (kickoff_utc or date) ascending (oldest -> newest).
-    Guarantees zero shuffled dates and zero duplicate matches!
+    Strictly deduplicates a team's match history so CSV + ESPN merges NEVER produce duplicates!
+      1. Same calendar date (`date`): A professional team never plays 2 official matches on the same day,
+         so opponent spelling differences (e.g. 'Hoffenheim' vs 'TSG Hoffenheim') ALWAYS merge cleanly!
+      2. Adjacent calendar date (±1 day) with identical scoreline & home/away flag: Catches late-night
+         UTC-vs-local midnight shifts between CSV dates and ESPN UTC timestamps!
+      3. Strictly sorts chronologically by (date, kickoff_utc, id) ascending (oldest -> newest).
     """
-    by_sig: Dict[str, Dict] = {}
+    by_date: Dict[str, Dict] = {}
     for g in list(existing) + list(incoming):
         d_iso = str(g.get("date", ""))[:10]
         if not _parse_iso_date(d_iso):
             continue
-        opp_norm = normalize_name(str(g.get("opp", "")))
-        sig = f"{d_iso}__{opp_norm}"
-        prev = by_sig.get(sig)
+        rec = dict(g)
+        rec["date"] = d_iso
+        rec.setdefault("kickoff_utc", f"{d_iso}T00:00:00Z")
+
+        prev = by_date.get(d_iso)
         if prev is None:
-            rec = dict(g)
-            rec["date"] = d_iso
-            rec.setdefault("kickoff_utc", f"{d_iso}T00:00:00Z")
-            by_sig[sig] = rec
+            by_date[d_iso] = rec
         else:
-            # Prefer record that has non-zero own_odds or more precise kickoff_utc
-            merged = dict(prev)
-            if float(g.get("own_odds", 0) or 0) > 1.0 and float(prev.get("own_odds", 0) or 0) <= 1.0:
-                merged["own_odds"] = g["own_odds"]
-            if len(str(g.get("kickoff_utc", ""))) > len(str(prev.get("kickoff_utc", ""))):
-                merged["kickoff_utc"] = g["kickoff_utc"]
-            if g.get("comp") and not prev.get("comp"):
-                merged["comp"] = g["comp"]
-            by_sig[sig] = merged
+            by_date[d_iso] = _merge_two_game_records(prev, rec)
 
     ordered = sorted(
-        by_sig.values(),
+        by_date.values(),
         key=lambda x: (str(x.get("date", "")), str(x.get("kickoff_utc", "")), str(x.get("id", ""))),
     )
-    return ordered[-max_keep:]
+
+    # Pass 2: Collapse ±1 day UTC midnight shifts with identical scoreline & home/away
+    deduped: List[Dict] = []
+    for rec in ordered:
+        if deduped:
+            last = deduped[-1]
+            d_last = _parse_iso_date(last.get("date", ""))
+            d_cur = _parse_iso_date(rec.get("date", ""))
+            if d_last is not None and d_cur is not None and abs((d_cur - d_last).days) == 1:
+                same_score = (_score_tuple(last) == _score_tuple(rec))
+                same_ha = (bool(last.get("is_home")) == bool(rec.get("is_home")))
+                o1 = normalize_name(str(last.get("opp", "")))
+                o2 = normalize_name(str(rec.get("opp", "")))
+                opp_similar = (not o1) or (not o2) or (o1 == o2) or (o1 in o2) or (o2 in o1)
+                if same_score and (same_ha or opp_similar):
+                    deduped[-1] = _merge_two_game_records(last, rec)
+                    continue
+        deduped.append(rec)
+
+    deduped.sort(
+        key=lambda x: (str(x.get("date", "")), str(x.get("kickoff_utc", "")), str(x.get("id", "")))
+    )
+    return deduped[-max_keep:]
 
 
 def is_cup_only_sparse_history(games_chron: List[Dict], cup_code_or_slug: str) -> bool:
@@ -552,7 +619,6 @@ def fetch_team_overall_recent_games_espn(
     any_ok = False
 
     for slug_try in slugs_to_query:
-        # If `all` already succeeded AND gave >= 7 non-cup-only overall games, no extra call needed!
         if slug_try != "all" and len(merged) >= 7 and (
             (not is_cup_match) or (not is_cup_only_sparse_history(merged, current_league_slug))
         ):
