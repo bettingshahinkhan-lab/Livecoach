@@ -1,5 +1,5 @@
 """
-HEAD COACH v46.2 Pro — 24/7 Full-Tracker Multi-Source Autonomous Scout (v4)
+HEAD COACH v46.2 Pro — 24/7 Full-Tracker Multi-Source Autonomous Scout (v4.4)
 Key Guarantees:
   1. EVERY Over Goal Confirmation Light is tracked & win-rate reported at FT:
      Titanium Dual, Titanium (DG/GRT), Dual Green, Super Gold, Gold, Entry (+ Red Shields audit).
@@ -7,9 +7,15 @@ Key Guarantees:
   3. Always-Fresh Overall 7G Team Form (Even in Champions League / Europa League!):
      - Always fetches a team's overall last 7 matches across ALL competitions (League + UCL/UEL + Cups),
        never "last 7 Champions League games only"!
+     - Strict Date + Timezone-Shift Deduplication (v4.4): Self-heals existing team_history_7g.json
+       and prevents CSV + ESPN opponent-name mismatches from duplicating games!
      - Anti-Stale CSV Guard: Never blindly trusts 1-month-old CSV entries or skipped matches;
        forces fresh ESPN resync whenever stale, and cleanly skips if fresh verified history is unavailable!
-  4. Strictly Chronological, Deduplicated CSV (`data/live_backtest_dataset.csv`) sorted by DateUTC + KickoffUTC.
+  4. Live 1H Pressure Radar & Market Guard (v4.4):
+     - Appends 1H Attacking Pressure Score, Cold-Tempo SOT Guard, Favorite 0-SOT Warning,
+       Pre-Match Favorite Odds Drift %, Draw Odds (OddsD) Tempo Check, and 1-0 Favorite HT Guard
+       directly to every HT Telegram card without breaking existing modules.
+  5. Strictly Chronological, Deduplicated CSV (`data/live_backtest_dataset.csv`) sorted by DateUTC + KickoffUTC.
 """
 
 import argparse
@@ -91,6 +97,143 @@ def save_json(path: str, data: Dict) -> None:
         json.dump(data, f, ensure_ascii=False, indent=2)
 
 
+def cleanup_duplicate_history_db(teams_db: Dict[str, Dict]) -> Tuple[int, int]:
+    """
+    Self-healing one-pass cleanup on team_history_7g.json using strict date+shift dedup.
+    Returns (removed_games_count, affected_teams_count).
+    """
+    removed_games = 0
+    affected_teams = 0
+    for entry in teams_db.values():
+        if not isinstance(entry, dict):
+            continue
+        raw_games = entry.get("games") or []
+        if len(raw_games) < 2:
+            continue
+        cleaned = merge_and_sort_team_games([], raw_games, max_keep=MAX_HISTORY_GAMES_PER_TEAM)
+        diff = len(raw_games) - len(cleaned)
+        if diff > 0:
+            entry["games"] = cleaned
+            removed_games += diff
+            affected_teams += 1
+    return removed_games, affected_teams
+
+
+def build_live_pressure_radar_html(
+    stats_1h: Dict[str, int],
+    lh: int,
+    la: int,
+    oh: float,
+    oa: float,
+    open_oh: float = 0.0,
+    open_oa: float = 0.0,
+    odds_rec: Optional[Dict] = None,
+) -> str:
+    """
+    Builds a Telegram-safe HTML radar block appended to HT alerts:
+      - 1H Attacking Pressure Score & Cold-Tempo SOT Guard (SOT <= 2)
+      - Favorite 0-SOT Alert
+      - Pre-Match Favorite Odds Drift (%)
+      - Pre-Match Draw Odds (OddsD) Market Tempo Check (if available)
+      - 1-0 Favorite HT Guard (from 20,651-match empirical audit)
+    """
+    sh_h = int(stats_1h.get("shots_h", 0) or 0)
+    sh_a = int(stats_1h.get("shots_a", 0) or 0)
+    sot_h = int(stats_1h.get("sot_h", 0) or 0)
+    sot_a = int(stats_1h.get("sot_a", 0) or 0)
+    cor_h = int(stats_1h.get("corners_h", 0) or 0)
+    cor_a = int(stats_1h.get("corners_a", 0) or 0)
+
+    tot_sh = sh_h + sh_a
+    tot_sot = sot_h + sot_a
+    tot_cor = cor_h + cor_a
+
+    has_clear_fav = (oh > 1.0 and oa > 1.0 and abs(oh - oa) >= 0.02)
+    fav_is_home = oh < oa
+    fav_odds = min(oh, oa) if (oh > 1.0 and oa > 1.0) else max(oh, oa)
+    fav_sot = sot_h if fav_is_home else sot_a
+
+    lines: List[str] = ["\n━━━━━━━━━━━━━━━━━━", "🔎 <b>رادار زنده نیمه اول و بازار (v4.4):</b>"]
+
+    # 1. Live 1H Pressure & Cold-Tempo SOT Guard
+    if tot_sh == 0 and tot_sot == 0 and tot_cor == 0:
+        lines.append("• 📡 آمار شوت زنده نیمه اول در ESPN برای این لیگ ثبت نشده است.")
+    elif tot_sot == 0 and tot_cor == 0 and tot_sh > 0:
+        lines.append(f"• 📡 شوت نیمه اول: <code>{sh_h}-{sh_a}</code> (آمار SOT در ESPN ثبت نشده)")
+    else:
+        pressure_score = round(tot_sot * 2.5 + max(0, tot_sh - tot_sot) * 0.5 + tot_cor * 0.4, 1)
+        if tot_sot <= 2:
+            lines.append(
+                f"• ⚠️ <b>هشدار ریتم سرد نیمه اول</b> | SOT: <code>{sot_h}-{sot_a}</code> (مجموع {tot_sot}) "
+                f"| امتیاز فشار: <code>{pressure_score}</code>\n"
+                "  ↳ <i>ریسک بالا: بدون تایید فشار زنده بعد از دقیقه ۵۵ ورود نکن!</i>"
+            )
+        elif tot_sot >= 5 and pressure_score >= 17.0:
+            lines.append(
+                f"• 🔥 <b>فشار تهاجمی بالا</b> | SOT: <code>{sot_h}-{sot_a}</code> (مجموع {tot_sot}) "
+                f"| امتیاز فشار: <code>{pressure_score}</code>"
+            )
+        else:
+            lines.append(
+                f"• ✅ <b>ریتم زنده سالم</b> | SOT: <code>{sot_h}-{sot_a}</code> (مجموع {tot_sot}) "
+                f"| امتیاز فشار: <code>{pressure_score}</code>"
+            )
+
+        if has_clear_fav and fav_odds <= 1.70 and fav_sot == 0:
+            lines.append("• 🚨 <b>هشدار ویژه:</b> تیم مدعی در کل نیمه اول <b>۰ شوت در چارچوب</b> داشته است!")
+
+    # 2. Pre-Match Favorite Odds Drift (%)
+    open_fav = (open_oh if fav_is_home else open_oa) if has_clear_fav else min(open_oh or oh, open_oa or oa)
+    if open_fav > 1.01 and fav_odds > 1.01:
+        drift_pct = ((fav_odds - open_fav) / open_fav) * 100.0
+        if drift_pct >= 4.5:
+            lines.append(
+                f"• ⚠️ <b>رشد ضریب مدعی:</b> <code>{open_fav:.2f} → {fav_odds:.2f}</code> "
+                f"(<code>{drift_pct:+.1f}%</code> | افت اعتماد بازار پیش از بازی)"
+            )
+        elif drift_pct <= -4.5:
+            lines.append(
+                f"• 📉 <b>ریزش ضریب مدعی:</b> <code>{open_fav:.2f} → {fav_odds:.2f}</code> "
+                f"(<code>{drift_pct:+.1f}%</code> | حمایت بازار از مدعی)"
+            )
+        else:
+            lines.append(
+                f"• ↔️ <b>ثبات ضریب مدعی:</b> <code>{open_fav:.2f} → {fav_odds:.2f}</code> "
+                f"(<code>{drift_pct:+.1f}%</code>)"
+            )
+
+    # 3. Pre-Match Draw Odds (OddsD) Check — 12% gap in 20,651-match audit
+    od = 0.0
+    if isinstance(odds_rec, dict):
+        for k in ("od", "draw", "odds_d", "closing_od"):
+            try:
+                val = float(odds_rec.get(k) or 0.0)
+                if val > 1.01:
+                    od = val
+                    break
+            except (ValueError, TypeError):
+                continue
+    if od > 1.01:
+        if od <= 3.10:
+            lines.append(f"• ⚠️ <b>ضریب مساوی قفل:</b> <code>{od:.2f}</code> (ریسک نیمه دوم بسته)")
+        elif od >= 4.20:
+            lines.append(f"• 🟢 <b>ضریب مساوی باز:</b> <code>{od:.2f}</code> (بازی پرموقعیت)")
+        else:
+            lines.append(f"• ⚖️ ضریب مساوی پیش‌بازی: <code>{od:.2f}</code>")
+
+    # 4. Empirical 20,651-Match Guard: Strong Favorite Leading 1-0 at HT
+    fav_leading_1_0 = (
+        has_clear_fav
+        and fav_odds <= 1.65
+        and (lh + la == 1)
+        and ((fav_is_home and lh == 1) or ((not fav_is_home) and la == 1))
+    )
+    if fav_leading_1_0:
+        lines.append("• 🟡 <b>نکته دیتای ۲۰هزاربازی:</b> مدعی ۱-۰ جلوست (احتمال مدیریت بازی؛ فشار دقیقه ۵۵ چک شود)")
+
+    return "\n".join(lines)
+
+
 def should_send_ht_alert(res: AnalysisOutput, alert_level: str) -> bool:
     """Decides whether a Halftime match triggers a Telegram HT entry alert."""
     lvl = (alert_level or DEFAULT_ALERT_LEVEL).strip().lower()
@@ -165,7 +308,7 @@ def get_fresh_overall_team_history(
       1. Finds canonical team entry & domestic league slug (so UCL/UEL teams ALWAYS include league matches!).
       2. Checks if local cache is stale (last ESPN sync > 18h ago OR latest game > 2 days ago OR < 7 games
          OR cup-only sparse history). If stale, fetches live overall schedule from FREE ESPN (`all` + domestic).
-      3. Strictly merges & sorts chronologically (zero missing games, zero shuffled dates!).
+      3. Strictly merges & sorts chronologically with date+shift dedup (zero duplicate games!).
       4. Enforces Anti-Stale Guard: NEVER uses 1-month-old CSV fallback if ESPN couldn't verify recent games!
       5. Enforces Anti-Cup-Only Guard: For UCL/UEL/UECL, rejects cup-only history without domestic matches!
     Returns (canon_name, game_records_chron, raw_dicts_chron, db_updated, reject_reason_or_empty).
@@ -173,8 +316,14 @@ def get_fresh_overall_team_history(
     matched = resolve_team_name(raw_team_name, teams_db.keys())
     canon = matched or raw_team_name
     entry = teams_db.get(canon) or {}
-    local_raw = merge_and_sort_team_games([], entry.get("games") or [], max_keep=MAX_HISTORY_GAMES_PER_TEAM)
+    raw_existing = entry.get("games") or []
+    local_raw = merge_and_sort_team_games([], raw_existing, max_keep=MAX_HISTORY_GAMES_PER_TEAM)
     domestic_slug = _infer_domestic_slug(entry)
+
+    db_updated = False
+    if entry and len(local_raw) < len(raw_existing):
+        entry["games"] = local_raw
+        db_updated = True
 
     latest_age_days = _days_since_iso_date(local_raw[-1]["date"], now_utc) if local_raw else None
     sync_age_hours = _hours_since_iso_utc(entry.get("last_espn_sync_utc", ""), now_utc)
@@ -188,7 +337,6 @@ def get_fresh_overall_team_history(
         or (is_cup_match and is_cup_only_sparse_history(local_raw, current_league_slug))
     )
 
-    db_updated = False
     espn_synced_ok = (sync_age_hours is not None and sync_age_hours < ESPN_RESYNC_TTL_HOURS)
     fetcher = espn_fetcher or fetch_team_overall_recent_games_espn
 
@@ -202,7 +350,6 @@ def get_fresh_overall_team_history(
         )
         if ok:
             espn_synced_ok = True
-            # Filter out today's ongoing live game if ESPN already listed it
             today_str = now_utc.strftime("%Y-%m-%d")
             clean_fetched = [g for g in fetched_raw if str(g.get("date", ""))[:10] < today_str]
             merged = merge_and_sort_team_games(local_raw, clean_fetched, max_keep=MAX_HISTORY_GAMES_PER_TEAM)
@@ -291,11 +438,12 @@ def run_test_mode(bot_token: str, chat_id: str, odds_api_key: str) -> None:
     odds_mode = "ESPN رایگان + Sharp API (تکمیلی)" if odds_api_key else "۱۰۰٪ رایگان ESPN (بدون نیاز به کلید API)"
 
     msg = (
-        "🤖 <b>ایجنت هوشمند ۲۴ ساعته HEAD COACH v46.2 Pro (نسخه v4.2 — ۲۷ لیگ جهانی بدون نیاز به API) فعال است!</b>\n"
+        f"🤖 <b>ایجنت هوشمند ۲۴ ساعته HEAD COACH v46.2 Pro (نسخه v4.4 — {len(TRACKED_LEAGUES)} لیگ جهانی بدون نیاز به API) فعال است!</b>\n"
         f"🕒 زمان سرور: <code>{now_utc}</code>\n"
-        f"🏟 پوشش ۲۴ ساعته: <b>{len(TRACKED_LEAGUES)}</b> لیگ معتبر (اروپا + UCL/UEL/UECL + ژاپن/کره/عربستان + آمریکا/استرالیا)\n"
+        f"🏟 پوشش ۲۴ ساعته: <b>{len(TRACKED_LEAGUES)}</b> لیگ معتبر مردان (اروپا + UCL/UEL/UECL + آسیا/چین/عربستان + آمریکا/استرالیا)\n"
         f"💹 منبع ضرایب پیش‌بازی: <b>{odds_mode}</b> (قفل‌شده: {locked_cnt} بازی)\n"
-        f"📚 بانک تیم‌ها (۷ بازی کلی زنده): <b>{len(teams_db)}</b> تیم + محافظ ضد دیتای کهنه\n"
+        f"📚 بانک تیم‌ها (۷ بازی کلی ضدتکرار): <b>{len(teams_db)}</b> تیم + محافظ ضد دیتای کهنه\n"
+        "🔎 رادار زنده نیمه اول (SOT + امتیاز فشار + حرکت ضریب مدعی): <b>فعال</b>\n"
         f"📡 پیگیری تمام چراغ‌ها تا FT: <b>{len(pending)}</b> در جریان | <b>{len(settled)}</b> تسویه‌شده در CSV\n\n"
         "✅ تمامی چراغ‌های ورود Over گل (<b>Titanium، Dual Green، Super Gold، Gold و Entry</b>) در نیمه اول ارسال و در پایان بازی (FT) همراه با کارنامه وین‌ریت هر چراغ تسویه می‌شوند."
     )
@@ -314,7 +462,7 @@ def run_stats_mode(bot_token: str, chat_id: str) -> None:
 
 
 def run_demo_mode(bot_token: str, chat_id: str) -> None:
-    """Sends BOTH a Demo HT Alert card AND a Demo FT Multi-Light Settlement card to Telegram!"""
+    """Sends BOTH a Demo HT Alert card (with v4.4 Live Radar) AND a Demo FT Multi-Light Settlement card!"""
     now = dt.datetime.now(dt.timezone.utc)
     h_games = [
         GameRecord(1, 0, 3, 1, 1.35), GameRecord(2, 0, 4, 1, 1.25),
@@ -328,6 +476,7 @@ def run_demo_mode(bot_token: str, chat_id: str) -> None:
         GameRecord(0, 1, 1, 3, 4.60), GameRecord(1, 2, 1, 3, 4.90),
         GameRecord(0, 2, 0, 4, 5.50),
     ]
+    demo_stats_1h = {"shots_h": 12, "shots_a": 3, "sot_h": 6, "sot_a": 1, "corners_h": 5, "corners_a": 1}
     res = analyze_halftime(
         home_name="Bayern Munich", away_name="Bochum", lh=1, la=1, oh=1.16, oa=14.50,
         home_history_chron=h_games, away_history_chron=a_games,
@@ -340,9 +489,12 @@ def run_demo_mode(bot_token: str, chat_id: str) -> None:
         away_7g_range="2026-11-21..2026-12-13 (7G)",
         is_demo=True,
     )
+    ht_html += build_live_pressure_radar_html(
+        stats_1h=demo_stats_1h, lh=1, la=1, oh=1.16, oa=14.50,
+        open_oh=1.22, open_oa=12.00, odds_rec={"od": 7.50},
+    )
     ok1 = send_telegram_message(bot_token, chat_id, ht_html)
 
-    # Also send a sample FT Settlement card showing the multi-light win-rate scoreboard!
     demo_prec = build_pending_record(
         event_id="demo_01", league_code="D1", league_name_fa="بوندس‌لیگا آلمان",
         espn_slug="ger.1", kickoff_utc=now.strftime("%Y-%m-%dT19:30:00Z"),
@@ -387,13 +539,19 @@ def run_scout_24_7_mode(
     settled_dirty = False
     sent_dirty = False
 
+    # Self-heal any legacy duplicate entries already inside team_history_7g.json
+    rem_dups, aff_teams = cleanup_duplicate_history_db(teams_db)
+    if rem_dups > 0:
+        hist_dirty = True
+        print(f"[7G CLEANUP] Removed {rem_dups} duplicate game records across {aff_teams} teams.")
+
     ht_candidates: List[LiveMatchEvent] = []
     finished_by_key: Dict[str, LiveMatchEvent] = {}
     total_scanned = 0
     locked_new_odds = 0
 
     print(
-        f"[SCOUT v4] Tick {now_utc.strftime('%Y-%m-%d %H:%M UTC')} | "
+        f"[SCOUT v4.4] Tick {now_utc.strftime('%Y-%m-%d %H:%M UTC')} | "
         f"HT_Level={alert_level} | FT_Level={ft_notify_level} | PendingFT={len(pending_map)} | SettledCSV={len(settled_list)}"
     )
 
@@ -603,7 +761,8 @@ def run_scout_24_7_mode(
         print(
             f"  [EVAL HT] {lg.code} {ev.home_name} {ev.lh}-{ev.la} {ev.away_name} "
             f"(PreMatch {oh}/{oa}) -> Light={res.signal_grade} SH={res.sh_tier} 7G={res.gr_tier} "
-            f"DG={res.dg_rules} GRT={res.grt_rules} T={res.red_shields}"
+            f"DG={res.dg_rules} GRT={res.grt_rules} T={res.red_shields} "
+            f"| SOT={stats_1h['sot_h']}-{stats_1h['sot_a']}"
         )
 
         # Register EVERY evaluated HT match in pending_matches.json so FT settlement & CSV are 100% complete!
@@ -635,6 +794,16 @@ def run_scout_24_7_mode(
                 opening_oh=open_oh,
                 opening_oa=open_oa,
             )
+            html_msg += build_live_pressure_radar_html(
+                stats_1h=stats_1h,
+                lh=ev.lh,
+                la=ev.la,
+                oh=oh,
+                oa=oa,
+                open_oh=open_oh,
+                open_oa=open_oa,
+                odds_rec=odds_rec,
+            )
             sent_ok = send_telegram_message(bot_token, chat_id, html_msg)
             if sent_ok or not bot_token:
                 sent_map[mkey] = today_iso
@@ -658,13 +827,13 @@ def run_scout_24_7_mode(
         save_json(SENT_ALERTS_PATH, {"sent": sent_map})
 
     print(
-        f"[SCOUT v4 DONE] Scanned={total_scanned} | NewOdds={locked_new_odds} | "
+        f"[SCOUT v4.4 DONE] Scanned={total_scanned} | NewOdds={locked_new_odds} | "
         f"EvaluatedHT={evaluated_cnt} | AlertsSent={alerts_sent} | SettledFT={settled_now}"
     )
 
 
 def run_sync_mode() -> None:
-    """Syncs finished matches from last 3 days across all 24 leagues into strictly sorted team_history_7g.json."""
+    """Syncs finished matches from last 3 days across all tracked leagues into strictly sorted team_history_7g.json."""
     now_utc = dt.datetime.now(dt.timezone.utc)
     dates_to_check = [
         (now_utc - dt.timedelta(days=2)).strftime("%Y%m%d"),
@@ -675,6 +844,10 @@ def run_sync_mode() -> None:
     teams_db: Dict[str, Dict] = history_doc.setdefault("teams", {})
     odds_cache = load_json(ODDS_CACHE_PATH, {"leagues": {}})
     added = 0
+
+    rem_dups, aff_teams = cleanup_duplicate_history_db(teams_db)
+    if rem_dups > 0:
+        print(f"[7G CLEANUP] Removed {rem_dups} duplicate game records across {aff_teams} teams.")
 
     for lg in TRACKED_LEAGUES:
         lg_odds = (odds_cache.get("leagues") or {}).get(lg.code, {})
@@ -701,7 +874,7 @@ def run_sync_mode() -> None:
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="HEAD COACH v46.2 Pro 24/7 Full-Tracker Scout v4")
+    parser = argparse.ArgumentParser(description="HEAD COACH v46.2 Pro 24/7 Full-Tracker Scout v4.4")
     parser.add_argument("--mode", choices=["scout", "sync", "stats", "test", "demo"], default="scout")
     args = parser.parse_args()
 
