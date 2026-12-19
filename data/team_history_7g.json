@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "Monster_Master_Backtest_v15.csv (2026-27 Season)",
-    "updated_utc": "2026-12-19T15:20:32Z",
+    "updated_utc": "2026-12-19T15:25:36Z",
     "leagues": [
       "E0_2026",
       "E1_2026",
@@ -47638,20 +47638,6 @@
       "league": "RSA_2026",
       "games": [
         {
-          "id": "espn_sched_401902079",
-          "date": "2026-08-11",
-          "kickoff_utc": "2026-08-11T17:30Z",
-          "comp": "rsa.1",
-          "opp": "Kruger United",
-          "is_home": true,
-          "hts": 0,
-          "htc": 0,
-          "fts": 0,
-          "ftc": 0,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
-        {
           "id": "espn_sched_401902072",
           "date": "2026-08-14",
           "kickoff_utc": "2026-08-14T17:30Z",
@@ -47804,6 +47790,20 @@
           "ftc": 0,
           "own_odds": 0.0,
           "cor_ft": 0
+        },
+        {
+          "id": "espn_RSA_401901983",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T13:30Z",
+          "comp": "RSA",
+          "opp": "Kaizer Chiefs",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 0,
+          "ftc": 0,
+          "own_odds": 3.75,
+          "cor_ft": 0
         }
       ],
       "last_espn_sync_utc": "2026-12-19T14:20:38Z"
@@ -47811,20 +47811,6 @@
     "Kaizer Chiefs": {
       "league": "RSA_2026",
       "games": [
-        {
-          "id": "espn_sched_401902083",
-          "date": "2026-08-01",
-          "kickoff_utc": "2026-08-01T18:00Z",
-          "comp": "rsa.1",
-          "opp": "Kruger United",
-          "is_home": false,
-          "hts": 1,
-          "htc": 1,
-          "fts": 3,
-          "ftc": 1,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
         {
           "id": "espn_sched_401902074",
           "date": "2026-08-12",
@@ -47977,6 +47963,20 @@
           "fts": 1,
           "ftc": 1,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_RSA_401901983",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T13:30Z",
+          "comp": "RSA",
+          "opp": "Marumo Gallants",
+          "is_home": false,
+          "hts": 0,
+          "htc": 0,
+          "fts": 0,
+          "ftc": 0,
+          "own_odds": 2.1,
           "cor_ft": 0
         }
       ],
@@ -48138,6 +48138,20 @@
           "ftc": 1,
           "own_odds": 0.0,
           "cor_ft": 0
+        },
+        {
+          "id": "espn_RSA_401901982",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T13:30Z",
+          "comp": "RSA",
+          "opp": "Golden Arrows",
+          "is_home": true,
+          "hts": 0,
+          "htc": 1,
+          "fts": 0,
+          "ftc": 2,
+          "own_odds": 2.15,
+          "cor_ft": 0
         }
       ],
       "last_espn_sync_utc": "2026-12-19T14:20:38Z"
@@ -48145,20 +48159,6 @@
     "Golden Arrows": {
       "league": "RSA_2026",
       "games": [
-        {
-          "id": "espn_sched_401902087",
-          "date": "2026-08-01",
-          "kickoff_utc": "2026-08-01T13:00Z",
-          "comp": "rsa.1",
-          "opp": "Chippa United",
-          "is_home": true,
-          "hts": 0,
-          "htc": 0,
-          "fts": 0,
-          "ftc": 0,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
         {
           "id": "espn_sched_401902075",
           "date": "2026-08-12",
@@ -48311,6 +48311,20 @@
           "fts": 1,
           "ftc": 0,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_RSA_401901982",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T13:30Z",
+          "comp": "RSA",
+          "opp": "Sekhukhune United FC",
+          "is_home": false,
+          "hts": 1,
+          "htc": 0,
+          "fts": 2,
+          "ftc": 0,
+          "own_odds": 4.0,
           "cor_ft": 0
         }
       ],
