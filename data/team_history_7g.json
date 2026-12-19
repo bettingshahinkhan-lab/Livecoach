@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "Monster_Master_Backtest_v15.csv (2026-27 Season)",
-    "updated_utc": "2026-12-19T20:50:35Z",
+    "updated_utc": "2026-12-19T20:55:32Z",
     "leagues": [
       "E0_2026",
       "E1_2026",
@@ -63502,20 +63502,6 @@
       "league": "N2_2026",
       "games": [
         {
-          "id": "espn_sched_401875904",
-          "date": "2026-10-09",
-          "kickoff_utc": "2026-10-09T18:00Z",
-          "comp": "ned.2",
-          "opp": "FC Eindhoven",
-          "is_home": true,
-          "hts": 2,
-          "htc": 0,
-          "fts": 3,
-          "ftc": 0,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
-        {
           "id": "espn_sched_401875890",
           "date": "2026-10-17",
           "kickoff_utc": "2026-10-17T14:30Z",
@@ -63668,6 +63654,20 @@
           "ftc": 2,
           "own_odds": 0.0,
           "cor_ft": 0
+        },
+        {
+          "id": "espn_N2_401875481",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T19:00Z",
+          "comp": "N2",
+          "opp": "Vitesse",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 0,
+          "ftc": 1,
+          "own_odds": 1.56,
+          "cor_ft": 0
         }
       ],
       "last_espn_sync_utc": "2026-12-19T19:49:22Z"
@@ -63675,20 +63675,6 @@
     "Vitesse": {
       "league": "N2_2026",
       "games": [
-        {
-          "id": "espn_sched_401875895",
-          "date": "2026-10-09",
-          "kickoff_utc": "2026-10-09T18:00Z",
-          "comp": "ned.2",
-          "opp": "FC Volendam",
-          "is_home": false,
-          "hts": 0,
-          "htc": 1,
-          "fts": 0,
-          "ftc": 2,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
         {
           "id": "espn_sched_401875893",
           "date": "2026-10-16",
@@ -63841,6 +63827,20 @@
           "fts": 0,
           "ftc": 3,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_N2_401875481",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T19:00Z",
+          "comp": "N2",
+          "opp": "Almere City",
+          "is_home": false,
+          "hts": 0,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 0,
+          "own_odds": 5.25,
           "cor_ft": 0
         }
       ],
