@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "Monster_Master_Backtest_v15.csv (2026-27 Season)",
-    "updated_utc": "2026-12-19T19:25:33Z",
+    "updated_utc": "2026-12-19T19:30:45Z",
     "leagues": [
       "E0_2026",
       "E1_2026",
@@ -21537,20 +21537,6 @@
       "league": "SP1_2026",
       "games": [
         {
-          "id": "espn_sched_401882855",
-          "date": "2026-10-11",
-          "opp": "Real Betis",
-          "is_home": false,
-          "hts": 0,
-          "htc": 2,
-          "fts": 2,
-          "ftc": 5,
-          "own_odds": 6.0,
-          "cor_ft": 4,
-          "kickoff_utc": "2026-10-11T16:30Z",
-          "comp": "esp.1"
-        },
-        {
           "id": "espn_sched_401882840",
           "date": "2026-10-18",
           "opp": "Racing Santander",
@@ -21702,6 +21688,20 @@
           "fts": 1,
           "ftc": 2,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_SP1_401882760",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T17:30Z",
+          "comp": "SP1",
+          "opp": "Villarreal",
+          "is_home": true,
+          "hts": 1,
+          "htc": 3,
+          "fts": 1,
+          "ftc": 3,
+          "own_odds": 3.3,
           "cor_ft": 0
         }
       ],
@@ -29779,20 +29779,6 @@
       "league": "SP1_2026",
       "games": [
         {
-          "id": "espn_sched_401928522",
-          "date": "2026-10-27",
-          "kickoff_utc": "2026-10-27T20:00Z",
-          "comp": "esp.copa_del_rey",
-          "opp": "Manacor",
-          "is_home": false,
-          "hts": 2,
-          "htc": 0,
-          "fts": 5,
-          "ftc": 0,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
-        {
           "id": "espn_sched_401882817",
           "date": "2026-10-30",
           "opp": "Espanyol",
@@ -29944,6 +29930,20 @@
           "fts": 1,
           "ftc": 1,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_SP1_401882760",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T17:30Z",
+          "comp": "SP1",
+          "opp": "Osasuna",
+          "is_home": false,
+          "hts": 3,
+          "htc": 1,
+          "fts": 3,
+          "ftc": 1,
+          "own_odds": 2.15,
           "cor_ft": 0
         }
       ],
@@ -61120,20 +61120,6 @@
       "league": "EC_2026",
       "games": [
         {
-          "id": "espn_sched_401889255",
-          "date": "2026-10-10",
-          "kickoff_utc": "2026-10-10T11:30Z",
-          "comp": "eng.5",
-          "opp": "Aldershot Town",
-          "is_home": true,
-          "hts": 1,
-          "htc": 0,
-          "fts": 3,
-          "ftc": 1,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
-        {
           "id": "espn_sched_401928592",
           "date": "2026-10-17",
           "kickoff_utc": "2026-10-17T14:00Z",
@@ -61286,6 +61272,20 @@
           "ftc": 1,
           "own_odds": 0.0,
           "cor_ft": 0
+        },
+        {
+          "id": "espn_EC_401889142",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T17:30Z",
+          "comp": "EC",
+          "opp": "Boreham Wood",
+          "is_home": true,
+          "hts": 1,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 0,
+          "own_odds": 4.4,
+          "cor_ft": 0
         }
       ],
       "last_espn_sync_utc": "2026-12-19T18:20:33Z"
@@ -61293,20 +61293,6 @@
     "Boreham Wood": {
       "league": "EC_2026",
       "games": [
-        {
-          "id": "espn_sched_401889270",
-          "date": "2026-09-29",
-          "kickoff_utc": "2026-09-29T18:00Z",
-          "comp": "eng.5",
-          "opp": "Kidderminster Harriers",
-          "is_home": true,
-          "hts": 2,
-          "htc": 0,
-          "fts": 3,
-          "ftc": 1,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
         {
           "id": "espn_sched_401889265",
           "date": "2026-10-03",
@@ -61460,6 +61446,20 @@
           "ftc": 2,
           "own_odds": 0.0,
           "cor_ft": 0
+        },
+        {
+          "id": "espn_EC_401889142",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T17:30Z",
+          "comp": "EC",
+          "opp": "Altrincham",
+          "is_home": false,
+          "hts": 0,
+          "htc": 1,
+          "fts": 0,
+          "ftc": 1,
+          "own_odds": 1.59,
+          "cor_ft": 0
         }
       ],
       "last_espn_sync_utc": "2026-12-19T18:20:33Z"
@@ -61467,20 +61467,6 @@
     "Forest Green Rovers": {
       "league": "EC_2026",
       "games": [
-        {
-          "id": "espn_sched_401889281",
-          "date": "2026-09-26",
-          "kickoff_utc": "2026-09-26T14:00Z",
-          "comp": "eng.5",
-          "opp": "Sutton United",
-          "is_home": false,
-          "hts": 1,
-          "htc": 0,
-          "fts": 3,
-          "ftc": 3,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
         {
           "id": "espn_sched_401889275",
           "date": "2026-09-29",
@@ -61634,6 +61620,20 @@
           "ftc": 1,
           "own_odds": 0.0,
           "cor_ft": 0
+        },
+        {
+          "id": "espn_EC_401889141",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T17:30Z",
+          "comp": "EC",
+          "opp": "Scunthorpe United",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 1,
+          "own_odds": 1.45,
+          "cor_ft": 0
         }
       ],
       "last_espn_sync_utc": "2026-12-19T18:20:33Z"
@@ -61641,20 +61641,6 @@
     "Scunthorpe United": {
       "league": "EC_2026",
       "games": [
-        {
-          "id": "espn_sched_401889284",
-          "date": "2026-09-26",
-          "kickoff_utc": "2026-09-26T14:00Z",
-          "comp": "eng.5",
-          "opp": "Hartlepool United",
-          "is_home": true,
-          "hts": 2,
-          "htc": 1,
-          "fts": 4,
-          "ftc": 1,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
         {
           "id": "espn_sched_401889277",
           "date": "2026-09-29",
@@ -61807,6 +61793,20 @@
           "fts": 4,
           "ftc": 5,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_EC_401889141",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T17:30Z",
+          "comp": "EC",
+          "opp": "Forest Green Rovers",
+          "is_home": false,
+          "hts": 0,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 1,
+          "own_odds": 5.75,
           "cor_ft": 0
         }
       ],
