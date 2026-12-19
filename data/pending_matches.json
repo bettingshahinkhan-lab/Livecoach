@@ -1,3 +1,46 @@
 {
-  "pending": {}
+  "pending": {
+    "T1_401888217": {
+      "event_id": "401888217",
+      "league_code": "T1",
+      "league_name_fa": "سوپرلیگ ترکیه",
+      "espn_slug": "tur.1",
+      "date_utc": "2026-12-19",
+      "kickoff_utc": "2026-12-19T10:30Z",
+      "evaluated_utc": "2026-12-19T11:20:37Z",
+      "home_name": "Konyaspor",
+      "away_name": "Eyupspor",
+      "lh": 1,
+      "la": 0,
+      "oh": 1.31,
+      "oa": 10.5,
+      "inv_sum": 0.859,
+      "odds_source": "espn_closing_prematch",
+      "signal_grade": "ENTRY",
+      "has_over_confirm": true,
+      "is_titanium": false,
+      "is_dual_green": false,
+      "is_red_shield": false,
+      "sh_tier": "ENTRY",
+      "dg_rules": [],
+      "o15_diamond": false,
+      "gr_tier": "STANDBY",
+      "grt_rules": [],
+      "g_reasons": [],
+      "red_shields": [],
+      "was_alerted": true,
+      "shots_h": 9,
+      "shots_a": 1,
+      "sot_h": 2,
+      "sot_a": 1,
+      "corners_h": 2,
+      "corners_a": 0,
+      "red_h": 0,
+      "red_a": 0,
+      "home_7g_range": "2026-10-25..2026-12-13 (7G)",
+      "away_7g_range": "2026-11-01..2026-12-12 (7G)",
+      "home_7g": "0113 0020 1121 1224 0101 0204 1020",
+      "away_7g": "0304 0000 1315 0101 0202 0315 0315"
+    }
+  }
 }
