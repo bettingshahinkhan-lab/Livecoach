@@ -971,7 +971,7 @@
         "opening_oh": 2.95,
         "opening_oa": 2.2,
         "commence_time": "2026-12-19T20:00Z",
-        "captured_utc": "2026-12-19T19:45:38Z",
+        "captured_utc": "2026-12-19T19:55:31Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       }
@@ -1783,13 +1783,13 @@
         "event_id": "401882762",
         "home_team": "Barcelona",
         "away_team": "Real Sociedad",
-        "oh": 1.13,
-        "od": 10.0,
-        "oa": 15.0,
+        "oh": 1.15,
+        "od": 9.0,
+        "oa": 14.0,
         "opening_oh": 1.12,
         "opening_oa": 16.0,
         "commence_time": "2026-12-19T20:00Z",
-        "captured_utc": "2026-12-19T19:45:38Z",
+        "captured_utc": "2026-12-19T19:55:31Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       }
@@ -1877,7 +1877,7 @@
         "opening_oh": 1.83,
         "opening_oa": 4.3,
         "commence_time": "2026-12-19T20:30Z",
-        "captured_utc": "2026-12-19T19:45:38Z",
+        "captured_utc": "2026-12-19T19:55:31Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       }
@@ -1949,7 +1949,7 @@
         "opening_oh": 1.77,
         "opening_oa": 4.2,
         "commence_time": "2026-12-19T20:00Z",
-        "captured_utc": "2026-12-19T19:45:38Z",
+        "captured_utc": "2026-12-19T19:55:31Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       }
