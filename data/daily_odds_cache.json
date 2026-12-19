@@ -34,13 +34,13 @@
         "event_id": "401896705",
         "home_team": "Kifisia",
         "away_team": "Atromitos",
-        "oh": 2.05,
+        "oh": 2.0,
         "od": 3.4,
-        "oa": 3.65,
+        "oa": 3.8,
         "opening_oh": 2.2,
         "opening_oa": 3.25,
         "commence_time": "2026-12-19T18:00Z",
-        "captured_utc": "2026-12-19T17:40:32Z",
+        "captured_utc": "2026-12-19T17:45:45Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       }
@@ -287,7 +287,7 @@
         "opening_oh": 1.91,
         "opening_oa": 3.8,
         "commence_time": "2026-12-19T19:45Z",
-        "captured_utc": "2026-12-19T17:40:32Z",
+        "captured_utc": "2026-12-19T17:45:45Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       }
@@ -841,7 +841,7 @@
         "opening_oh": 2.65,
         "opening_oa": 2.35,
         "commence_time": "2026-12-19T19:45Z",
-        "captured_utc": "2026-12-19T17:40:32Z",
+        "captured_utc": "2026-12-19T17:45:45Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       }
@@ -971,7 +971,7 @@
         "opening_oh": 2.95,
         "opening_oa": 2.2,
         "commence_time": "2026-12-19T20:00Z",
-        "captured_utc": "2026-12-19T17:40:32Z",
+        "captured_utc": "2026-12-19T17:45:45Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       }
@@ -1113,7 +1113,7 @@
         "opening_oh": 1.62,
         "opening_oa": 4.8,
         "commence_time": "2026-12-19T19:00Z",
-        "captured_utc": "2026-12-19T17:40:32Z",
+        "captured_utc": "2026-12-19T17:45:45Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       }
@@ -1199,7 +1199,7 @@
         "opening_oh": 2.35,
         "opening_oa": 2.8,
         "commence_time": "2026-12-19T19:30Z",
-        "captured_utc": "2026-12-19T17:40:32Z",
+        "captured_utc": "2026-12-19T17:45:45Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       }
@@ -1307,13 +1307,13 @@
         "event_id": "401899489",
         "home_team": "Ascoli",
         "away_team": "Modena",
-        "oh": 3.5,
-        "od": 3.3,
+        "oh": 3.55,
+        "od": 3.35,
         "oa": 2.1,
         "opening_oh": 3.25,
         "opening_oa": 2.15,
         "commence_time": "2026-12-19T18:30Z",
-        "captured_utc": "2026-12-19T17:40:32Z",
+        "captured_utc": "2026-12-19T17:45:45Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       }
@@ -1429,7 +1429,7 @@
         "opening_oh": 2.5,
         "opening_oa": 2.75,
         "commence_time": "2026-12-19T19:45Z",
-        "captured_utc": "2026-12-19T17:40:32Z",
+        "captured_utc": "2026-12-19T17:45:45Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       },
@@ -1443,7 +1443,7 @@
         "opening_oh": 2.3,
         "opening_oa": 2.9,
         "commence_time": "2026-12-19T19:45Z",
-        "captured_utc": "2026-12-19T17:40:32Z",
+        "captured_utc": "2026-12-19T17:45:45Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       }
@@ -1789,7 +1789,7 @@
         "opening_oh": 1.12,
         "opening_oa": 16.0,
         "commence_time": "2026-12-19T20:00Z",
-        "captured_utc": "2026-12-19T17:40:32Z",
+        "captured_utc": "2026-12-19T17:45:45Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       }
@@ -1863,7 +1863,7 @@
         "opening_oh": 2.45,
         "opening_oa": 3.0,
         "commence_time": "2026-12-19T18:00Z",
-        "captured_utc": "2026-12-19T17:40:32Z",
+        "captured_utc": "2026-12-19T17:45:45Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       },
@@ -1877,7 +1877,7 @@
         "opening_oh": 1.83,
         "opening_oa": 4.3,
         "commence_time": "2026-12-19T20:30Z",
-        "captured_utc": "2026-12-19T17:40:32Z",
+        "captured_utc": "2026-12-19T17:45:45Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       }
@@ -1949,7 +1949,7 @@
         "opening_oh": 1.77,
         "opening_oa": 4.2,
         "commence_time": "2026-12-19T20:00Z",
-        "captured_utc": "2026-12-19T17:40:32Z",
+        "captured_utc": "2026-12-19T17:45:45Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       }
