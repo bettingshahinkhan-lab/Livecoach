@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "Monster_Master_Backtest_v15.csv (2026-27 Season)",
-    "updated_utc": "2026-12-19T19:49:22Z",
+    "updated_utc": "2026-12-19T20:00:50Z",
     "leagues": [
       "E0_2026",
       "E1_2026",
@@ -1038,20 +1038,6 @@
       "league": "P1_2026",
       "games": [
         {
-          "id": "espn_sched_401885464",
-          "date": "2026-08-29",
-          "opp": "Santa Clara",
-          "is_home": true,
-          "hts": 0,
-          "htc": 0,
-          "fts": 1,
-          "ftc": 1,
-          "own_odds": 2.57,
-          "cor_ft": 10,
-          "kickoff_utc": "2026-08-29T14:30Z",
-          "comp": "por.1"
-        },
-        {
           "id": "espn_sched_401885456",
           "date": "2026-09-05",
           "opp": "Sp Braga",
@@ -1203,6 +1189,20 @@
           "fts": 1,
           "ftc": 2,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_P1_401885366",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T18:00Z",
+          "comp": "P1",
+          "opp": "Gil Vicente",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 0,
+          "ftc": 1,
+          "own_odds": 2.4,
           "cor_ft": 0
         }
       ],
@@ -2789,20 +2789,6 @@
       "league": "G1_2026",
       "games": [
         {
-          "id": "espn_sched_401896825",
-          "date": "2026-09-06",
-          "kickoff_utc": "2026-09-06T16:00Z",
-          "comp": "gre.1",
-          "opp": "Kalamata",
-          "is_home": true,
-          "hts": 1,
-          "htc": 0,
-          "fts": 1,
-          "ftc": 1,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
-        {
           "id": "espn_sched_401896822",
           "date": "2026-09-12",
           "kickoff_utc": "2026-09-12T18:00Z",
@@ -2954,6 +2940,20 @@
           "fts": 0,
           "ftc": 3,
           "own_odds": 7.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_G1_401896705",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T18:00Z",
+          "comp": "G1",
+          "opp": "Kifisia",
+          "is_home": false,
+          "hts": 1,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 2,
+          "own_odds": 3.8,
           "cor_ft": 0
         }
       ],
@@ -12551,20 +12551,6 @@
       "league": "P1_2026",
       "games": [
         {
-          "id": "espn_sched_401885439",
-          "date": "2026-09-13",
-          "opp": "Benfica",
-          "is_home": false,
-          "hts": 1,
-          "htc": 1,
-          "fts": 1,
-          "ftc": 3,
-          "own_odds": 21.0,
-          "cor_ft": 0,
-          "kickoff_utc": "2026-09-13T17:00Z",
-          "comp": "por.1"
-        },
-        {
           "id": "espn_sched_401885435",
           "date": "2026-09-19",
           "opp": "Maritimo",
@@ -12716,6 +12702,20 @@
           "fts": 0,
           "ftc": 4,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_P1_401885366",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T18:00Z",
+          "comp": "P1",
+          "opp": "Alverca",
+          "is_home": false,
+          "hts": 0,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 0,
+          "own_odds": 3.15,
           "cor_ft": 0
         }
       ],
@@ -14991,20 +14991,6 @@
       "league": "G1_2026",
       "games": [
         {
-          "id": "espn_sched_401896777",
-          "date": "2026-09-10",
-          "opp": "Panathinaikos",
-          "is_home": false,
-          "hts": 0,
-          "htc": 0,
-          "fts": 1,
-          "ftc": 3,
-          "own_odds": 11.0,
-          "cor_ft": 1,
-          "kickoff_utc": "2026-09-10T18:15Z",
-          "comp": "gre.1"
-        },
-        {
           "id": "espn_sched_401896763",
           "date": "2026-09-13",
           "opp": "Levadeiakos",
@@ -15156,6 +15142,20 @@
           "fts": 2,
           "ftc": 2,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_G1_401896705",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T18:00Z",
+          "comp": "G1",
+          "opp": "Atromitos",
+          "is_home": true,
+          "hts": 0,
+          "htc": 1,
+          "fts": 2,
+          "ftc": 1,
+          "own_odds": 2.0,
           "cor_ft": 0
         }
       ],
