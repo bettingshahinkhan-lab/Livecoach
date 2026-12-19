@@ -965,13 +965,13 @@
         "event_id": "401875510",
         "home_team": "FC Utrecht",
         "away_team": "Heerenveen",
-        "oh": 2.85,
+        "oh": 2.9,
         "od": 3.6,
-        "oa": 2.35,
+        "oa": 2.3,
         "opening_oh": 2.95,
         "opening_oa": 2.2,
         "commence_time": "2026-12-19T20:00Z",
-        "captured_utc": "2026-12-19T19:40:51Z",
+        "captured_utc": "2026-12-19T19:45:38Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       }
@@ -1789,7 +1789,7 @@
         "opening_oh": 1.12,
         "opening_oa": 16.0,
         "commence_time": "2026-12-19T20:00Z",
-        "captured_utc": "2026-12-19T19:40:51Z",
+        "captured_utc": "2026-12-19T19:45:38Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       }
@@ -1877,7 +1877,7 @@
         "opening_oh": 1.83,
         "opening_oa": 4.3,
         "commence_time": "2026-12-19T20:30Z",
-        "captured_utc": "2026-12-19T19:40:51Z",
+        "captured_utc": "2026-12-19T19:45:38Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       }
@@ -1944,12 +1944,12 @@
         "home_team": "Almería",
         "away_team": "Real Valladolid",
         "oh": 1.95,
-        "od": 3.55,
-        "oa": 3.8,
+        "od": 3.5,
+        "oa": 3.75,
         "opening_oh": 1.77,
         "opening_oa": 4.2,
         "commence_time": "2026-12-19T20:00Z",
-        "captured_utc": "2026-12-19T19:40:51Z",
+        "captured_utc": "2026-12-19T19:45:38Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       }
