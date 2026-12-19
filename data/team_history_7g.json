@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "Monster_Master_Backtest_v15.csv (2026-27 Season)",
-    "updated_utc": "2026-12-19T18:55:31Z",
+    "updated_utc": "2026-12-19T19:00:50Z",
     "leagues": [
       "E0_2026",
       "E1_2026",
@@ -7211,20 +7211,6 @@
       "league": "I1_2026",
       "games": [
         {
-          "id": "espn_sched_401874961",
-          "date": "2026-10-24",
-          "opp": "Sassuolo",
-          "is_home": true,
-          "hts": 0,
-          "htc": 0,
-          "fts": 2,
-          "ftc": 0,
-          "own_odds": 1.5,
-          "cor_ft": 6,
-          "kickoff_utc": "2026-10-24T13:00Z",
-          "comp": "ita.1"
-        },
-        {
           "id": "espn_sched_401874786",
           "date": "2026-10-27",
           "opp": "Torino",
@@ -7376,6 +7362,20 @@
           "fts": 2,
           "ftc": 1,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_I1_401875044",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T17:00Z",
+          "comp": "I1",
+          "opp": "Milan",
+          "is_home": false,
+          "hts": 0,
+          "htc": 1,
+          "fts": 1,
+          "ftc": 1,
+          "own_odds": 2.6,
           "cor_ft": 0
         }
       ],
@@ -19382,20 +19382,6 @@
       "league": "I1_2026",
       "games": [
         {
-          "id": "espn_sched_401915552",
-          "date": "2026-10-22",
-          "kickoff_utc": "2026-10-22T19:00Z",
-          "comp": "uefa.europa",
-          "opp": "AFC Bournemouth",
-          "is_home": false,
-          "hts": 0,
-          "htc": 2,
-          "fts": 0,
-          "ftc": 3,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
-        {
           "id": "espn_sched_401874779",
           "date": "2026-10-25",
           "opp": "Udinese",
@@ -19548,6 +19534,20 @@
           "cor_ft": 0,
           "kickoff_utc": "2026-12-13T19:45Z",
           "comp": "ita.1"
+        },
+        {
+          "id": "espn_I1_401875044",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T17:00Z",
+          "comp": "I1",
+          "opp": "Como",
+          "is_home": true,
+          "hts": 1,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 1,
+          "own_odds": 2.55,
+          "cor_ft": 0
         }
       ],
       "last_espn_sync_utc": "2026-12-19T17:54:54Z"

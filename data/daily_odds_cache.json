@@ -287,7 +287,7 @@
         "opening_oh": 1.91,
         "opening_oa": 3.8,
         "commence_time": "2026-12-19T19:45Z",
-        "captured_utc": "2026-12-19T18:55:31Z",
+        "captured_utc": "2026-12-19T19:00:50Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       }
@@ -841,7 +841,7 @@
         "opening_oh": 2.65,
         "opening_oa": 2.35,
         "commence_time": "2026-12-19T19:45Z",
-        "captured_utc": "2026-12-19T18:55:31Z",
+        "captured_utc": "2026-12-19T19:00:50Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       }
@@ -971,7 +971,7 @@
         "opening_oh": 2.95,
         "opening_oa": 2.2,
         "commence_time": "2026-12-19T20:00Z",
-        "captured_utc": "2026-12-19T18:55:31Z",
+        "captured_utc": "2026-12-19T19:00:50Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       }
@@ -1199,7 +1199,7 @@
         "opening_oh": 2.35,
         "opening_oa": 2.8,
         "commence_time": "2026-12-19T19:30Z",
-        "captured_utc": "2026-12-19T18:55:31Z",
+        "captured_utc": "2026-12-19T19:00:50Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       }
@@ -1429,7 +1429,7 @@
         "opening_oh": 2.5,
         "opening_oa": 2.75,
         "commence_time": "2026-12-19T19:45Z",
-        "captured_utc": "2026-12-19T18:55:31Z",
+        "captured_utc": "2026-12-19T19:00:50Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       },
@@ -1443,7 +1443,7 @@
         "opening_oh": 2.3,
         "opening_oa": 2.9,
         "commence_time": "2026-12-19T19:45Z",
-        "captured_utc": "2026-12-19T18:55:31Z",
+        "captured_utc": "2026-12-19T19:00:50Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       }
@@ -1783,13 +1783,13 @@
         "event_id": "401882762",
         "home_team": "Barcelona",
         "away_team": "Real Sociedad",
-        "oh": 1.14,
-        "od": 9.5,
+        "oh": 1.13,
+        "od": 10.0,
         "oa": 15.0,
         "opening_oh": 1.12,
         "opening_oa": 16.0,
         "commence_time": "2026-12-19T20:00Z",
-        "captured_utc": "2026-12-19T18:55:31Z",
+        "captured_utc": "2026-12-19T19:00:50Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       }
@@ -1877,7 +1877,7 @@
         "opening_oh": 1.83,
         "opening_oa": 4.3,
         "commence_time": "2026-12-19T20:30Z",
-        "captured_utc": "2026-12-19T18:55:31Z",
+        "captured_utc": "2026-12-19T19:00:50Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       }
@@ -1943,13 +1943,13 @@
         "event_id": "401883086",
         "home_team": "Almería",
         "away_team": "Real Valladolid",
-        "oh": 1.8,
-        "od": 3.7,
-        "oa": 4.3,
+        "oh": 1.91,
+        "od": 3.6,
+        "oa": 3.95,
         "opening_oh": 1.77,
         "opening_oa": 4.2,
         "commence_time": "2026-12-19T20:00Z",
-        "captured_utc": "2026-12-19T18:55:31Z",
+        "captured_utc": "2026-12-19T19:00:50Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       }
