@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "Monster_Master_Backtest_v15.csv (2026-27 Season)",
-    "updated_utc": "2026-12-19T16:05:30Z",
+    "updated_utc": "2026-12-19T16:10:34Z",
     "leagues": [
       "E0_2026",
       "E1_2026",
@@ -8857,19 +8857,21 @@
       "league": "SP1_2026",
       "games": [
         {
-          "id": "csv_SP1_2026_2026-09-15_Vallecano_Espanol",
+          "id": "espn_sched_401882868",
           "date": "2026-09-15",
-          "opp": "Vallecano",
+          "opp": "Rayo Vallecano",
           "is_home": false,
           "hts": 0,
           "htc": 2,
           "fts": 1,
           "ftc": 2,
           "own_odds": 3.1,
-          "cor_ft": 5
+          "cor_ft": 5,
+          "kickoff_utc": "2026-09-15T17:00Z",
+          "comp": "esp.1"
         },
         {
-          "id": "csv_SP1_2026_2026-09-18_Espanol_Elche",
+          "id": "espn_sched_401882862",
           "date": "2026-09-18",
           "opp": "Elche",
           "is_home": true,
@@ -8878,10 +8880,12 @@
           "fts": 1,
           "ftc": 3,
           "own_odds": 1.8,
-          "cor_ft": 3
+          "cor_ft": 3,
+          "kickoff_utc": "2026-09-18T19:00Z",
+          "comp": "esp.1"
         },
         {
-          "id": "csv_SP1_2026_2026-10-09_Malaga_Espanol",
+          "id": "espn_sched_401882851",
           "date": "2026-10-09",
           "opp": "Malaga",
           "is_home": false,
@@ -8890,34 +8894,54 @@
           "fts": 1,
           "ftc": 1,
           "own_odds": 2.55,
-          "cor_ft": 2
+          "cor_ft": 2,
+          "kickoff_utc": "2026-10-09T19:00Z",
+          "comp": "esp.1"
         },
         {
-          "id": "csv_SP1_2026_2026-10-17_Espanol_Ath_Madrid",
+          "id": "espn_sched_401882843",
           "date": "2026-10-17",
-          "opp": "Ath Madrid",
+          "opp": "Atlético Madrid",
           "is_home": true,
           "hts": 0,
           "htc": 0,
           "fts": 0,
           "ftc": 1,
           "own_odds": 5.0,
-          "cor_ft": 4
+          "cor_ft": 4,
+          "kickoff_utc": "2026-10-17T12:00Z",
+          "comp": "esp.1"
         },
         {
-          "id": "csv_SP1_2026_2026-10-24_Santander_Espanol",
+          "id": "espn_sched_401882831",
           "date": "2026-10-24",
-          "opp": "Santander",
+          "opp": "Racing Santander",
           "is_home": false,
           "hts": 0,
           "htc": 0,
           "fts": 1,
           "ftc": 2,
           "own_odds": 2.88,
-          "cor_ft": 4
+          "cor_ft": 4,
+          "kickoff_utc": "2026-10-24T14:15Z",
+          "comp": "esp.1"
         },
         {
-          "id": "csv_SP1_2026_2026-10-30_Villarreal_Espanol",
+          "id": "espn_sched_401928495",
+          "date": "2026-10-27",
+          "kickoff_utc": "2026-10-27T18:00Z",
+          "comp": "esp.copa_del_rey",
+          "opp": "Sestao",
+          "is_home": false,
+          "hts": 1,
+          "htc": 2,
+          "fts": 3,
+          "ftc": 4,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401882817",
           "date": "2026-10-30",
           "opp": "Villarreal",
           "is_home": false,
@@ -8926,10 +8950,12 @@
           "fts": 1,
           "ftc": 0,
           "own_odds": 6.5,
-          "cor_ft": 3
+          "cor_ft": 3,
+          "kickoff_utc": "2026-10-30T20:00Z",
+          "comp": "esp.1"
         },
         {
-          "id": "csv_SP1_2026_2026-11-07_Espanol_La_Coruna",
+          "id": "espn_sched_401882813",
           "date": "2026-11-07",
           "opp": "La Coruna",
           "is_home": true,
@@ -8938,22 +8964,40 @@
           "fts": 0,
           "ftc": 0,
           "own_odds": 2.3,
-          "cor_ft": 9
+          "cor_ft": 9,
+          "kickoff_utc": "2026-11-07T15:15Z",
+          "comp": "esp.1"
         },
         {
-          "id": "csv_SP1_2026_2026-11-20_Ath_Bilbao_Espanol",
+          "id": "espn_sched_401882805",
           "date": "2026-11-20",
-          "opp": "Ath Bilbao",
+          "opp": "Athletic Club",
           "is_home": false,
           "hts": 0,
           "htc": 0,
           "fts": 1,
           "ftc": 0,
           "own_odds": 6.5,
-          "cor_ft": 2
+          "cor_ft": 2,
+          "kickoff_utc": "2026-11-20T20:00Z",
+          "comp": "esp.1"
         },
         {
-          "id": "csv_SP1_2026_2026-12-04_Alaves_Espanol",
+          "id": "espn_sched_401882792",
+          "date": "2026-11-30",
+          "kickoff_utc": "2026-11-30T20:00Z",
+          "comp": "esp.1",
+          "opp": "Getafe",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 0,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401882786",
           "date": "2026-12-04",
           "opp": "Alaves",
           "is_home": false,
@@ -8962,21 +9006,26 @@
           "fts": 2,
           "ftc": 2,
           "own_odds": 4.9,
-          "cor_ft": 0
+          "cor_ft": 0,
+          "kickoff_utc": "2026-12-04T20:00Z",
+          "comp": "esp.1"
         },
         {
-          "id": "csv_SP1_2026_2026-12-14_Espanol_Celta",
+          "id": "espn_sched_401882772",
           "date": "2026-12-14",
-          "opp": "Celta",
+          "opp": "Celta Vigo",
           "is_home": true,
           "hts": 1,
           "htc": 0,
           "fts": 1,
           "ftc": 1,
           "own_odds": 3.0,
-          "cor_ft": 0
+          "cor_ft": 0,
+          "kickoff_utc": "2026-12-14T20:00Z",
+          "comp": "esp.1"
         }
-      ]
+      ],
+      "last_espn_sync_utc": "2026-12-19T16:10:34Z"
     },
     "Estoril": {
       "league": "P1_2026",
@@ -28347,67 +28396,35 @@
       "league": "SP1_2026",
       "games": [
         {
-          "id": "csv_SP1_2026_2026-09-11_Sevilla_Valencia",
-          "date": "2026-09-11",
-          "opp": "Sevilla",
-          "is_home": false,
-          "hts": 0,
-          "htc": 0,
-          "fts": 0,
-          "ftc": 1,
-          "own_odds": 4.0,
-          "cor_ft": 4
-        },
-        {
-          "id": "csv_SP1_2026_2026-09-15_Alaves_Valencia",
-          "date": "2026-09-15",
-          "opp": "Alaves",
-          "is_home": false,
-          "hts": 0,
-          "htc": 0,
-          "fts": 1,
-          "ftc": 0,
-          "own_odds": 5.5,
-          "cor_ft": 5
-        },
-        {
-          "id": "csv_SP1_2026_2026-09-20_Valencia_Sociedad",
-          "date": "2026-09-20",
-          "opp": "Sociedad",
-          "is_home": true,
-          "hts": 0,
-          "htc": 1,
-          "fts": 2,
-          "ftc": 3,
-          "own_odds": 2.7,
-          "cor_ft": 7
-        },
-        {
-          "id": "csv_SP1_2026_2026-10-11_Santander_Valencia",
+          "id": "espn_sched_401882850",
           "date": "2026-10-11",
-          "opp": "Santander",
+          "opp": "Racing Santander",
           "is_home": false,
           "hts": 1,
           "htc": 1,
           "fts": 2,
           "ftc": 2,
           "own_odds": 3.0,
-          "cor_ft": 3
+          "cor_ft": 3,
+          "kickoff_utc": "2026-10-11T19:00Z",
+          "comp": "esp.1"
         },
         {
-          "id": "csv_SP1_2026_2026-10-17_Valencia_Ath_Bilbao",
+          "id": "espn_sched_401882838",
           "date": "2026-10-17",
-          "opp": "Ath Bilbao",
+          "opp": "Athletic Club",
           "is_home": true,
           "hts": 0,
           "htc": 0,
           "fts": 0,
           "ftc": 0,
           "own_odds": 3.4,
-          "cor_ft": 2
+          "cor_ft": 2,
+          "kickoff_utc": "2026-10-17T19:00Z",
+          "comp": "esp.1"
         },
         {
-          "id": "csv_SP1_2026_2026-10-24_Valencia_Villarreal",
+          "id": "espn_sched_401882827",
           "date": "2026-10-24",
           "opp": "Villarreal",
           "is_home": true,
@@ -28416,10 +28433,12 @@
           "fts": 1,
           "ftc": 2,
           "own_odds": 3.3,
-          "cor_ft": 6
+          "cor_ft": 6,
+          "kickoff_utc": "2026-10-24T16:30Z",
+          "comp": "esp.1"
         },
         {
-          "id": "csv_SP1_2026_2026-11-01_Elche_Valencia",
+          "id": "espn_sched_401882823",
           "date": "2026-11-01",
           "opp": "Elche",
           "is_home": false,
@@ -28428,10 +28447,12 @@
           "fts": 1,
           "ftc": 0,
           "own_odds": 3.1,
-          "cor_ft": 2
+          "cor_ft": 2,
+          "kickoff_utc": "2026-11-01T17:30Z",
+          "comp": "esp.1"
         },
         {
-          "id": "csv_SP1_2026_2026-11-07_Valencia_Real_Madrid",
+          "id": "espn_sched_401882808",
           "date": "2026-11-07",
           "opp": "Real Madrid",
           "is_home": true,
@@ -28440,33 +28461,110 @@
           "fts": 0,
           "ftc": 3,
           "own_odds": 8.5,
-          "cor_ft": 2
+          "cor_ft": 2,
+          "kickoff_utc": "2026-11-07T20:00Z",
+          "comp": "esp.1"
         },
         {
-          "id": "csv_SP1_2026_2026-11-21_Vallecano_Valencia",
+          "id": "espn_sched_401928504",
+          "date": "2026-11-10",
+          "kickoff_utc": "2026-11-10T20:00Z",
+          "comp": "esp.copa_del_rey",
+          "opp": "Tavernes de la Valldigna",
+          "is_home": false,
+          "hts": 4,
+          "htc": 0,
+          "fts": 6,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401882799",
           "date": "2026-11-21",
-          "opp": "Vallecano",
+          "opp": "Rayo Vallecano",
           "is_home": false,
           "hts": 1,
           "htc": 0,
           "fts": 1,
           "ftc": 0,
           "own_odds": 4.1,
-          "cor_ft": 5
+          "cor_ft": 5,
+          "kickoff_utc": "2026-11-21T15:15Z",
+          "comp": "esp.1"
         },
         {
-          "id": "csv_SP1_2026_2026-12-13_Ath_Madrid_Valencia",
+          "id": "espn_sched_401882787",
+          "date": "2026-11-29",
+          "kickoff_utc": "2026-11-29T13:00Z",
+          "comp": "esp.1",
+          "opp": "Osasuna",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401936410",
+          "date": "2026-12-03",
+          "kickoff_utc": "2026-12-03T20:00Z",
+          "comp": "esp.copa_del_rey",
+          "opp": "Real Jaen CF",
+          "is_home": false,
+          "hts": 0,
+          "htc": 0,
+          "fts": 2,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401882782",
+          "date": "2026-12-06",
+          "kickoff_utc": "2026-12-06T17:30Z",
+          "comp": "esp.1",
+          "opp": "Getafe",
+          "is_home": false,
+          "hts": 0,
+          "htc": 0,
+          "fts": 3,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401882776",
           "date": "2026-12-13",
-          "opp": "Ath Madrid",
+          "opp": "Atlético Madrid",
           "is_home": false,
           "hts": 2,
           "htc": 2,
           "fts": 2,
           "ftc": 2,
           "own_odds": 8.0,
+          "cor_ft": 0,
+          "kickoff_utc": "2026-12-13T13:00Z",
+          "comp": "esp.1"
+        },
+        {
+          "id": "espn_sched_401938069",
+          "date": "2026-12-16",
+          "kickoff_utc": "2026-12-16T20:00Z",
+          "comp": "esp.copa_del_rey",
+          "opp": "Sant Andreu",
+          "is_home": false,
+          "hts": 0,
+          "htc": 1,
+          "fts": 2,
+          "ftc": 1,
+          "own_odds": 0.0,
           "cor_ft": 0
         }
-      ]
+      ],
+      "last_espn_sync_utc": "2026-12-19T16:10:34Z"
     },
     "Vallecano": {
       "league": "SP1_2026",
