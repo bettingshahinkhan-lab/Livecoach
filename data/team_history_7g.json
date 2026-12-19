@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "Monster_Master_Backtest_v15.csv (2026-27 Season)",
-    "updated_utc": "2026-12-19T18:25:30Z",
+    "updated_utc": "2026-12-19T18:35:44Z",
     "leagues": [
       "E0_2026",
       "E1_2026",
@@ -10889,43 +10889,7 @@
       "league": "N1_2026",
       "games": [
         {
-          "id": "csv_N1_2026_2026-08-28_Groningen_For_Sittard",
-          "date": "2026-08-28",
-          "opp": "Groningen",
-          "is_home": false,
-          "hts": 2,
-          "htc": 1,
-          "fts": 3,
-          "ftc": 2,
-          "own_odds": 6.25,
-          "cor_ft": 2
-        },
-        {
-          "id": "csv_N1_2026_2026-09-06_Den_Haag_For_Sittard",
-          "date": "2026-09-06",
-          "opp": "Den Haag",
-          "is_home": false,
-          "hts": 2,
-          "htc": 0,
-          "fts": 3,
-          "ftc": 2,
-          "own_odds": 3.1,
-          "cor_ft": 0
-        },
-        {
-          "id": "csv_N1_2026_2026-09-12_For_Sittard_Ajax",
-          "date": "2026-09-12",
-          "opp": "Ajax",
-          "is_home": true,
-          "hts": 0,
-          "htc": 1,
-          "fts": 1,
-          "ftc": 5,
-          "own_odds": 5.75,
-          "cor_ft": 3
-        },
-        {
-          "id": "csv_N1_2026_2026-09-19_Willem_II_For_Sittard",
+          "id": "espn_sched_401875597",
           "date": "2026-09-19",
           "opp": "Willem II",
           "is_home": false,
@@ -10934,34 +10898,40 @@
           "fts": 1,
           "ftc": 0,
           "own_odds": 2.55,
-          "cor_ft": 3
+          "cor_ft": 3,
+          "kickoff_utc": "2026-09-19T19:00Z",
+          "comp": "ned.1"
         },
         {
-          "id": "csv_N1_2026_2026-10-10_For_Sittard_Twente",
+          "id": "espn_sched_401875588",
           "date": "2026-10-10",
-          "opp": "Twente",
+          "opp": "FC Twente",
           "is_home": true,
           "hts": 1,
           "htc": 1,
           "fts": 1,
           "ftc": 1,
           "own_odds": 6.0,
-          "cor_ft": 5
+          "cor_ft": 5,
+          "kickoff_utc": "2026-10-10T18:00Z",
+          "comp": "ned.1"
         },
         {
-          "id": "csv_N1_2026_2026-10-18_Nijmegen_For_Sittard",
+          "id": "espn_sched_401875581",
           "date": "2026-10-18",
-          "opp": "Nijmegen",
+          "opp": "NEC Nijmegen",
           "is_home": false,
           "hts": 1,
           "htc": 1,
           "fts": 2,
           "ftc": 2,
           "own_odds": 5.0,
-          "cor_ft": 0
+          "cor_ft": 0,
+          "kickoff_utc": "2026-10-18T18:00Z",
+          "comp": "ned.1"
         },
         {
-          "id": "csv_N1_2026_2026-10-25_For_Sittard_Excelsior",
+          "id": "espn_sched_401875570",
           "date": "2026-10-25",
           "opp": "Excelsior",
           "is_home": true,
@@ -10970,22 +10940,40 @@
           "fts": 1,
           "ftc": 0,
           "own_odds": 2.35,
-          "cor_ft": 7
+          "cor_ft": 7,
+          "kickoff_utc": "2026-10-25T11:15Z",
+          "comp": "ned.1"
         },
         {
-          "id": "csv_N1_2026_2026-10-31_Feyenoord_For_Sittard",
+          "id": "espn_sched_401925177",
+          "date": "2026-10-28",
+          "kickoff_utc": "2026-10-28T17:45Z",
+          "comp": "ned.cup",
+          "opp": "Sparta Rotterdam",
+          "is_home": false,
+          "hts": 0,
+          "htc": 1,
+          "fts": 2,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401875565",
           "date": "2026-10-31",
-          "opp": "Feyenoord",
+          "opp": "Feyenoord Rotterdam",
           "is_home": false,
           "hts": 0,
           "htc": 0,
           "fts": 1,
           "ftc": 1,
           "own_odds": 15.0,
-          "cor_ft": 1
+          "cor_ft": 1,
+          "kickoff_utc": "2026-10-31T15:30Z",
+          "comp": "ned.1"
         },
         {
-          "id": "csv_N1_2026_2026-11-07_For_Sittard_Telstar",
+          "id": "espn_sched_401875555",
           "date": "2026-11-07",
           "opp": "Telstar",
           "is_home": true,
@@ -10994,10 +10982,12 @@
           "fts": 2,
           "ftc": 2,
           "own_odds": 2.05,
-          "cor_ft": 4
+          "cor_ft": 4,
+          "kickoff_utc": "2026-11-07T15:30Z",
+          "comp": "ned.1"
         },
         {
-          "id": "csv_N1_2026_2026-11-22_Go_Ahead_Eagles_For_Sittard",
+          "id": "espn_sched_401875542",
           "date": "2026-11-22",
           "opp": "Go Ahead Eagles",
           "is_home": false,
@@ -11006,9 +10996,68 @@
           "fts": 1,
           "ftc": 0,
           "own_odds": 5.0,
-          "cor_ft": 1
+          "cor_ft": 1,
+          "kickoff_utc": "2026-11-22T15:45Z",
+          "comp": "ned.1"
+        },
+        {
+          "id": "espn_sched_401875534",
+          "date": "2026-11-29",
+          "kickoff_utc": "2026-11-29T13:30Z",
+          "comp": "ned.1",
+          "opp": "Heerenveen",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401932559",
+          "date": "2026-12-02",
+          "kickoff_utc": "2026-12-02T20:00Z",
+          "comp": "ned.cup",
+          "opp": "FC Twente",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401875526",
+          "date": "2026-12-05",
+          "kickoff_utc": "2026-12-05T20:00Z",
+          "comp": "ned.1",
+          "opp": "PEC Zwolle",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 0,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401875516",
+          "date": "2026-12-12",
+          "kickoff_utc": "2026-12-12T15:30Z",
+          "comp": "ned.1",
+          "opp": "FC Utrecht",
+          "is_home": false,
+          "hts": 0,
+          "htc": 1,
+          "fts": 0,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
         }
-      ]
+      ],
+      "last_espn_sync_utc": "2026-12-19T18:35:44Z"
     },
     "Freiburg": {
       "league": "D1_2026",
@@ -26114,31 +26163,21 @@
       "league": "N1_2026",
       "games": [
         {
-          "id": "csv_N1_2026_2026-08-29_Excelsior_Sparta_Rotterdam",
-          "date": "2026-08-29",
-          "opp": "Excelsior",
-          "is_home": false,
-          "hts": 0,
-          "htc": 1,
-          "fts": 1,
-          "ftc": 2,
-          "own_odds": 2.63,
-          "cor_ft": 4
-        },
-        {
-          "id": "csv_N1_2026_2026-09-04_Sparta_Rotterdam_Zwolle",
+          "id": "espn_sched_401875621",
           "date": "2026-09-04",
-          "opp": "Zwolle",
+          "opp": "PEC Zwolle",
           "is_home": true,
           "hts": 1,
           "htc": 1,
           "fts": 2,
           "ftc": 2,
           "own_odds": 1.91,
-          "cor_ft": 15
+          "cor_ft": 15,
+          "kickoff_utc": "2026-09-04T18:00Z",
+          "comp": "ned.1"
         },
         {
-          "id": "csv_N1_2026_2026-09-13_PSV_Eindhoven_Sparta_Rotterdam",
+          "id": "espn_sched_401875605",
           "date": "2026-09-13",
           "opp": "PSV Eindhoven",
           "is_home": false,
@@ -26147,10 +26186,12 @@
           "fts": 1,
           "ftc": 4,
           "own_odds": 13.0,
-          "cor_ft": 5
+          "cor_ft": 5,
+          "kickoff_utc": "2026-09-13T18:00Z",
+          "comp": "ned.1"
         },
         {
-          "id": "csv_N1_2026_2026-09-19_Sparta_Rotterdam_Heerenveen",
+          "id": "espn_sched_401875601",
           "date": "2026-09-19",
           "opp": "Heerenveen",
           "is_home": true,
@@ -26159,10 +26200,12 @@
           "fts": 0,
           "ftc": 4,
           "own_odds": 2.5,
-          "cor_ft": 3
+          "cor_ft": 3,
+          "kickoff_utc": "2026-09-19T16:45Z",
+          "comp": "ned.1"
         },
         {
-          "id": "csv_N1_2026_2026-10-10_Go_Ahead_Eagles_Sparta_Rotterdam",
+          "id": "espn_sched_401875590",
           "date": "2026-10-10",
           "opp": "Go Ahead Eagles",
           "is_home": false,
@@ -26171,10 +26214,12 @@
           "fts": 3,
           "ftc": 3,
           "own_odds": 4.1,
-          "cor_ft": 6
+          "cor_ft": 6,
+          "kickoff_utc": "2026-10-10T14:30Z",
+          "comp": "ned.1"
         },
         {
-          "id": "csv_N1_2026_2026-10-17_Sparta_Rotterdam_Willem_II",
+          "id": "espn_sched_401875579",
           "date": "2026-10-17",
           "opp": "Willem II",
           "is_home": true,
@@ -26183,46 +26228,68 @@
           "fts": 3,
           "ftc": 2,
           "own_odds": 1.62,
-          "cor_ft": 3
+          "cor_ft": 3,
+          "kickoff_utc": "2026-10-17T19:00Z",
+          "comp": "ned.1"
         },
         {
-          "id": "csv_N1_2026_2026-10-25_Sparta_Rotterdam_Ajax",
+          "id": "espn_sched_401875567",
           "date": "2026-10-25",
-          "opp": "Ajax",
+          "opp": "Ajax Amsterdam",
           "is_home": true,
           "hts": 1,
           "htc": 2,
           "fts": 1,
           "ftc": 2,
           "own_odds": 5.5,
-          "cor_ft": 5
+          "cor_ft": 5,
+          "kickoff_utc": "2026-10-25T15:45Z",
+          "comp": "ned.1"
         },
         {
-          "id": "csv_N1_2026_2026-11-01_Groningen_Sparta_Rotterdam",
+          "id": "espn_sched_401925177",
+          "date": "2026-10-28",
+          "kickoff_utc": "2026-10-28T17:45Z",
+          "comp": "ned.cup",
+          "opp": "Fortuna Sittard",
+          "is_home": true,
+          "hts": 1,
+          "htc": 0,
+          "fts": 2,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401875557",
           "date": "2026-11-01",
-          "opp": "Groningen",
+          "opp": "FC Groningen",
           "is_home": false,
           "hts": 2,
           "htc": 2,
           "fts": 3,
           "ftc": 2,
           "own_odds": 4.1,
-          "cor_ft": 7
+          "cor_ft": 7,
+          "kickoff_utc": "2026-11-01T15:45Z",
+          "comp": "ned.1"
         },
         {
-          "id": "csv_N1_2026_2026-11-07_Den_Haag_Sparta_Rotterdam",
+          "id": "espn_sched_401875552",
           "date": "2026-11-07",
-          "opp": "Den Haag",
+          "opp": "ADO Den Haag",
           "is_home": false,
           "hts": 0,
           "htc": 1,
           "fts": 1,
           "ftc": 3,
           "own_odds": 2.63,
-          "cor_ft": 9
+          "cor_ft": 9,
+          "kickoff_utc": "2026-11-07T17:45Z",
+          "comp": "ned.1"
         },
         {
-          "id": "csv_N1_2026_2026-11-22_Sparta_Rotterdam_AZ_Alkmaar",
+          "id": "espn_sched_401875540",
           "date": "2026-11-22",
           "opp": "AZ Alkmaar",
           "is_home": true,
@@ -26231,9 +26298,40 @@
           "fts": 1,
           "ftc": 5,
           "own_odds": 4.33,
-          "cor_ft": 5
+          "cor_ft": 5,
+          "kickoff_utc": "2026-11-22T13:30Z",
+          "comp": "ned.1"
+        },
+        {
+          "id": "espn_sched_401875530",
+          "date": "2026-11-28",
+          "kickoff_utc": "2026-11-28T20:00Z",
+          "comp": "ned.1",
+          "opp": "SC Cambuur",
+          "is_home": false,
+          "hts": 0,
+          "htc": 1,
+          "fts": 2,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401875523",
+          "date": "2026-12-05",
+          "kickoff_utc": "2026-12-05T17:45Z",
+          "comp": "ned.1",
+          "opp": "NEC Nijmegen",
+          "is_home": true,
+          "hts": 0,
+          "htc": 3,
+          "fts": 0,
+          "ftc": 3,
+          "own_odds": 0.0,
+          "cor_ft": 0
         }
-      ]
+      ],
+      "last_espn_sync_utc": "2026-12-19T18:35:44Z"
     },
     "St Johnstone": {
       "league": "SC0_2026",
