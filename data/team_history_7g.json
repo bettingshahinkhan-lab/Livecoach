@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "Monster_Master_Backtest_v15.csv (2026-27 Season)",
-    "updated_utc": "2026-12-19T11:20:37Z",
+    "updated_utc": "2026-12-19T12:25:27Z",
     "leagues": [
       "E0_2026",
       "E1_2026",
@@ -8974,19 +8974,6 @@
       "league": "T1_2026",
       "games": [
         {
-          "id": "csv_T1_2026_2026-10-12_Eyupspor_Goztep",
-          "date": "2026-10-12",
-          "opp": "Goztep",
-          "is_home": true,
-          "hts": 0,
-          "htc": 1,
-          "fts": 0,
-          "ftc": 4,
-          "own_odds": 3.7,
-          "cor_ft": 3,
-          "kickoff_utc": "2026-10-12T00:00:00Z"
-        },
-        {
           "id": "espn_sched_401888284",
           "date": "2026-10-12",
           "kickoff_utc": "2026-10-12T17:00Z",
@@ -9136,6 +9123,20 @@
           "fts": 0,
           "ftc": 4,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_T1_401888217",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T10:30Z",
+          "comp": "T1",
+          "opp": "Konyaspor",
+          "is_home": false,
+          "hts": 0,
+          "htc": 1,
+          "fts": 0,
+          "ftc": 1,
+          "own_odds": 10.5,
           "cor_ft": 0
         }
       ],
@@ -14103,20 +14104,6 @@
       "league": "T1_2026",
       "games": [
         {
-          "id": "csv_T1_2026_2026-09-18_Kasimpasa_Konyaspor",
-          "date": "2026-09-18",
-          "opp": "Kasimpasa",
-          "is_home": false,
-          "hts": 0,
-          "htc": 0,
-          "fts": 0,
-          "ftc": 0,
-          "own_odds": 3.0,
-          "cor_ft": 4,
-          "kickoff_utc": "2026-09-18T00:00:00Z",
-          "comp": "tur.1"
-        },
-        {
           "id": "csv_T1_2026_2026-10-11_Konyaspor_Buyuksehyr",
           "date": "2026-10-11",
           "opp": "Buyuksehyr",
@@ -14266,6 +14253,20 @@
           "fts": 1,
           "ftc": 3,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_T1_401888217",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T10:30Z",
+          "comp": "T1",
+          "opp": "Eyupspor",
+          "is_home": true,
+          "hts": 1,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 0,
+          "own_odds": 1.31,
           "cor_ft": 0
         }
       ],
