@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "Monster_Master_Backtest_v15.csv (2026-27 Season)",
-    "updated_utc": "2026-12-19T18:50:52Z",
+    "updated_utc": "2026-12-19T18:55:31Z",
     "leagues": [
       "E0_2026",
       "E1_2026",
@@ -1038,31 +1038,7 @@
       "league": "P1_2026",
       "games": [
         {
-          "id": "csv_P1_2026_2026-08-15_Alverca_Estrela",
-          "date": "2026-08-15",
-          "opp": "Estrela",
-          "is_home": true,
-          "hts": 0,
-          "htc": 0,
-          "fts": 2,
-          "ftc": 2,
-          "own_odds": 2.1,
-          "cor_ft": 2
-        },
-        {
-          "id": "csv_P1_2026_2026-08-22_Sp_Lisbon_Alverca",
-          "date": "2026-08-22",
-          "opp": "Sp Lisbon",
-          "is_home": false,
-          "hts": 0,
-          "htc": 1,
-          "fts": 1,
-          "ftc": 3,
-          "own_odds": 12.0,
-          "cor_ft": 4
-        },
-        {
-          "id": "csv_P1_2026_2026-08-29_Alverca_Santa_Clara",
+          "id": "espn_sched_401885464",
           "date": "2026-08-29",
           "opp": "Santa Clara",
           "is_home": true,
@@ -1071,10 +1047,12 @@
           "fts": 1,
           "ftc": 1,
           "own_odds": 2.57,
-          "cor_ft": 10
+          "cor_ft": 10,
+          "kickoff_utc": "2026-08-29T14:30Z",
+          "comp": "por.1"
         },
         {
-          "id": "csv_P1_2026_2026-09-05_Alverca_Sp_Braga",
+          "id": "espn_sched_401885456",
           "date": "2026-09-05",
           "opp": "Sp Braga",
           "is_home": true,
@@ -1083,22 +1061,26 @@
           "fts": 1,
           "ftc": 2,
           "own_odds": 4.75,
-          "cor_ft": 2
+          "cor_ft": 2,
+          "kickoff_utc": "2026-09-05T17:00Z",
+          "comp": "por.1"
         },
         {
-          "id": "csv_P1_2026_2026-09-12_Nacional_Alverca",
+          "id": "espn_sched_401885441",
           "date": "2026-09-12",
-          "opp": "Nacional",
+          "opp": "C.D. Nacional",
           "is_home": false,
           "hts": 3,
           "htc": 0,
           "fts": 3,
           "ftc": 1,
           "own_odds": 2.65,
-          "cor_ft": 0
+          "cor_ft": 0,
+          "kickoff_utc": "2026-09-12T14:30Z",
+          "comp": "por.1"
         },
         {
-          "id": "csv_P1_2026_2026-09-19_Alverca_Rio_Ave",
+          "id": "espn_sched_401885438",
           "date": "2026-09-19",
           "opp": "Rio Ave",
           "is_home": true,
@@ -1107,22 +1089,40 @@
           "fts": 1,
           "ftc": 0,
           "own_odds": 1.86,
-          "cor_ft": 8
+          "cor_ft": 8,
+          "kickoff_utc": "2026-09-19T17:00Z",
+          "comp": "por.1"
         },
         {
-          "id": "csv_P1_2026_2026-10-12_Famalicao_Alverca",
+          "id": "espn_sched_401885425",
           "date": "2026-10-12",
-          "opp": "Famalicao",
+          "opp": "FC Famalicao",
           "is_home": false,
           "hts": 1,
           "htc": 1,
           "fts": 4,
           "ftc": 1,
           "own_odds": 4.75,
-          "cor_ft": 3
+          "cor_ft": 3,
+          "kickoff_utc": "2026-10-12T19:15Z",
+          "comp": "por.1"
         },
         {
-          "id": "csv_P1_2026_2026-10-24_Alverca_Arouca",
+          "id": "espn_sched_401924426",
+          "date": "2026-10-18",
+          "kickoff_utc": "2026-10-18T14:00Z",
+          "comp": "por.taca.portugal",
+          "opp": "Tondela",
+          "is_home": false,
+          "hts": 0,
+          "htc": 0,
+          "fts": 0,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401885420",
           "date": "2026-10-24",
           "opp": "Arouca",
           "is_home": true,
@@ -1131,10 +1131,12 @@
           "fts": 0,
           "ftc": 1,
           "own_odds": 2.05,
-          "cor_ft": 3
+          "cor_ft": 3,
+          "kickoff_utc": "2026-10-24T17:00Z",
+          "comp": "por.1"
         },
         {
-          "id": "csv_P1_2026_2026-11-02_Benfica_Alverca",
+          "id": "espn_sched_401885403",
           "date": "2026-11-02",
           "opp": "Benfica",
           "is_home": false,
@@ -1143,10 +1145,12 @@
           "fts": 0,
           "ftc": 1,
           "own_odds": 13.0,
-          "cor_ft": 5
+          "cor_ft": 5,
+          "kickoff_utc": "2026-11-02T20:15Z",
+          "comp": "por.1"
         },
         {
-          "id": "csv_P1_2026_2026-11-07_Alverca_Casa_Pia",
+          "id": "espn_sched_401885402",
           "date": "2026-11-07",
           "opp": "Casa Pia",
           "is_home": true,
@@ -1155,9 +1159,54 @@
           "fts": 1,
           "ftc": 1,
           "own_odds": 1.71,
-          "cor_ft": 9
+          "cor_ft": 9,
+          "kickoff_utc": "2026-11-07T18:00Z",
+          "comp": "por.1"
+        },
+        {
+          "id": "espn_sched_401885393",
+          "date": "2026-11-28",
+          "kickoff_utc": "2026-11-28T18:00Z",
+          "comp": "por.1",
+          "opp": "Académico de Viseu",
+          "is_home": false,
+          "hts": 1,
+          "htc": 0,
+          "fts": 2,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401885384",
+          "date": "2026-12-07",
+          "kickoff_utc": "2026-12-07T20:15Z",
+          "comp": "por.1",
+          "opp": "Moreirense",
+          "is_home": true,
+          "hts": 2,
+          "htc": 0,
+          "fts": 4,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401885367",
+          "date": "2026-12-13",
+          "kickoff_utc": "2026-12-13T18:00Z",
+          "comp": "por.1",
+          "opp": "Vitória de Guimaraes",
+          "is_home": false,
+          "hts": 0,
+          "htc": 2,
+          "fts": 1,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
         }
-      ]
+      ],
+      "last_espn_sync_utc": "2026-12-19T18:55:31Z"
     },
     "Amedspor": {
       "league": "T1_2026",
@@ -12502,43 +12551,7 @@
       "league": "P1_2026",
       "games": [
         {
-          "id": "csv_P1_2026_2026-08-24_Gil_Vicente_Casa_Pia",
-          "date": "2026-08-24",
-          "opp": "Casa Pia",
-          "is_home": true,
-          "hts": 2,
-          "htc": 0,
-          "fts": 2,
-          "ftc": 0,
-          "own_odds": 1.66,
-          "cor_ft": 3
-        },
-        {
-          "id": "csv_P1_2026_2026-08-30_Famalicao_Gil_Vicente",
-          "date": "2026-08-30",
-          "opp": "Famalicao",
-          "is_home": false,
-          "hts": 0,
-          "htc": 0,
-          "fts": 0,
-          "ftc": 0,
-          "own_odds": 3.3,
-          "cor_ft": 3
-        },
-        {
-          "id": "csv_P1_2026_2026-09-06_Gil_Vicente_Academico_Viseu",
-          "date": "2026-09-06",
-          "opp": "Academico Viseu",
-          "is_home": true,
-          "hts": 0,
-          "htc": 1,
-          "fts": 0,
-          "ftc": 1,
-          "own_odds": 1.86,
-          "cor_ft": 7
-        },
-        {
-          "id": "csv_P1_2026_2026-09-13_Benfica_Gil_Vicente",
+          "id": "espn_sched_401885439",
           "date": "2026-09-13",
           "opp": "Benfica",
           "is_home": false,
@@ -12547,10 +12560,12 @@
           "fts": 1,
           "ftc": 3,
           "own_odds": 21.0,
-          "cor_ft": 0
+          "cor_ft": 0,
+          "kickoff_utc": "2026-09-13T17:00Z",
+          "comp": "por.1"
         },
         {
-          "id": "csv_P1_2026_2026-09-19_Gil_Vicente_Maritimo",
+          "id": "espn_sched_401885435",
           "date": "2026-09-19",
           "opp": "Maritimo",
           "is_home": true,
@@ -12559,10 +12574,12 @@
           "fts": 1,
           "ftc": 1,
           "own_odds": 1.86,
-          "cor_ft": 4
+          "cor_ft": 4,
+          "kickoff_utc": "2026-09-19T14:30Z",
+          "comp": "por.1"
         },
         {
-          "id": "csv_P1_2026_2026-10-09_Moreirense_Gil_Vicente",
+          "id": "espn_sched_401885423",
           "date": "2026-10-09",
           "opp": "Moreirense",
           "is_home": false,
@@ -12571,10 +12588,26 @@
           "fts": 1,
           "ftc": 0,
           "own_odds": 2.25,
-          "cor_ft": 3
+          "cor_ft": 3,
+          "kickoff_utc": "2026-10-09T17:45Z",
+          "comp": "por.1"
         },
         {
-          "id": "csv_P1_2026_2026-10-19_Sp_Braga_Gil_Vicente",
+          "id": "espn_sched_401924423",
+          "date": "2026-10-14",
+          "kickoff_utc": "2026-10-14T18:00Z",
+          "comp": "por.taca.portugal",
+          "opp": "União Santarém",
+          "is_home": false,
+          "hts": 0,
+          "htc": 0,
+          "fts": 3,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401885480",
           "date": "2026-10-19",
           "opp": "Sp Braga",
           "is_home": false,
@@ -12583,34 +12616,40 @@
           "fts": 2,
           "ftc": 1,
           "own_odds": 5.75,
-          "cor_ft": 1
+          "cor_ft": 1,
+          "kickoff_utc": "2026-10-19T19:15Z",
+          "comp": "por.1"
         },
         {
-          "id": "csv_P1_2026_2026-10-24_Gil_Vicente_Porto",
+          "id": "espn_sched_401885417",
           "date": "2026-10-24",
-          "opp": "Porto",
+          "opp": "FC Porto",
           "is_home": true,
           "hts": 0,
           "htc": 0,
           "fts": 0,
           "ftc": 1,
           "own_odds": 7.0,
-          "cor_ft": 3
+          "cor_ft": 3,
+          "kickoff_utc": "2026-10-24T19:30Z",
+          "comp": "por.1"
         },
         {
-          "id": "csv_P1_2026_2026-11-02_Gil_Vicente_Guimaraes",
+          "id": "espn_sched_401885407",
           "date": "2026-11-02",
-          "opp": "Guimaraes",
+          "opp": "Vitória de Guimaraes",
           "is_home": true,
           "hts": 0,
           "htc": 0,
           "fts": 0,
           "ftc": 0,
           "own_odds": 2.85,
-          "cor_ft": 2
+          "cor_ft": 2,
+          "kickoff_utc": "2026-11-02T20:15Z",
+          "comp": "por.1"
         },
         {
-          "id": "csv_P1_2026_2026-11-08_Santa_Clara_Gil_Vicente",
+          "id": "espn_sched_401885396",
           "date": "2026-11-08",
           "opp": "Santa Clara",
           "is_home": false,
@@ -12619,9 +12658,68 @@
           "fts": 2,
           "ftc": 1,
           "own_odds": 3.4,
-          "cor_ft": 9
+          "cor_ft": 9,
+          "kickoff_utc": "2026-11-08T15:30Z",
+          "comp": "por.1"
+        },
+        {
+          "id": "espn_sched_401931812",
+          "date": "2026-11-22",
+          "kickoff_utc": "2026-11-22T14:00Z",
+          "comp": "por.taca.portugal",
+          "opp": "Olhanense",
+          "is_home": true,
+          "hts": 1,
+          "htc": 1,
+          "fts": 3,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401885390",
+          "date": "2026-11-29",
+          "kickoff_utc": "2026-11-29T18:00Z",
+          "comp": "por.1",
+          "opp": "Estoril",
+          "is_home": true,
+          "hts": 1,
+          "htc": 0,
+          "fts": 4,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401885383",
+          "date": "2026-12-06",
+          "kickoff_utc": "2026-12-06T15:30Z",
+          "comp": "por.1",
+          "opp": "Estrela",
+          "is_home": false,
+          "hts": 0,
+          "htc": 1,
+          "fts": 0,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401885372",
+          "date": "2026-12-12",
+          "kickoff_utc": "2026-12-12T20:30Z",
+          "comp": "por.1",
+          "opp": "Sporting CP",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 0,
+          "ftc": 4,
+          "own_odds": 0.0,
+          "cor_ft": 0
         }
-      ]
+      ],
+      "last_espn_sync_utc": "2026-12-19T18:55:31Z"
     },
     "Go Ahead Eagles": {
       "league": "N1_2026",
