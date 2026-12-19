@@ -1,17 +1,16 @@
 """
-HEAD COACH v46.2 Pro — 24/7 Full-Tracker Multi-Source Autonomous Scout (v4.5 Dual-Gate Sniper)
+HEAD COACH v46.2 Pro — 24/7 Full-Tracker Autonomous Scout (v4.6 English Pro + Dual-Gate Sniper)
 Key Guarantees:
-  1. EVERY Over Goal Confirmation Light is evaluated, tracked to FT, and logged in CSV (`data/live_backtest_dataset.csv`)
-     with zero data loss (strictly chronological & deduplicated).
-  2. v4.5 Scientifically Validated Dual-Gate Entry Shield (Zero-Overfit):
-     - Gate 1 — Market Tempo Gate (`InvSum >= 0.76`): Validated on 20,948 historical matches (p = 2.89e-21, -6.35pp drop
-       below 0.76) and eliminates tight/defensive low-tempo traps.
-     - Gate 2 — Live 1H Attacking Pressure Gate (`Pressure > 12.0` when ESPN live stats exist; Titanium exempted with
-       caution): Validated on live 1H archive (p = 0.0006) and 19,472-match 5G expected pressure audit (+13.35pp gap).
-     - Blocked matches are STILL recorded in `pending_matches.json` & `live_backtest_dataset.csv` (`AlertedHT=NO`)
-       for continuous scientific auditing, while Telegram stays 100% clean for verified v4.5 entries!
-  3. Always-Fresh Overall 7G Team Form with Strict Date + Timezone-Shift Deduplication (v4.4+).
-  4. Live 1H Pressure Radar & Market Guard + Live v4.5 Win-Rate Scoreboard on every Telegram HT/FT card.
+  1. EVERY Over 0.5 confirmation light is evaluated, tracked to FT, and logged in CSV (`data/live_backtest_dataset.csv`)
+     with zero data loss & zero schema changes (100% compatible with full channel history).
+  2. v4.5/v4.6 Scientifically Validated Dual-Gate Entry Shield:
+     - Gate 1 — Market Tempo Gate (`InvSum >= 0.76`): Validated on 20,948 historical matches (p = 2.89e-21).
+     - Gate 2 — Live 1H Pressure Gate (`Pressure > 12.0` when ESPN live stats exist; Titanium exempted with caution):
+       Validated on live 1H archive (p = 0.0006) & 19,472-match 5G pressure audit.
+     - Blocked matches are STILL tracked & saved to CSV (`AlertedHT=NO`) for complete channel auditing.
+  3. 100% Clean English Telegram Alerts with explicit Iran Standard Time (IRST, UTC+03:30) and clean "Over 0.5" tag.
+  4. Automated Daily 24h Report at 00:00 IRST (20:30 UTC) with Win Rate & Flat-Stake Profit @ 1.30 odds.
+  5. Persistent 4-Button Telegram Menu (Won Matches / Lost Matches / Win Rate / Finance) powered instantly by Cloudflare Worker.
 """
 
 import argparse
@@ -54,9 +53,13 @@ from odds_client import (
 )
 from team_matcher import resolve_team_name
 from telegram_notifier import (
+    IRST,
+    MAIN_MENU_KEYBOARD,
+    format_daily_24h_report_html,
     format_ft_settlement_html,
     format_match_alert_html,
     format_stats_report_html,
+    now_irst_str,
     send_telegram_message,
 )
 from tracker_store import (
@@ -76,10 +79,11 @@ PENDING_PATH = os.path.join(BASE_DIR, "data", "pending_matches.json")
 SETTLED_PATH = os.path.join(BASE_DIR, "data", "settled_history.json")
 LIVE_CSV_PATH = os.path.join(BASE_DIR, "data", "live_backtest_dataset.csv")
 SENT_ALERTS_PATH = os.path.join(BASE_DIR, "data", "sent_alerts.json")
+DAILY_REPORT_STATE_PATH = os.path.join(BASE_DIR, "data", "daily_report_state.json")
 
-# v4.5 Dual-Gate Entry Thresholds (empirically validated on 20,948 historical + live 1H archive)
 V45_MIN_INVSUM = 0.76
 V45_MIN_PRESSURE = 12.0
+FLAT_REF_ODDS = 1.30
 
 
 def load_json(path: str, default: Dict) -> Dict:
@@ -99,10 +103,6 @@ def save_json(path: str, data: Dict) -> None:
 
 
 def cleanup_duplicate_history_db(teams_db: Dict[str, Dict]) -> Tuple[int, int]:
-    """
-    Self-healing one-pass cleanup on team_history_7g.json using strict date+shift dedup.
-    Returns (removed_games_count, affected_teams_count).
-    """
     removed_games = 0
     affected_teams = 0
     for entry in teams_db.values():
@@ -121,11 +121,6 @@ def cleanup_duplicate_history_db(teams_db: Dict[str, Dict]) -> Tuple[int, int]:
 
 
 def compute_1h_pressure(stats_1h: Dict[str, int]) -> Tuple[Optional[float], bool]:
-    """
-    Computes Live 1H Attacking Pressure Score:
-      Pressure = SOT * 2.5 + OffTargetShots * 0.5 + Corners * 0.4
-    Returns (pressure_score_or_None, has_valid_sot_stats).
-    """
     sh_h = int(stats_1h.get("shots_h", 0) or 0)
     sh_a = int(stats_1h.get("shots_a", 0) or 0)
     sot_h = int(stats_1h.get("sot_h", 0) or 0)
@@ -149,13 +144,6 @@ def evaluate_v45_entry_gate(
     oh: float,
     oa: float,
 ) -> Tuple[bool, List[str], Optional[float], float]:
-    """
-    v4.5 Dual-Gate Entry Shield:
-      - Gate 1 (Market Tempo): InvSum = (1/oh + 1/oa) >= 0.76
-      - Gate 2 (Live 1H Pressure): If ESPN live SOT/Corners exist, require Pressure > 12.0
-        (Elite Titanium signals are exempted from Gate 2 with a caution tag).
-    Returns (passed, block_reasons, pressure_score, inv_sum).
-    """
     inv_sum = round((1.0 / oh) + (1.0 / oa), 3) if (oh > 1.0 and oa > 1.0) else 0.0
     pressure, has_valid_sot = compute_1h_pressure(stats_1h)
     is_tit = bool(getattr(res, "is_titanium", False)) or ("TITANIUM" in str(getattr(res, "signal_grade", "")).upper())
@@ -169,23 +157,36 @@ def evaluate_v45_entry_gate(
     return (len(reasons) == 0), reasons, pressure, inv_sum
 
 
-def compute_v45_csv_summary(csv_path: str) -> Optional[Dict[str, int]]:
-    """Computes live v4.5 Dual-Gate win-rate directly from the chronological CSV archive."""
-    if not os.path.exists(csv_path):
-        return None
-    passed_w = passed_n = 0
-    blocked_w = blocked_n = 0
+def _pair_sum(val: object) -> int:
+    s = str(val or "0-0")
+    if "-" not in s:
+        return 0
+    a, b = s.split("-", 1)
+    try:
+        return int(a) + int(b)
+    except ValueError:
+        return 0
 
-    def _pair_sum(val: object) -> int:
-        s = str(val or "0-0")
-        if "-" not in s:
-            return 0
-        a, b = s.split("-", 1)
+
+def _iso_to_irst_date(kickoff_utc: str, fallback_date_utc: str = "") -> str:
+    s = str(kickoff_utc or "").strip()
+    if s:
         try:
-            return int(a) + int(b)
-        except ValueError:
-            return 0
+            if s.endswith("Z"):
+                s = s[:-1] + "+00:00"
+            parsed = dt.datetime.fromisoformat(s)
+            if parsed.tzinfo is None:
+                parsed = parsed.replace(tzinfo=dt.timezone.utc)
+            return parsed.astimezone(IRST).strftime("%Y-%m-%d")
+        except Exception:
+            pass
+    return str(fallback_date_utc or "")[:10]
 
+
+def parse_csv_confirmed_rows(csv_path: str) -> List[Dict]:
+    if not os.path.exists(csv_path):
+        return []
+    out: List[Dict] = []
     try:
         with open(csv_path, "r", encoding="utf-8") as f:
             for row in csv.DictReader(f):
@@ -196,7 +197,8 @@ def compute_v45_csv_summary(csv_path: str) -> Optional[Dict[str, int]]:
                     inv_sum = float(row.get("InvSum") or 0.0)
                 except (ValueError, TypeError):
                     inv_sum = 0.0
-                is_tit = "TITANIUM" in str(row.get("EntryLight", "")).upper()
+                light = str(row.get("EntryLight", "")).strip().upper()
+                is_tit = "TITANIUM" in light
 
                 tot_sh = _pair_sum(row.get("Shots1H"))
                 tot_sot = _pair_sum(row.get("SOT1H"))
@@ -206,17 +208,30 @@ def compute_v45_csv_summary(csv_path: str) -> Optional[Dict[str, int]]:
 
                 gate1 = inv_sum >= V45_MIN_INVSUM
                 gate2 = (not has_valid_sot) or (pressure > V45_MIN_PRESSURE) or is_tit
-                if gate1 and gate2:
-                    passed_n += 1
-                    if is_win:
-                        passed_w += 1
-                else:
-                    blocked_n += 1
-                    if is_win:
-                        blocked_w += 1
-    except Exception:
-        return None
+                v45_pass = gate1 and gate2
+                irst_date = _iso_to_irst_date(row.get("KickoffUTC", ""), row.get("DateUTC", ""))
 
+                out.append({
+                    "win": is_win,
+                    "v45_pass": v45_pass,
+                    "light": light,
+                    "irst_date": irst_date,
+                    "pressure": pressure,
+                    "inv_sum": inv_sum,
+                })
+    except Exception:
+        return []
+    return out
+
+
+def compute_v45_csv_summary(csv_path: str) -> Optional[Dict[str, int]]:
+    rows = parse_csv_confirmed_rows(csv_path)
+    if not rows:
+        return None
+    passed_w = sum(1 for r in rows if r["v45_pass"] and r["win"])
+    passed_n = sum(1 for r in rows if r["v45_pass"])
+    blocked_w = sum(1 for r in rows if (not r["v45_pass"]) and r["win"])
+    blocked_n = sum(1 for r in rows if not r["v45_pass"])
     return {
         "passed_w": passed_w,
         "passed_n": passed_n,
@@ -226,18 +241,90 @@ def compute_v45_csv_summary(csv_path: str) -> Optional[Dict[str, int]]:
     }
 
 
+def summarize_rows_for_daily(rows: List[Dict]) -> Dict:
+    all_n = len(rows)
+    all_w = sum(1 for r in rows if r["win"])
+    v45_rows = [r for r in rows if r["v45_pass"]]
+    v45_n = len(v45_rows)
+    v45_w = sum(1 for r in v45_rows if r["win"])
+    by_light: Dict[str, List[int]] = {}
+    for r in rows:
+        lg = r["light"]
+        if lg not in by_light:
+            by_light[lg] = [0, 0]
+        by_light[lg][1] += 1
+        if r["win"]:
+            by_light[lg][0] += 1
+    return {
+        "all_w": all_w,
+        "all_n": all_n,
+        "v45_w": v45_w,
+        "v45_n": v45_n,
+        "by_light": by_light,
+    }
+
+
+def maybe_send_daily_24h_report(
+    bot_token: str,
+    chat_id: str,
+    now_utc: dt.datetime,
+    force: bool = False,
+) -> bool:
+    """
+    Posts the automated 24h Daily Report once per day right after 00:00 IRST (20:30 UTC).
+    Covers the completed Iran calendar day (yesterday in IRST) + All-Time Channel Totals.
+    """
+    now_irst = now_utc.astimezone(IRST)
+    target_irst_date = (now_irst.date() - dt.timedelta(days=1)).isoformat()
+
+    state = load_json(DAILY_REPORT_STATE_PATH, {"last_reported_irst_date": ""})
+    last_reported = str(state.get("last_reported_irst_date", "")).strip()
+
+    if not force:
+        if now_irst.hour not in (0, 1, 2):
+            return False
+        if last_reported == target_irst_date:
+            return False
+
+    all_rows = parse_csv_confirmed_rows(LIVE_CSV_PATH)
+    day_rows = [r for r in all_rows if r["irst_date"] == target_irst_date]
+
+    day_summary = summarize_rows_for_daily(day_rows)
+    overall_summary = summarize_rows_for_daily(all_rows)
+
+    html_msg = format_daily_24h_report_html(
+        report_irst_date=target_irst_date,
+        day_summary=day_summary,
+        overall_summary=overall_summary,
+        odds=FLAT_REF_ODDS,
+        now_utc=now_utc,
+    )
+    ok = send_telegram_message(bot_token, chat_id, html_msg, reply_markup=MAIN_MENU_KEYBOARD)
+    print(
+        f"[DAILY 24H REPORT] Date={target_irst_date} IRST | Day={day_summary['all_w']}/{day_summary['all_n']} "
+        f"| v4.5={day_summary['v45_w']}/{day_summary['v45_n']} | Sent={ok}"
+    )
+    if ok or not bot_token:
+        state["last_reported_irst_date"] = target_irst_date
+        state["last_sent_utc"] = now_utc.strftime("%Y-%m-%dT%H:%M:%SZ")
+        save_json(DAILY_REPORT_STATE_PATH, state)
+        return True
+    return False
+
+
 def format_v45_scoreboard_line_html(csv_path: str) -> str:
-    """Builds a compact Persian HTML summary footer showing live v4.5 Dual-Gate performance."""
     s = compute_v45_csv_summary(csv_path)
     if not s or (s["passed_n"] + s["blocked_n"]) == 0:
         return ""
     p_wr = (s["passed_w"] / s["passed_n"] * 100.0) if s["passed_n"] else 0.0
     b_wr = (s["blocked_w"] / s["blocked_n"] * 100.0) if s["blocked_n"] else 0.0
+    p_l = s["passed_n"] - s["passed_w"]
+    p_prof = round(s["passed_w"] * (FLAT_REF_ODDS - 1.0) - p_l * 1.0, 2)
     return (
         "\n━━━━━━━━━━━━━━━━━━\n"
-        f"🛡 <b>آمار خالص سپر ورود v4.5</b> (فشار&gt;۱۲ + تمپو≥0.76):\n"
-        f"• ✅ تاییدشدهٔ v4.5: <b>{s['passed_w']}/{s['passed_n']} ({p_wr:.1f}%)</b>\n"
-        f"• 🚫 فیلترشده (تله): <b>{s['blocked_w']}/{s['blocked_n']} ({b_wr:.1f}%)</b> | باخت‌های حذف‌شده: <b>{s['blocked_l']}</b>"
+        "🛡 <b>v4.5 Dual-Gate Sniper</b> (Pressure&gt;12 + Tempo≥0.76):\n"
+        f"• ✅ Passed: <b>{s['passed_w']}/{s['passed_n']} ({p_wr:.1f}%)</b>  |  Profit @1.30: <b>{p_prof:+.2f}u</b>\n"
+        f"• 🚫 Blocked Traps: <b>{s['blocked_w']}/{s['blocked_n']} ({b_wr:.1f}%)</b>  |  Losses Saved: <b>{s['blocked_l']}</b>"
     )
 
 
@@ -252,15 +339,6 @@ def build_live_pressure_radar_html(
     odds_rec: Optional[Dict] = None,
     is_titanium: bool = False,
 ) -> str:
-    """
-    Builds a Telegram-safe HTML radar block appended to HT alerts:
-      - v4.5 Dual-Gate Verdict Stamp (ELITE / TITANIUM CAUTION)
-      - 1H Attacking Pressure Score & SOT Guard
-      - Favorite 0-SOT Alert
-      - Pre-Match Favorite Odds Drift (%)
-      - Pre-Match Draw Odds (OddsD) Market Tempo Check
-      - 1-0 Favorite HT Guard (from 20,651-match empirical audit)
-    """
     sh_h = int(stats_1h.get("shots_h", 0) or 0)
     sh_a = int(stats_1h.get("shots_a", 0) or 0)
     sot_h = int(stats_1h.get("sot_h", 0) or 0)
@@ -279,69 +357,53 @@ def build_live_pressure_radar_html(
     fav_odds = min(oh, oa) if (oh > 1.0 and oa > 1.0) else max(oh, oa)
     fav_sot = sot_h if fav_is_home else sot_a
 
-    lines: List[str] = ["\n━━━━━━━━━━━━━━━━━━", "🔎 <b>رادار زنده نیمه اول و سپر ورود (v4.5):</b>"]
+    lines: List[str] = ["\n━━━━━━━━━━━━━━━━━━", "🔎 <b>1H Live Radar &amp; v4.5 Shield:</b>"]
 
-    # 0. Dual-Gate Pass Stamp
     if has_valid_sot and pressure_score is not None and pressure_score <= V45_MIN_PRESSURE and is_titanium:
         lines.append(
-            f"• 💎⚠️ <b>مجوز ویژه تیتانیوم:</b> تمپو بازار <code>{inv_sum:.3f}</code> ✅ | فشار نیمه اول <code>{pressure_score}</code> (احتیاط و تایید دقیقه ۵۵)"
+            f"• 💎⚠️ <b>Titanium Override:</b> Tempo <code>{inv_sum:.3f}</code> ✅ | 1H Pressure <code>{pressure_score}</code> (Confirm at 55')"
         )
     elif not has_valid_sot:
         lines.append(
-            f"• 🟡 <b>تایید مشروط v4.5:</b> تمپو بازار <code>{inv_sum:.3f}</code> ✅ | آمار SOT در ESPN ثبت نشده (چک زنده)"
+            f"• 🟡 <b>Conditional Pass:</b> Tempo <code>{inv_sum:.3f}</code> ✅ | ESPN SOT unavailable"
         )
     else:
         lines.append(
-            f"• 🛡✅ <b>عبور از هر ۲ سپر v4.5:</b> تمپو <code>{inv_sum:.3f}</code> ≥ 0.76 | فشار <code>{pressure_score}</code> &gt; 12"
+            f"• 🛡✅ <b>Dual-Gate Passed:</b> Tempo <code>{inv_sum:.3f}</code> ≥ 0.76 | Pressure <code>{pressure_score}</code> &gt; 12"
         )
 
-    # 1. Live 1H Pressure & SOT breakdown
     if tot_sh == 0 and tot_sot == 0 and tot_cor == 0:
-        lines.append("• 📡 آمار شوت زنده نیمه اول در ESPN برای این لیگ ثبت نشده است.")
+        lines.append("• 📡 Live 1H shot stats unavailable on ESPN for this league.")
     elif not has_valid_sot:
-        lines.append(f"• 📡 شوت نیمه اول: <code>{sh_h}-{sh_a}</code> (آمار SOT در ESPN ثبت نشده)")
+        lines.append(f"• 📡 1H Shots: <code>{sh_h}-{sh_a}</code> (SOT unavailable)")
     else:
         assert pressure_score is not None
         if tot_sot <= 2 or pressure_score <= V45_MIN_PRESSURE:
             lines.append(
-                f"• ⚠️ <b>ریتم سرد نیمه اول</b> | SOT: <code>{sot_h}-{sot_a}</code> (مجموع {tot_sot}) "
-                f"| امتیاز فشار: <code>{pressure_score}</code>"
+                f"• ⚠️ <b>Cold 1H Rhythm</b> | SOT: <code>{sot_h}-{sot_a}</code> (Tot {tot_sot}) | Pressure: <code>{pressure_score}</code>"
             )
         elif tot_sot >= 5 and pressure_score >= 17.0:
             lines.append(
-                f"• 🔥 <b>فشار تهاجمی بالا</b> | SOT: <code>{sot_h}-{sot_a}</code> (مجموع {tot_sot}) "
-                f"| امتیاز فشار: <code>{pressure_score}</code>"
+                f"• 🔥 <b>High 1H Pressure</b> | SOT: <code>{sot_h}-{sot_a}</code> (Tot {tot_sot}) | Pressure: <code>{pressure_score}</code>"
             )
         else:
             lines.append(
-                f"• ✅ <b>ریتم زنده سالم</b> | SOT: <code>{sot_h}-{sot_a}</code> (مجموع {tot_sot}) "
-                f"| امتیاز فشار: <code>{pressure_score}</code>"
+                f"• ✅ <b>Healthy 1H Rhythm</b> | SOT: <code>{sot_h}-{sot_a}</code> (Tot {tot_sot}) | Pressure: <code>{pressure_score}</code>"
             )
 
         if has_clear_fav and fav_odds <= 1.70 and fav_sot == 0:
-            lines.append("• 🚨 <b>هشدار ویژه:</b> تیم مدعی در کل نیمه اول <b>۰ شوت در چارچوب</b> داشته است!")
+            lines.append("• 🚨 <b>Alert:</b> Favorite recorded <b>0 SOT</b> in 1H!")
 
-    # 2. Pre-Match Favorite Odds Drift (%)
     open_fav = (open_oh if fav_is_home else open_oa) if has_clear_fav else min(open_oh or oh, open_oa or oa)
     if open_fav > 1.01 and fav_odds > 1.01:
         drift_pct = ((fav_odds - open_fav) / open_fav) * 100.0
         if drift_pct >= 4.5:
-            lines.append(
-                f"• ⚠️ <b>رشد ضریب مدعی:</b> <code>{open_fav:.2f} → {fav_odds:.2f}</code> "
-                f"(<code>{drift_pct:+.1f}%</code> | افت اعتماد بازار پیش از بازی)"
-            )
+            lines.append(f"• ⚠️ <b>Fav Odds Drift Up:</b> <code>{open_fav:.2f} → {fav_odds:.2f}</code> (<code>{drift_pct:+.1f}%</code>)")
         elif drift_pct <= -4.5:
-            lines.append(
-                f"• 📉 <b>ریزش ضریب مدعی:</b> <code>{open_fav:.2f} → {fav_odds:.2f}</code> "
-                f"(<code>{drift_pct:+.1f}%</code> | حمایت بازار از مدعی)"
-            )
+            lines.append(f"• 📉 <b>Fav Odds Drop:</b> <code>{open_fav:.2f} → {fav_odds:.2f}</code> (<code>{drift_pct:+.1f}%</code>)")
         else:
-            lines.append(
-                f"• ↔️ <b>ثبات ضریب مدعی:</b> <code>{open_fav:.2f} → {fav_odds:.2f}</code> "
-                f"(<code>{drift_pct:+.1f}%</code>)"
-            )
+            lines.append(f"• ↔️ <b>Fav Odds Stable:</b> <code>{open_fav:.2f} → {fav_odds:.2f}</code> (<code>{drift_pct:+.1f}%</code>)")
 
-    # 3. Pre-Match Draw Odds (OddsD) Check
     od = 0.0
     if isinstance(odds_rec, dict):
         for k in ("od", "draw", "odds_d", "closing_od"):
@@ -354,13 +416,12 @@ def build_live_pressure_radar_html(
                 continue
     if od > 1.01:
         if od <= 3.10:
-            lines.append(f"• ⚠️ <b>ضریب مساوی قفل:</b> <code>{od:.2f}</code> (ریسک نیمه دوم بسته)")
+            lines.append(f"• ⚠️ <b>Tight Draw Odds:</b> <code>{od:.2f}</code>")
         elif od >= 4.20:
-            lines.append(f"• 🟢 <b>ضریب مساوی باز:</b> <code>{od:.2f}</code> (بازی پرموقعیت)")
+            lines.append(f"• 🟢 <b>Open Draw Odds:</b> <code>{od:.2f}</code>")
         else:
-            lines.append(f"• ⚖️ ضریب مساوی پیش‌بازی: <code>{od:.2f}</code>")
+            lines.append(f"• ⚖️ Pre-Match Draw Odds: <code>{od:.2f}</code>")
 
-    # 4. Empirical 20,651-Match Guard: Strong Favorite Leading 1-0 at HT
     fav_leading_1_0 = (
         has_clear_fav
         and fav_odds <= 1.65
@@ -368,13 +429,12 @@ def build_live_pressure_radar_html(
         and ((fav_is_home and lh == 1) or ((not fav_is_home) and la == 1))
     )
     if fav_leading_1_0:
-        lines.append("• 🟡 <b>نکته دیتای ۲۰هزاربازی:</b> مدعی ۱-۰ جلوست (فشار شروع نیمه دوم چک شود)")
+        lines.append("• 🟡 <b>Note:</b> Strong favorite leads 1-0 at HT (check 55' tempo)")
 
     return "\n".join(lines)
 
 
 def should_send_ht_alert(res: AnalysisOutput, alert_level: str) -> bool:
-    """Decides whether a Halftime match passes the raw model alert level."""
     lvl = (alert_level or DEFAULT_ALERT_LEVEL).strip().lower()
     if res.is_titanium or res.o15_diamond:
         return True
@@ -388,11 +448,6 @@ def should_send_ht_alert(res: AnalysisOutput, alert_level: str) -> bool:
 
 
 def should_send_ft_notification(settled_rec: Dict, ft_notify_level: str) -> bool:
-    """
-    Decides whether a finished (FT) match sends a Telegram Settlement card.
-    In v4.5, default notifies ONLY matches that passed v4.5 and were actually alerted at HT
-    (blocked matches still stay logged in CSV for scientific auditing without spamming Telegram).
-    """
     lvl = (ft_notify_level or DEFAULT_FT_NOTIFY_LEVEL).strip().lower()
     if lvl == "all_matches":
         return True
@@ -557,37 +612,43 @@ def append_finished_match_to_db(
 
 
 def run_test_mode(bot_token: str, chat_id: str, odds_api_key: str) -> None:
+    now_utc = dt.datetime.now(dt.timezone.utc)
     teams_db = load_json(HISTORY_PATH, {"teams": {}}).get("teams", {})
     odds_cache = load_json(ODDS_CACHE_PATH, {"leagues": {}})
     pending = load_json(PENDING_PATH, {"pending": {}}).get("pending", {})
     settled = load_json(SETTLED_PATH, {"settled": []}).get("settled", [])
     locked_cnt = sum(len(v) for v in (odds_cache.get("leagues") or {}).values() if isinstance(v, dict))
-    now_utc = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
-    odds_mode = "ESPN رایگان + Sharp API (تکمیلی)" if odds_api_key else "۱۰۰٪ رایگان ESPN (بدون نیاز به کلید API)"
+    odds_mode = "ESPN + Sharp API" if odds_api_key else "100% Free ESPN"
 
     msg = (
-        f"🤖 <b>ایجنت هوشمند ۲۴ ساعته HEAD COACH v46.2 Pro (نسخه v4.5 Dual-Gate — {len(TRACKED_LEAGUES)} لیگ) فعال است!</b>\n"
-        f"🕒 زمان سرور: <code>{now_utc}</code>\n"
-        f"🏟 پوشش ۲۴ ساعته: <b>{len(TRACKED_LEAGUES)}</b> لیگ معتبر مردان\n"
-        f"💹 منبع ضرایب پیش‌بازی: <b>{odds_mode}</b> (قفل‌شده: {locked_cnt} بازی)\n"
-        f"📚 بانک تیم‌ها (۷ بازی کلی ضدتکرار): <b>{len(teams_db)}</b> تیم\n"
-        f"🛡 سپر دوگانه ورود v4.5: <b>تمپو ≥ {V45_MIN_INVSUM:.2f}</b> + <b>فشار نیمه اول &gt; {V45_MIN_PRESSURE:.0f}</b> (تیتانیوم با مجوز ویژه)\n"
-        f"📡 پیگیری تا FT: <b>{len(pending)}</b> در جریان | <b>{len(settled)}</b> تسویه‌شده در CSV"
+        f"🤖 <b>HEAD COACH v4.6 Pro — 24/7 Autonomous Scout Online</b>\n"
+        f"🕒 <code>{now_irst_str(now_utc)}</code>\n"
+        f"🏟 Tracked Leagues: <b>{len(TRACKED_LEAGUES)}</b>  |  Odds: <b>{odds_mode}</b> ({locked_cnt} locked)\n"
+        f"📚 Team DB (7G): <b>{len(teams_db)}</b> teams\n"
+        f"🛡 Dual-Gate Shield: <b>Tempo ≥ {V45_MIN_INVSUM:.2f}</b> + <b>1H Pressure &gt; {V45_MIN_PRESSURE:.0f}</b>\n"
+        f"🌙 Daily 24h Report: <b>00:00 IRST</b> (Flat 1u @ {FLAT_REF_ODDS:.2f})\n"
+        f"📡 FT Tracker: <b>{len(pending)}</b> pending  |  <b>{len(settled)}</b> settled in CSV"
         f"{format_v45_scoreboard_line_html(LIVE_CSV_PATH)}"
     )
-    ok = send_telegram_message(bot_token, chat_id, msg)
+    ok = send_telegram_message(bot_token, chat_id, msg, reply_markup=MAIN_MENU_KEYBOARD)
     print(f"[TEST MODE] Sent ping -> ok={ok}")
 
 
 def run_stats_mode(bot_token: str, chat_id: str) -> None:
+    now_utc = dt.datetime.now(dt.timezone.utc)
     teams_db = load_json(HISTORY_PATH, {"teams": {}}).get("teams", {})
     pending = load_json(PENDING_PATH, {"pending": {}}).get("pending", {})
     settled = load_json(SETTLED_PATH, {"settled": []}).get("settled", [])
     stats = compute_live_stats(settled)
-    msg = format_stats_report_html(stats, len(teams_db), len(pending))
+    msg = format_stats_report_html(stats, len(teams_db), len(pending), now_utc=now_utc)
     msg += format_v45_scoreboard_line_html(LIVE_CSV_PATH)
-    ok = send_telegram_message(bot_token, chat_id, msg)
+    ok = send_telegram_message(bot_token, chat_id, msg, reply_markup=MAIN_MENU_KEYBOARD)
     print(f"[STATS MODE] Sent full breakdown ({len(settled)} settled) -> ok={ok}")
+
+
+def run_daily_mode(bot_token: str, chat_id: str) -> None:
+    now_utc = dt.datetime.now(dt.timezone.utc)
+    maybe_send_daily_24h_report(bot_token, chat_id, now_utc, force=True)
 
 
 def run_demo_mode(bot_token: str, chat_id: str) -> None:
@@ -612,28 +673,28 @@ def run_demo_mode(bot_token: str, chat_id: str) -> None:
     )
     assert res is not None
     ht_html = format_match_alert_html(
-        res, "بوندس‌لیگا آلمان", clock_str="HT",
+        res, "Bundesliga", clock_str="HT",
         home_7g_range="2026-11-22..2026-12-13 (7G)",
         away_7g_range="2026-11-21..2026-12-13 (7G)",
-        is_demo=True,
+        is_demo=True, league_code="D1", now_utc=now,
     )
     ht_html += build_live_pressure_radar_html(
         stats_1h=demo_stats_1h, lh=1, la=1, oh=1.16, oa=14.50,
         open_oh=1.22, open_oa=12.00, odds_rec={"od": 7.50}, is_titanium=res.is_titanium,
     )
-    ok1 = send_telegram_message(bot_token, chat_id, ht_html)
+    ok1 = send_telegram_message(bot_token, chat_id, ht_html, reply_markup=MAIN_MENU_KEYBOARD)
 
     demo_prec = build_pending_record(
-        event_id="demo_01", league_code="D1", league_name_fa="بوندس‌لیگا آلمان",
+        event_id="demo_01", league_code="D1", league_name_fa="Bundesliga",
         espn_slug="ger.1", kickoff_utc=now.strftime("%Y-%m-%dT19:30:00Z"),
         res=res, was_alerted_ht=True, home_hist_chron=h_games, away_hist_chron=a_games,
         home_raw_chron=[], away_raw_chron=[], odds_source="espn_free_prematch", now_utc=now,
     )
     demo_settled = settle_pending_match(demo_prec, fth=3, fta=1, settled_utc=now)
     demo_stats = compute_live_stats([demo_settled])
-    ft_html = format_ft_settlement_html(demo_settled, demo_stats, is_demo=True)
+    ft_html = format_ft_settlement_html(demo_settled, demo_stats, is_demo=True, now_utc=now)
     ft_html += format_v45_scoreboard_line_html(LIVE_CSV_PATH)
-    ok2 = send_telegram_message(bot_token, chat_id, ft_html)
+    ok2 = send_telegram_message(bot_token, chat_id, ft_html, reply_markup=MAIN_MENU_KEYBOARD)
     print(f"[DEMO MODE] Sent HT={ok1} & FT={ok2}")
 
 
@@ -679,7 +740,7 @@ def run_scout_24_7_mode(
     locked_new_odds = 0
 
     print(
-        f"[SCOUT v4.5] Tick {now_utc.strftime('%Y-%m-%d %H:%M UTC')} | "
+        f"[SCOUT v4.6] Tick {now_utc.strftime('%Y-%m-%d %H:%M UTC')} ({now_irst_str(now_utc)}) | "
         f"HT_Level={alert_level} | FT_Level={ft_notify_level} | PendingFT={len(pending_map)} | SettledCSV={len(settled_list)}"
     )
 
@@ -735,7 +796,7 @@ def run_scout_24_7_mode(
             elif ev.is_finished:
                 finished_by_key[mkey] = ev
 
-    # === TASK 2: FULL-TIME AUTO-SETTLEMENT + ALL-LIGHTS & v4.5 WIN-RATE + SORTED CSV ===
+    # === TASK 2: FULL-TIME AUTO-SETTLEMENT + LIVE WIN-RATE + SORTED CSV ===
     settled_now = 0
     for pkey in list(pending_map.keys()):
         prec = pending_map[pkey]
@@ -794,14 +855,16 @@ def run_scout_24_7_mode(
                 f"| AlertedHT={settled_rec.get('was_alerted')}"
             )
 
-            # Flush CSV before computing live v4.5 scoreboard so the just-settled match is included!
             rewrite_sorted_csv(LIVE_CSV_PATH, settled_list)
 
             if should_send_ft_notification(settled_rec, ft_notify_level):
                 live_stats = compute_live_stats(settled_list)
-                ft_html = format_ft_settlement_html(settled_rec, live_stats)
+                ft_html = format_ft_settlement_html(settled_rec, live_stats, now_utc=now_utc)
                 ft_html += format_v45_scoreboard_line_html(LIVE_CSV_PATH)
-                send_telegram_message(bot_token, chat_id, ft_html)
+                send_telegram_message(bot_token, chat_id, ft_html, reply_markup=MAIN_MENU_KEYBOARD)
+
+    # === TASK 2.5: AUTOMATED 00:00 IRST DAILY 24H REPORT ===
+    maybe_send_daily_24h_report(bot_token, chat_id, now_utc, force=False)
 
     # === TASK 3: ZERO-IDLE SHORT-CIRCUIT ===
     if not ht_candidates:
@@ -899,7 +962,6 @@ def run_scout_24_7_mode(
                 f"| Pressure={p_score} | SOT={stats_1h['sot_h']}-{stats_1h['sot_a']} | Send={alert_now}"
             )
 
-        # Register EVERY evaluated HT match in pending_matches.json so CSV audit remains 100% complete!
         pending_map[mkey] = build_pending_record(
             event_id=ev.event_id,
             league_code=lg.code,
@@ -928,6 +990,8 @@ def run_scout_24_7_mode(
                 away_7g_range=games_date_range_str(a_raw),
                 opening_oh=open_oh,
                 opening_oa=open_oa,
+                league_code=lg.code,
+                now_utc=now_utc,
             )
             html_msg += build_live_pressure_radar_html(
                 stats_1h=stats_1h,
@@ -940,7 +1004,7 @@ def run_scout_24_7_mode(
                 odds_rec=odds_rec,
                 is_titanium=is_tit,
             )
-            sent_ok = send_telegram_message(bot_token, chat_id, html_msg)
+            sent_ok = send_telegram_message(bot_token, chat_id, html_msg, reply_markup=MAIN_MENU_KEYBOARD)
             if sent_ok or not bot_token:
                 sent_map[mkey] = today_iso
                 sent_dirty = True
@@ -962,7 +1026,7 @@ def run_scout_24_7_mode(
         save_json(SENT_ALERTS_PATH, {"sent": sent_map})
 
     print(
-        f"[SCOUT v4.5 DONE] Scanned={total_scanned} | NewOdds={locked_new_odds} | "
+        f"[SCOUT v4.6 DONE] Scanned={total_scanned} | NewOdds={locked_new_odds} | "
         f"EvaluatedHT={evaluated_cnt} | AlertsSent={alerts_sent} | BlockedV45={blocked_v45} | SettledFT={settled_now}"
     )
 
@@ -1008,8 +1072,8 @@ def run_sync_mode() -> None:
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="HEAD COACH v46.2 Pro 24/7 Full-Tracker Scout v4.5")
-    parser.add_argument("--mode", choices=["scout", "sync", "stats", "test", "demo"], default="scout")
+    parser = argparse.ArgumentParser(description="HEAD COACH v46.2 Pro 24/7 Full-Tracker Scout v4.6")
+    parser.add_argument("--mode", choices=["scout", "sync", "stats", "daily", "test", "demo"], default="scout")
     args = parser.parse_args()
 
     bot_token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
@@ -1024,6 +1088,8 @@ def main() -> int:
         run_demo_mode(bot_token, chat_id)
     elif args.mode == "stats":
         run_stats_mode(bot_token, chat_id)
+    elif args.mode == "daily":
+        run_daily_mode(bot_token, chat_id)
     elif args.mode == "sync":
         run_sync_mode()
     else:
