@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "Monster_Master_Backtest_v15.csv (2026-27 Season)",
-    "updated_utc": "2026-12-19T16:20:34Z",
+    "updated_utc": "2026-12-19T16:25:33Z",
     "leagues": [
       "E0_2026",
       "E1_2026",
@@ -2788,20 +2788,6 @@
       "league": "D1_2026",
       "games": [
         {
-          "id": "espn_sched_401884784",
-          "date": "2026-09-19",
-          "opp": "Werder Bremen",
-          "is_home": false,
-          "hts": 1,
-          "htc": 0,
-          "fts": 2,
-          "ftc": 3,
-          "own_odds": 2.8,
-          "cor_ft": 2,
-          "kickoff_utc": "2026-09-19T13:30Z",
-          "comp": "ger.1"
-        },
-        {
           "id": "espn_sched_401884777",
           "date": "2026-10-10",
           "opp": "Bayern Munich",
@@ -2954,6 +2940,20 @@
           "cor_ft": 0,
           "kickoff_utc": "2026-12-12T14:30Z",
           "comp": "ger.1"
+        },
+        {
+          "id": "espn_D1_401884696",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T14:30Z",
+          "comp": "D1",
+          "opp": "Paderborn",
+          "is_home": true,
+          "hts": 0,
+          "htc": 1,
+          "fts": 3,
+          "ftc": 2,
+          "own_odds": 1.49,
+          "cor_ft": 0
         }
       ],
       "last_espn_sync_utc": "2026-12-19T15:20:32Z"
@@ -8607,20 +8607,6 @@
       "league": "D1_2026",
       "games": [
         {
-          "id": "espn_sched_401884791",
-          "date": "2026-09-13",
-          "opp": "Bayern Munich",
-          "is_home": true,
-          "hts": 0,
-          "htc": 1,
-          "fts": 1,
-          "ftc": 2,
-          "own_odds": 13.0,
-          "cor_ft": 3,
-          "kickoff_utc": "2026-09-13T15:30Z",
-          "comp": "ger.1"
-        },
-        {
           "id": "espn_sched_401884783",
           "date": "2026-09-20",
           "opp": "Schalke 04",
@@ -8772,6 +8758,20 @@
           "fts": 4,
           "ftc": 1,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_D1_401884692",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T14:30Z",
+          "comp": "D1",
+          "opp": "Hamburg",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 1,
+          "own_odds": 1.65,
           "cor_ft": 0
         }
       ],
@@ -9775,20 +9775,6 @@
       "league": "D1_2026",
       "games": [
         {
-          "id": "espn_sched_401884785",
-          "date": "2026-09-19",
-          "opp": "Hamburg SV",
-          "is_home": false,
-          "hts": 0,
-          "htc": 1,
-          "fts": 1,
-          "ftc": 2,
-          "own_odds": 2.45,
-          "cor_ft": 5,
-          "kickoff_utc": "2026-09-19T13:30Z",
-          "comp": "ger.1"
-        },
-        {
           "id": "espn_sched_401884774",
           "date": "2026-10-11",
           "opp": "Borussia Mönchengladbach",
@@ -9940,6 +9926,20 @@
           "fts": 4,
           "ftc": 1,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_D1_401884695",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T14:30Z",
+          "comp": "D1",
+          "opp": "Mainz",
+          "is_home": false,
+          "hts": 1,
+          "htc": 2,
+          "fts": 2,
+          "ftc": 2,
+          "own_odds": 2.95,
           "cor_ft": 0
         }
       ],
@@ -12756,20 +12756,6 @@
       "league": "D1_2026",
       "games": [
         {
-          "id": "espn_sched_401884798",
-          "date": "2026-09-13",
-          "opp": "RB Leipzig",
-          "is_home": false,
-          "hts": 0,
-          "htc": 2,
-          "fts": 0,
-          "ftc": 5,
-          "own_odds": 8.0,
-          "cor_ft": 7,
-          "kickoff_utc": "2026-09-13T13:30Z",
-          "comp": "ger.1"
-        },
-        {
           "id": "espn_sched_401884785",
           "date": "2026-09-19",
           "opp": "FC Cologne",
@@ -12921,6 +12907,20 @@
           "fts": 1,
           "ftc": 3,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_D1_401884692",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T14:30Z",
+          "comp": "D1",
+          "opp": "Elversberg",
+          "is_home": false,
+          "hts": 0,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 1,
+          "own_odds": 4.5,
           "cor_ft": 0
         }
       ],
@@ -17573,20 +17573,6 @@
       "league": "D1_2026",
       "games": [
         {
-          "id": "espn_sched_401884794",
-          "date": "2026-09-12",
-          "opp": "Eintracht Frankfurt",
-          "is_home": true,
-          "hts": 0,
-          "htc": 2,
-          "fts": 1,
-          "ftc": 3,
-          "own_odds": 1.95,
-          "cor_ft": 4,
-          "kickoff_utc": "2026-09-12T13:30Z",
-          "comp": "ger.1"
-        },
-        {
           "id": "espn_sched_401884786",
           "date": "2026-09-19",
           "opp": "Borussia Mönchengladbach",
@@ -17738,6 +17724,20 @@
           "fts": 1,
           "ftc": 4,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_D1_401884695",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T14:30Z",
+          "comp": "D1",
+          "opp": "FC Koln",
+          "is_home": true,
+          "hts": 2,
+          "htc": 1,
+          "fts": 2,
+          "ftc": 2,
+          "own_odds": 2.15,
           "cor_ft": 0
         }
       ],
@@ -21453,20 +21453,6 @@
       "league": "D1_2026",
       "games": [
         {
-          "id": "espn_sched_401884799",
-          "date": "2026-09-12",
-          "opp": "Borussia Dortmund",
-          "is_home": false,
-          "hts": 0,
-          "htc": 1,
-          "fts": 0,
-          "ftc": 3,
-          "own_odds": 10.0,
-          "cor_ft": 3,
-          "kickoff_utc": "2026-09-12T13:30Z",
-          "comp": "ger.1"
-        },
-        {
           "id": "espn_sched_401884782",
           "date": "2026-09-20",
           "opp": "TSG Hoffenheim",
@@ -21618,6 +21604,20 @@
           "fts": 1,
           "ftc": 4,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_D1_401884696",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T14:30Z",
+          "comp": "D1",
+          "opp": "Augsburg",
+          "is_home": false,
+          "hts": 1,
+          "htc": 0,
+          "fts": 2,
+          "ftc": 3,
+          "own_odds": 5.25,
           "cor_ft": 0
         }
       ],
