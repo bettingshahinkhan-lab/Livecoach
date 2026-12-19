@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "Monster_Master_Backtest_v15.csv (2026-27 Season)",
-    "updated_utc": "2026-12-19T09:00:53Z",
+    "updated_utc": "2026-12-19T09:35:50Z",
     "leagues": [
       "E0_2026",
       "E1_2026",
@@ -16,7 +16,7 @@
       "SC0_2026",
       "G1_2026"
     ],
-    "teams_count": 304
+    "teams_count": 306
   },
   "teams": {
     "AEK": {
@@ -42677,6 +42677,270 @@
         }
       ],
       "last_espn_sync_utc": "2026-12-19T07:50:37Z"
+    },
+    "Melbourne City FC": {
+      "league": "AUS_2026",
+      "games": [
+        {
+          "id": "espn_sched_401892161",
+          "date": "2026-10-17",
+          "kickoff_utc": "2026-10-17T04:00Z",
+          "comp": "aus.1",
+          "opp": "Auckland FC",
+          "is_home": false,
+          "hts": 1,
+          "htc": 1,
+          "fts": 1,
+          "ftc": 3,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401892153",
+          "date": "2026-10-24",
+          "kickoff_utc": "2026-10-24T08:40Z",
+          "comp": "aus.1",
+          "opp": "Melbourne Victory",
+          "is_home": false,
+          "hts": 0,
+          "htc": 1,
+          "fts": 1,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401892148",
+          "date": "2026-10-31",
+          "kickoff_utc": "2026-10-31T06:00Z",
+          "comp": "aus.1",
+          "opp": "Sydney FC",
+          "is_home": true,
+          "hts": 0,
+          "htc": 1,
+          "fts": 2,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401892142",
+          "date": "2026-11-07",
+          "kickoff_utc": "2026-11-07T08:40Z",
+          "comp": "aus.1",
+          "opp": "Western Sydney Wanderers FC",
+          "is_home": true,
+          "hts": 1,
+          "htc": 1,
+          "fts": 2,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401892133",
+          "date": "2026-11-27",
+          "kickoff_utc": "2026-11-27T08:40Z",
+          "comp": "aus.1",
+          "opp": "Macarthur FC",
+          "is_home": false,
+          "hts": 0,
+          "htc": 2,
+          "fts": 0,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401892127",
+          "date": "2026-12-11",
+          "kickoff_utc": "2026-12-11T10:45Z",
+          "comp": "aus.1",
+          "opp": "Perth Glory FC",
+          "is_home": false,
+          "hts": 0,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        }
+      ],
+      "last_espn_sync_utc": "2026-12-19T09:35:50Z"
+    },
+    "Melbourne Victory": {
+      "league": "AUS_2026",
+      "games": [
+        {
+          "id": "espn_sched_401912800",
+          "date": "2026-10-14",
+          "kickoff_utc": "2026-10-14T07:45Z",
+          "comp": "afc.cup",
+          "opp": "FC Seoul",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 3,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401892158",
+          "date": "2026-10-18",
+          "kickoff_utc": "2026-10-18T02:00Z",
+          "comp": "aus.1",
+          "opp": "Wellington Phoenix",
+          "is_home": false,
+          "hts": 1,
+          "htc": 1,
+          "fts": 1,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401892153",
+          "date": "2026-10-24",
+          "kickoff_utc": "2026-10-24T08:40Z",
+          "comp": "aus.1",
+          "opp": "Melbourne City FC",
+          "is_home": true,
+          "hts": 1,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401912785",
+          "date": "2026-10-28",
+          "kickoff_utc": "2026-10-28T12:15Z",
+          "comp": "afc.cup",
+          "opp": "Persib Bandung",
+          "is_home": false,
+          "hts": 0,
+          "htc": 0,
+          "fts": 0,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401892146",
+          "date": "2026-11-01",
+          "kickoff_utc": "2026-11-01T04:00Z",
+          "comp": "aus.1",
+          "opp": "Central Coast Mariners FC",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401912769",
+          "date": "2026-11-04",
+          "kickoff_utc": "2026-11-04T07:45Z",
+          "comp": "afc.cup",
+          "opp": "Persib Bandung",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401892139",
+          "date": "2026-11-08",
+          "kickoff_utc": "2026-11-08T06:00Z",
+          "comp": "aus.1",
+          "opp": "Adelaide United FC",
+          "is_home": false,
+          "hts": 0,
+          "htc": 1,
+          "fts": 2,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401892137",
+          "date": "2026-11-21",
+          "kickoff_utc": "2026-11-21T04:00Z",
+          "comp": "aus.1",
+          "opp": "Auckland FC",
+          "is_home": false,
+          "hts": 1,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401912752",
+          "date": "2026-11-25",
+          "kickoff_utc": "2026-11-25T07:45Z",
+          "comp": "afc.cup",
+          "opp": "The Cong-Viettel FC",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 0,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401912738",
+          "date": "2026-12-02",
+          "kickoff_utc": "2026-12-02T10:00Z",
+          "comp": "afc.cup",
+          "opp": "FC Seoul",
+          "is_home": false,
+          "hts": 1,
+          "htc": 2,
+          "fts": 2,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401892129",
+          "date": "2026-12-06",
+          "kickoff_utc": "2026-12-06T06:00Z",
+          "comp": "aus.1",
+          "opp": "Sydney FC",
+          "is_home": false,
+          "hts": 2,
+          "htc": 0,
+          "fts": 2,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401892124",
+          "date": "2026-12-12",
+          "kickoff_utc": "2026-12-12T08:40Z",
+          "comp": "aus.1",
+          "opp": "Newcastle Jets",
+          "is_home": true,
+          "hts": 1,
+          "htc": 0,
+          "fts": 2,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        }
+      ],
+      "last_espn_sync_utc": "2026-12-19T09:35:50Z"
     }
   }
 }
