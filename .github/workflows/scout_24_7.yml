@@ -1,4 +1,4 @@
-name: HEAD COACH 24/7 Full-Tracker Scout (v4.2 Zero-API)
+name: HEAD COACH 24/7 Full-Tracker Scout (v4.6 Pro)
 
 on:
   schedule:
@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'Run mode (test = ping, demo = sample HT & FT cards, scout = live scan, stats = full Win-Rate report, sync = sync finished games)'
+        description: 'Run mode (test, demo, scout, stats, daily, sync)'
         required: true
         default: 'test'
         type: choice
@@ -15,6 +15,7 @@ on:
           - demo
           - scout
           - stats
+          - daily
           - sync
 
 permissions:
@@ -46,10 +47,10 @@ jobs:
           [ -f data/pending_matches.json ] || echo '{"pending": {}}' > data/pending_matches.json
           [ -f data/sent_alerts.json ] || echo '{"sent": {}}' > data/sent_alerts.json
           [ -f data/settled_history.json ] || echo '{"settled": []}' > data/settled_history.json
+          [ -f data/daily_report_state.json ] || echo '{"last_reported_irst_date": ""}' > data/daily_report_state.json
           [ -f data/live_backtest_dataset.csv ] || echo 'EventID,DateUTC,KickoffUTC,League,Home,Away,HT,FT,G2H,O05_Result,O15_Result,OddsH,OddsA,InvSum,EntryLight,HasOverConfirm,SH_Tier,DG_Rules,O15_Diamond,GR_Tier,GRT_Rules,G_Reasons,Red_Shields,AlertedHT,Shots1H,SOT1H,Corners1H,Red1H,Home7G_Range,Away7G_Range,Home7G,Away7G' > data/live_backtest_dataset.csv
 
-
-      - name: Run HEAD COACH v4.2 Autonomous Scout (Zero-API)
+      - name: Run HEAD COACH v4.6 Autonomous Scout (Zero-API)
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
@@ -60,13 +61,13 @@ jobs:
           echo "Running scout_agent.py --mode $MODE"
           python scout_agent.py --mode "$MODE"
 
-      - name: Persist Chronological CSV, Win Rates & Fresh 7G Cache
+      - name: Persist Chronological CSV, Win Rates & Daily Report State
         run: |
           git config user.name "HEAD COACH Scout Bot"
           git config user.email "bot@headcoach.local"
-          git add data/daily_odds_cache.json data/pending_matches.json data/settled_history.json data/live_backtest_dataset.csv data/sent_alerts.json data/team_history_7g.json
+          git add data/daily_odds_cache.json data/pending_matches.json data/settled_history.json data/live_backtest_dataset.csv data/sent_alerts.json data/team_history_7g.json data/daily_report_state.json
           if ! git diff --cached --quiet; then
-            git commit -m "data: live v4.2 scout, FT multi-light settlement & sorted CSV"
+            git commit -m "data: live v4.6 scout, FT settlement & daily state"
             git pull --rebase --autostash || true
             git push
           fi
