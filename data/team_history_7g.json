@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "Monster_Master_Backtest_v15.csv (2026-27 Season)",
-    "updated_utc": "2026-12-19T08:00:54Z",
+    "updated_utc": "2026-12-19T09:00:53Z",
     "leagues": [
       "E0_2026",
       "E1_2026",
@@ -41986,20 +41986,6 @@
       "league": "JPN_2026",
       "games": [
         {
-          "id": "espn_sched_401877567",
-          "date": "2026-10-24",
-          "kickoff_utc": "2026-10-24T07:00Z",
-          "comp": "jpn.1",
-          "opp": "Kyoto Sanga",
-          "is_home": true,
-          "hts": 1,
-          "htc": 1,
-          "fts": 2,
-          "ftc": 2,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
-        {
           "id": "espn_sched_401912632",
           "date": "2026-10-28",
           "kickoff_utc": "2026-10-28T10:00Z",
@@ -42152,6 +42138,20 @@
           "ftc": 0,
           "own_odds": 0.0,
           "cor_ft": 0
+        },
+        {
+          "id": "espn_JPN_401877494",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T07:00Z",
+          "comp": "JPN",
+          "opp": "Machida Zelvia",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 0,
+          "own_odds": 3.4,
+          "cor_ft": 0
         }
       ],
       "last_espn_sync_utc": "2026-12-19T07:50:37Z"
@@ -42159,20 +42159,6 @@
     "Machida Zelvia": {
       "league": "JPN_2026",
       "games": [
-        {
-          "id": "espn_sched_401877584",
-          "date": "2026-10-24",
-          "kickoff_utc": "2026-10-24T06:00Z",
-          "comp": "jpn.1",
-          "opp": "Vissel Kobe",
-          "is_home": false,
-          "hts": 0,
-          "htc": 0,
-          "fts": 0,
-          "ftc": 0,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
         {
           "id": "espn_sched_401912773",
           "date": "2026-10-29",
@@ -42326,6 +42312,20 @@
           "ftc": 1,
           "own_odds": 0.0,
           "cor_ft": 0
+        },
+        {
+          "id": "espn_JPN_401877494",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T07:00Z",
+          "comp": "JPN",
+          "opp": "Gamba Osaka",
+          "is_home": false,
+          "hts": 0,
+          "htc": 0,
+          "fts": 0,
+          "ftc": 1,
+          "own_odds": 2.2,
+          "cor_ft": 0
         }
       ],
       "last_espn_sync_utc": "2026-12-19T07:50:37Z"
@@ -42333,20 +42333,6 @@
     "Kawasaki Frontale": {
       "league": "JPN_2026",
       "games": [
-        {
-          "id": "espn_sched_401877622",
-          "date": "2026-09-19",
-          "kickoff_utc": "2026-09-19T09:00Z",
-          "comp": "jpn.1",
-          "opp": "Kashima Antlers",
-          "is_home": true,
-          "hts": 1,
-          "htc": 1,
-          "fts": 3,
-          "ftc": 3,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
         {
           "id": "espn_sched_401877608",
           "date": "2026-10-11",
@@ -42500,6 +42486,20 @@
           "ftc": 0,
           "own_odds": 0.0,
           "cor_ft": 0
+        },
+        {
+          "id": "espn_JPN_401877500",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T07:00Z",
+          "comp": "JPN",
+          "opp": "Kashiwa Reysol",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 4,
+          "ftc": 0,
+          "own_odds": 2.8,
+          "cor_ft": 0
         }
       ],
       "last_espn_sync_utc": "2026-12-19T07:50:37Z"
@@ -42507,20 +42507,6 @@
     "Kashiwa Reysol": {
       "league": "JPN_2026",
       "games": [
-        {
-          "id": "espn_sched_401877587",
-          "date": "2026-10-24",
-          "kickoff_utc": "2026-10-24T06:00Z",
-          "comp": "jpn.1",
-          "opp": "Kashima Antlers",
-          "is_home": false,
-          "hts": 2,
-          "htc": 1,
-          "fts": 3,
-          "ftc": 2,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
         {
           "id": "espn_sched_401912635",
           "date": "2026-10-27",
@@ -42673,6 +42659,20 @@
           "fts": 0,
           "ftc": 1,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_JPN_401877500",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T07:00Z",
+          "comp": "JPN",
+          "opp": "Kawasaki Frontale",
+          "is_home": false,
+          "hts": 0,
+          "htc": 0,
+          "fts": 0,
+          "ftc": 4,
+          "own_odds": 2.35,
           "cor_ft": 0
         }
       ],
