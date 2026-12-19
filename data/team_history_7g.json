@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "Monster_Master_Backtest_v15.csv (2026-27 Season)",
-    "updated_utc": "2026-12-19T17:05:31Z",
+    "updated_utc": "2026-12-19T17:15:35Z",
     "leagues": [
       "E0_2026",
       "E1_2026",
@@ -6116,20 +6116,6 @@
       "league": "SP1_2026",
       "games": [
         {
-          "id": "espn_sched_401883125",
-          "date": "2026-11-01",
-          "kickoff_utc": "2026-11-01T15:15Z",
-          "comp": "esp.2",
-          "opp": "Sporting Gijón",
-          "is_home": true,
-          "hts": 0,
-          "htc": 1,
-          "fts": 0,
-          "ftc": 2,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
-        {
           "id": "espn_sched_401883143",
           "date": "2026-11-07",
           "kickoff_utc": "2026-11-07T17:30Z",
@@ -6278,6 +6264,20 @@
           "own_odds": 2.83,
           "cor_ft": 0,
           "kickoff_utc": "2026-12-14T00:00:00Z"
+        },
+        {
+          "id": "espn_SP2_401883083",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T15:15Z",
+          "comp": "SP2",
+          "opp": "Eibar",
+          "is_home": true,
+          "hts": 0,
+          "htc": 1,
+          "fts": 0,
+          "ftc": 2,
+          "own_odds": 2.95,
+          "cor_ft": 0
         }
       ],
       "last_espn_sync_utc": "2026-12-19T16:05:30Z"
@@ -8955,20 +8955,6 @@
       "league": "SP1_2026",
       "games": [
         {
-          "id": "espn_sched_401882868",
-          "date": "2026-09-15",
-          "opp": "Rayo Vallecano",
-          "is_home": false,
-          "hts": 0,
-          "htc": 2,
-          "fts": 1,
-          "ftc": 2,
-          "own_odds": 3.1,
-          "cor_ft": 5,
-          "kickoff_utc": "2026-09-15T17:00Z",
-          "comp": "esp.1"
-        },
-        {
           "id": "espn_sched_401882862",
           "date": "2026-09-18",
           "opp": "Elche",
@@ -9121,6 +9107,20 @@
           "cor_ft": 0,
           "kickoff_utc": "2026-12-14T20:00Z",
           "comp": "esp.1"
+        },
+        {
+          "id": "espn_SP1_401882757",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T15:15Z",
+          "comp": "SP1",
+          "opp": "Valencia",
+          "is_home": false,
+          "hts": 2,
+          "htc": 0,
+          "fts": 2,
+          "ftc": 0,
+          "own_odds": 3.4,
+          "cor_ft": 0
         }
       ],
       "last_espn_sync_utc": "2026-12-19T16:10:34Z"
@@ -28592,20 +28592,6 @@
       "league": "SP1_2026",
       "games": [
         {
-          "id": "espn_sched_401882850",
-          "date": "2026-10-11",
-          "opp": "Racing Santander",
-          "is_home": false,
-          "hts": 1,
-          "htc": 1,
-          "fts": 2,
-          "ftc": 2,
-          "own_odds": 3.0,
-          "cor_ft": 3,
-          "kickoff_utc": "2026-10-11T19:00Z",
-          "comp": "esp.1"
-        },
-        {
           "id": "espn_sched_401882838",
           "date": "2026-10-17",
           "opp": "Athletic Club",
@@ -28757,6 +28743,20 @@
           "fts": 2,
           "ftc": 1,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_SP1_401882757",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T15:15Z",
+          "comp": "SP1",
+          "opp": "Espanol",
+          "is_home": true,
+          "hts": 0,
+          "htc": 2,
+          "fts": 0,
+          "ftc": 2,
+          "own_odds": 2.25,
           "cor_ft": 0
         }
       ],
@@ -59264,20 +59264,6 @@
       "league": "SP2_2026",
       "games": [
         {
-          "id": "espn_sched_401883182",
-          "date": "2026-10-12",
-          "kickoff_utc": "2026-10-12T16:30Z",
-          "comp": "esp.2",
-          "opp": "Real Oviedo",
-          "is_home": false,
-          "hts": 0,
-          "htc": 2,
-          "fts": 1,
-          "ftc": 3,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
-        {
           "id": "espn_sched_401883178",
           "date": "2026-10-17",
           "kickoff_utc": "2026-10-17T14:15Z",
@@ -59429,6 +59415,20 @@
           "fts": 0,
           "ftc": 0,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_SP2_401883083",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T15:15Z",
+          "comp": "SP2",
+          "opp": "Celta",
+          "is_home": false,
+          "hts": 1,
+          "htc": 0,
+          "fts": 2,
+          "ftc": 0,
+          "own_odds": 2.35,
           "cor_ft": 0
         }
       ],
