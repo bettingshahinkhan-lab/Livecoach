@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "Monster_Master_Backtest_v15.csv (2026-27 Season)",
-    "updated_utc": "2026-12-19T17:54:54Z",
+    "updated_utc": "2026-12-19T18:05:29Z",
     "leagues": [
       "E0_2026",
       "E1_2026",
@@ -16,7 +16,7 @@
       "SC0_2026",
       "G1_2026"
     ],
-    "teams_count": 392
+    "teams_count": 393
   },
   "teams": {
     "AEK": {
@@ -6411,7 +6411,7 @@
       "league": "B1_2026",
       "games": [
         {
-          "id": "csv_B1_2026_2026-08-23_Club_Brugge_Cercle_Brugge",
+          "id": "espn_sched_401879016",
           "date": "2026-08-23",
           "opp": "Club Brugge",
           "is_home": false,
@@ -6420,10 +6420,12 @@
           "fts": 0,
           "ftc": 1,
           "own_odds": 8.0,
-          "cor_ft": 4
+          "cor_ft": 4,
+          "kickoff_utc": "2026-08-23T16:30Z",
+          "comp": "bel.1"
         },
         {
-          "id": "csv_B1_2026_2026-08-29_Cercle_Brugge_Lommel_SK",
+          "id": "espn_sched_401879012",
           "date": "2026-08-29",
           "opp": "Lommel SK",
           "is_home": true,
@@ -6432,22 +6434,26 @@
           "fts": 0,
           "ftc": 1,
           "own_odds": 1.5,
-          "cor_ft": 9
+          "cor_ft": 9,
+          "kickoff_utc": "2026-08-29T18:45Z",
+          "comp": "bel.1"
         },
         {
-          "id": "csv_B1_2026_2026-09-06_Cercle_Brugge_Gent",
+          "id": "espn_sched_401879000",
           "date": "2026-09-06",
-          "opp": "Gent",
+          "opp": "KAA Gent",
           "is_home": true,
           "hts": 0,
           "htc": 1,
           "fts": 0,
           "ftc": 3,
           "own_odds": 2.75,
-          "cor_ft": 8
+          "cor_ft": 8,
+          "kickoff_utc": "2026-09-06T11:30Z",
+          "comp": "bel.1"
         },
         {
-          "id": "csv_B1_2026_2026-09-12_Oud-Heverlee_Leuven_Cercle_Brugge",
+          "id": "espn_sched_401878993",
           "date": "2026-09-12",
           "opp": "Oud-Heverlee Leuven",
           "is_home": false,
@@ -6456,22 +6462,26 @@
           "fts": 1,
           "ftc": 1,
           "own_odds": 2.5,
-          "cor_ft": 11
+          "cor_ft": 11,
+          "kickoff_utc": "2026-09-12T18:45Z",
+          "comp": "bel.1"
         },
         {
-          "id": "csv_B1_2026_2026-09-19_Charleroi_Cercle_Brugge",
+          "id": "espn_sched_401878985",
           "date": "2026-09-19",
-          "opp": "Charleroi",
+          "opp": "Royal Charleroi SC",
           "is_home": false,
           "hts": 1,
           "htc": 2,
           "fts": 2,
           "ftc": 3,
           "own_odds": 4.2,
-          "cor_ft": 2
+          "cor_ft": 2,
+          "kickoff_utc": "2026-09-19T16:15Z",
+          "comp": "bel.1"
         },
         {
-          "id": "csv_B1_2026_2026-10-10_Cercle_Brugge_Anderlecht",
+          "id": "espn_sched_401878977",
           "date": "2026-10-10",
           "opp": "Anderlecht",
           "is_home": true,
@@ -6480,22 +6490,26 @@
           "fts": 1,
           "ftc": 2,
           "own_odds": 3.5,
-          "cor_ft": 5
+          "cor_ft": 5,
+          "kickoff_utc": "2026-10-10T14:00Z",
+          "comp": "bel.1"
         },
         {
-          "id": "csv_B1_2026_2026-10-25_St._Gilloise_Cercle_Brugge",
+          "id": "espn_sched_401878961",
           "date": "2026-10-25",
-          "opp": "St. Gilloise",
+          "opp": "Union St.-Gilloise",
           "is_home": false,
           "hts": 1,
           "htc": 0,
           "fts": 2,
           "ftc": 5,
           "own_odds": 8.0,
-          "cor_ft": 1
+          "cor_ft": 1,
+          "kickoff_utc": "2026-10-25T18:15Z",
+          "comp": "bel.1"
         },
         {
-          "id": "csv_B1_2026_2026-11-01_Cercle_Brugge_Antwerp",
+          "id": "espn_sched_401878959",
           "date": "2026-11-01",
           "opp": "Antwerp",
           "is_home": true,
@@ -6504,10 +6518,12 @@
           "fts": 2,
           "ftc": 1,
           "own_odds": 1.91,
-          "cor_ft": 4
+          "cor_ft": 4,
+          "kickoff_utc": "2026-11-01T12:30Z",
+          "comp": "bel.1"
         },
         {
-          "id": "csv_B1_2026_2026-11-07_RAAL_La_Louviere_Cercle_Brugge",
+          "id": "espn_sched_401878948",
           "date": "2026-11-07",
           "opp": "RAAL La Louviere",
           "is_home": false,
@@ -6516,21 +6532,54 @@
           "fts": 1,
           "ftc": 0,
           "own_odds": 2.45,
-          "cor_ft": 2
+          "cor_ft": 2,
+          "kickoff_utc": "2026-11-07T19:45Z",
+          "comp": "bel.1"
         },
         {
-          "id": "csv_B1_2026_2026-11-20_Cercle_Brugge_Westerlo",
+          "id": "espn_sched_401878937",
           "date": "2026-11-20",
-          "opp": "Westerlo",
+          "opp": "KVC Westerlo",
           "is_home": true,
           "hts": 0,
           "htc": 0,
           "fts": 1,
           "ftc": 0,
           "own_odds": 1.91,
-          "cor_ft": 2
+          "cor_ft": 2,
+          "kickoff_utc": "2026-11-20T19:45Z",
+          "comp": "bel.1"
+        },
+        {
+          "id": "espn_sched_401878932",
+          "date": "2026-11-28",
+          "kickoff_utc": "2026-11-28T17:15Z",
+          "comp": "bel.1",
+          "opp": "KV Mechelen",
+          "is_home": true,
+          "hts": 2,
+          "htc": 1,
+          "fts": 3,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401878921",
+          "date": "2026-12-12",
+          "kickoff_utc": "2026-12-12T19:45Z",
+          "comp": "bel.1",
+          "opp": "Waasland-Beveren",
+          "is_home": false,
+          "hts": 0,
+          "htc": 1,
+          "fts": 0,
+          "ftc": 3,
+          "own_odds": 0.0,
+          "cor_ft": 0
         }
-      ]
+      ],
+      "last_espn_sync_utc": "2026-12-19T18:05:29Z"
     },
     "Charleroi": {
       "league": "B1_2026",
@@ -60227,6 +60276,180 @@
         }
       ],
       "last_espn_sync_utc": "2026-12-19T17:05:31Z"
+    },
+    "Zulte-Waregem": {
+      "league": "B1_2026",
+      "games": [
+        {
+          "id": "espn_sched_401879022",
+          "date": "2026-08-22",
+          "kickoff_utc": "2026-08-22T14:00Z",
+          "comp": "bel.1",
+          "opp": "Waasland-Beveren",
+          "is_home": true,
+          "hts": 2,
+          "htc": 0,
+          "fts": 4,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401879007",
+          "date": "2026-08-30",
+          "kickoff_utc": "2026-08-30T17:15Z",
+          "comp": "bel.1",
+          "opp": "KVC Westerlo",
+          "is_home": false,
+          "hts": 1,
+          "htc": 1,
+          "fts": 2,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401878999",
+          "date": "2026-09-06",
+          "kickoff_utc": "2026-09-06T14:00Z",
+          "comp": "bel.1",
+          "opp": "KV Kortrijk",
+          "is_home": false,
+          "hts": 0,
+          "htc": 0,
+          "fts": 2,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401878989",
+          "date": "2026-09-13",
+          "kickoff_utc": "2026-09-13T16:30Z",
+          "comp": "bel.1",
+          "opp": "Royal Charleroi SC",
+          "is_home": true,
+          "hts": 0,
+          "htc": 1,
+          "fts": 0,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401878984",
+          "date": "2026-09-19",
+          "kickoff_utc": "2026-09-19T18:45Z",
+          "comp": "bel.1",
+          "opp": "Anderlecht",
+          "is_home": false,
+          "hts": 0,
+          "htc": 1,
+          "fts": 0,
+          "ftc": 3,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401878974",
+          "date": "2026-10-10",
+          "kickoff_utc": "2026-10-10T18:45Z",
+          "comp": "bel.1",
+          "opp": "KAA Gent",
+          "is_home": true,
+          "hts": 0,
+          "htc": 1,
+          "fts": 0,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401878966",
+          "date": "2026-10-24",
+          "kickoff_utc": "2026-10-24T18:45Z",
+          "comp": "bel.1",
+          "opp": "RAAL La Louvière",
+          "is_home": false,
+          "hts": 0,
+          "htc": 1,
+          "fts": 0,
+          "ftc": 3,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401878956",
+          "date": "2026-10-30",
+          "kickoff_utc": "2026-10-30T19:45Z",
+          "comp": "bel.1",
+          "opp": "Club Brugge",
+          "is_home": true,
+          "hts": 1,
+          "htc": 4,
+          "fts": 2,
+          "ftc": 4,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401878944",
+          "date": "2026-11-08",
+          "kickoff_utc": "2026-11-08T18:15Z",
+          "comp": "bel.1",
+          "opp": "Sint-Truidense",
+          "is_home": false,
+          "hts": 1,
+          "htc": 2,
+          "fts": 1,
+          "ftc": 4,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401878938",
+          "date": "2026-11-21",
+          "kickoff_utc": "2026-11-21T19:45Z",
+          "comp": "bel.1",
+          "opp": "Antwerp",
+          "is_home": true,
+          "hts": 0,
+          "htc": 2,
+          "fts": 2,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401878931",
+          "date": "2026-11-28",
+          "kickoff_utc": "2026-11-28T19:45Z",
+          "comp": "bel.1",
+          "opp": "Lommel SK",
+          "is_home": false,
+          "hts": 0,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401878920",
+          "date": "2026-12-12",
+          "kickoff_utc": "2026-12-12T19:45Z",
+          "comp": "bel.1",
+          "opp": "Standard Liege",
+          "is_home": true,
+          "hts": 3,
+          "htc": 1,
+          "fts": 4,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        }
+      ],
+      "last_espn_sync_utc": "2026-12-19T18:05:29Z"
     }
   }
 }
