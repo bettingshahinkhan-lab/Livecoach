@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "Monster_Master_Backtest_v15.csv (2026-27 Season)",
-    "updated_utc": "2026-12-19T09:35:50Z",
+    "updated_utc": "2026-12-19T10:40:35Z",
     "leagues": [
       "E0_2026",
       "E1_2026",
@@ -42764,6 +42764,20 @@
           "ftc": 0,
           "own_odds": 0.0,
           "cor_ft": 0
+        },
+        {
+          "id": "espn_AUS_401892119",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T08:40Z",
+          "comp": "AUS",
+          "opp": "Melbourne Victory",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 0,
+          "ftc": 0,
+          "own_odds": 2.25,
+          "cor_ft": 0
         }
       ],
       "last_espn_sync_utc": "2026-12-19T09:35:50Z"
@@ -42771,20 +42785,6 @@
     "Melbourne Victory": {
       "league": "AUS_2026",
       "games": [
-        {
-          "id": "espn_sched_401912800",
-          "date": "2026-10-14",
-          "kickoff_utc": "2026-10-14T07:45Z",
-          "comp": "afc.cup",
-          "opp": "FC Seoul",
-          "is_home": true,
-          "hts": 0,
-          "htc": 0,
-          "fts": 3,
-          "ftc": 0,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
         {
           "id": "espn_sched_401892158",
           "date": "2026-10-18",
@@ -42937,6 +42937,20 @@
           "fts": 2,
           "ftc": 1,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_AUS_401892119",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T08:40Z",
+          "comp": "AUS",
+          "opp": "Melbourne City FC",
+          "is_home": false,
+          "hts": 0,
+          "htc": 0,
+          "fts": 0,
+          "ftc": 0,
+          "own_odds": 3.05,
           "cor_ft": 0
         }
       ],
