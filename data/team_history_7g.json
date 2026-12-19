@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "Monster_Master_Backtest_v15.csv (2026-27 Season)",
-    "updated_utc": "2026-12-19T16:55:31Z",
+    "updated_utc": "2026-12-19T17:00:54Z",
     "leagues": [
       "E0_2026",
       "E1_2026",
@@ -8009,20 +8009,6 @@
       "league": "SC0_2026",
       "games": [
         {
-          "id": "espn_sched_401878380",
-          "date": "2026-09-19",
-          "opp": "Motherwell",
-          "is_home": true,
-          "hts": 2,
-          "htc": 1,
-          "fts": 2,
-          "ftc": 1,
-          "own_odds": 3.0,
-          "cor_ft": 9,
-          "kickoff_utc": "2026-09-19T14:00Z",
-          "comp": "sco.1"
-        },
-        {
           "id": "espn_sched_401878372",
           "date": "2026-10-10",
           "opp": "Falkirk",
@@ -8174,6 +8160,20 @@
           "fts": 1,
           "ftc": 3,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_SC0_401878305",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T15:00Z",
+          "comp": "SC0",
+          "opp": "Motherwell",
+          "is_home": false,
+          "hts": 0,
+          "htc": 1,
+          "fts": 0,
+          "ftc": 2,
+          "own_odds": 3.85,
           "cor_ft": 0
         }
       ],
@@ -13626,20 +13626,6 @@
       "league": "E0_2026",
       "games": [
         {
-          "id": "espn_sched_401879283",
-          "date": "2026-09-12",
-          "opp": "Chelsea",
-          "is_home": false,
-          "hts": 2,
-          "htc": 1,
-          "fts": 2,
-          "ftc": 2,
-          "own_odds": 11.0,
-          "cor_ft": 4,
-          "kickoff_utc": "2026-09-12T14:00Z",
-          "comp": "eng.1"
-        },
-        {
           "id": "espn_sched_401879271",
           "date": "2026-09-19",
           "opp": "Newcastle United",
@@ -13791,6 +13777,20 @@
           "fts": 2,
           "ftc": 0,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_E0_401879199",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T15:00Z",
+          "comp": "E0",
+          "opp": "Man City",
+          "is_home": false,
+          "hts": 0,
+          "htc": 1,
+          "fts": 1,
+          "ftc": 2,
+          "own_odds": 12.0,
           "cor_ft": 0
         }
       ],
@@ -17970,20 +17970,6 @@
       "league": "E0_2026",
       "games": [
         {
-          "id": "espn_sched_401921834",
-          "date": "2026-10-28",
-          "kickoff_utc": "2026-10-28T19:30Z",
-          "comp": "eng.league_cup",
-          "opp": "Brighton & Hove Albion",
-          "is_home": true,
-          "hts": 1,
-          "htc": 1,
-          "fts": 2,
-          "ftc": 2,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
-        {
           "id": "espn_sched_401879245",
           "date": "2026-10-31",
           "opp": "Brighton & Hove Albion",
@@ -18135,6 +18121,20 @@
           "fts": 5,
           "ftc": 0,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_E0_401879199",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T15:00Z",
+          "comp": "E0",
+          "opp": "Hull",
+          "is_home": true,
+          "hts": 1,
+          "htc": 0,
+          "fts": 2,
+          "ftc": 1,
+          "own_odds": 1.2,
           "cor_ft": 0
         }
       ],
@@ -19622,20 +19622,6 @@
       "league": "SC0_2026",
       "games": [
         {
-          "id": "espn_sched_401878380",
-          "date": "2026-09-19",
-          "opp": "Dundee",
-          "is_home": false,
-          "hts": 1,
-          "htc": 2,
-          "fts": 1,
-          "ftc": 2,
-          "own_odds": 2.25,
-          "cor_ft": 9,
-          "kickoff_utc": "2026-09-19T14:00Z",
-          "comp": "sco.1"
-        },
-        {
           "id": "espn_sched_401878370",
           "date": "2026-10-11",
           "opp": "Celtic",
@@ -19787,6 +19773,20 @@
           "fts": 0,
           "ftc": 3,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_SC0_401878305",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T15:00Z",
+          "comp": "SC0",
+          "opp": "Dundee",
+          "is_home": true,
+          "hts": 1,
+          "htc": 0,
+          "fts": 2,
+          "ftc": 0,
+          "own_odds": 1.87,
           "cor_ft": 0
         }
       ],
@@ -20470,20 +20470,6 @@
       "league": "E1_2026",
       "games": [
         {
-          "id": "espn_sched_401880223",
-          "date": "2026-10-14",
-          "opp": "Southampton",
-          "is_home": true,
-          "hts": 0,
-          "htc": 0,
-          "fts": 0,
-          "ftc": 1,
-          "own_odds": 2.4,
-          "cor_ft": 5,
-          "kickoff_utc": "2026-10-14T18:45Z",
-          "comp": "eng.2"
-        },
-        {
           "id": "espn_sched_401880214",
           "date": "2026-10-17",
           "opp": "Portsmouth",
@@ -20635,6 +20621,20 @@
           "fts": 2,
           "ftc": 2,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_E1_401880082",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T15:00Z",
+          "comp": "E1",
+          "opp": "Wolves",
+          "is_home": true,
+          "hts": 1,
+          "htc": 1,
+          "fts": 3,
+          "ftc": 1,
+          "own_odds": 3.3,
           "cor_ft": 0
         }
       ],
@@ -30309,20 +30309,6 @@
       "league": "E1_2026",
       "games": [
         {
-          "id": "espn_sched_401880218",
-          "date": "2026-10-16",
-          "opp": "Burnley",
-          "is_home": false,
-          "hts": 1,
-          "htc": 1,
-          "fts": 2,
-          "ftc": 1,
-          "own_odds": 2.15,
-          "cor_ft": 6,
-          "kickoff_utc": "2026-10-16T19:00Z",
-          "comp": "eng.2"
-        },
-        {
           "id": "espn_sched_401880277",
           "date": "2026-10-20",
           "opp": "Portsmouth",
@@ -30474,6 +30460,20 @@
           "fts": 1,
           "ftc": 1,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_E1_401880082",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T15:00Z",
+          "comp": "E1",
+          "opp": "Norwich",
+          "is_home": false,
+          "hts": 1,
+          "htc": 1,
+          "fts": 1,
+          "ftc": 3,
+          "own_odds": 2.15,
           "cor_ft": 0
         }
       ],
@@ -35226,20 +35226,6 @@
       "league": "E3_2026",
       "games": [
         {
-          "id": "espn_sched_401906339",
-          "date": "2026-11-10",
-          "kickoff_utc": "2026-11-10T19:30Z",
-          "comp": "eng.trophy",
-          "opp": "York City",
-          "is_home": true,
-          "hts": 1,
-          "htc": 0,
-          "fts": 4,
-          "ftc": 0,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
-        {
           "id": "espn_sched_401881268",
           "date": "2026-11-14",
           "kickoff_utc": "2026-11-14T15:00Z",
@@ -35391,6 +35377,20 @@
           "fts": 1,
           "ftc": 1,
           "own_odds": 2.1,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_E2_401880058",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T15:00Z",
+          "comp": "E2",
+          "opp": "Bromley",
+          "is_home": false,
+          "hts": 1,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 0,
+          "own_odds": 1.77,
           "cor_ft": 0
         }
       ],
@@ -52652,20 +52652,6 @@
       "league": "E2_2026",
       "games": [
         {
-          "id": "espn_sched_401880793",
-          "date": "2026-10-17",
-          "kickoff_utc": "2026-10-17T14:00Z",
-          "comp": "eng.3",
-          "opp": "Stockport County",
-          "is_home": false,
-          "hts": 0,
-          "htc": 1,
-          "fts": 0,
-          "ftc": 1,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
-        {
           "id": "espn_sched_401880788",
           "date": "2026-10-20",
           "kickoff_utc": "2026-10-20T18:45Z",
@@ -52817,6 +52803,20 @@
           "fts": 1,
           "ftc": 1,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_E2_401880058",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T15:00Z",
+          "comp": "E2",
+          "opp": "Salford City",
+          "is_home": true,
+          "hts": 0,
+          "htc": 1,
+          "fts": 0,
+          "ftc": 1,
+          "own_odds": 4.3,
           "cor_ft": 0
         }
       ],
@@ -53696,20 +53696,6 @@
       "league": "E2_2026",
       "games": [
         {
-          "id": "espn_sched_401880770",
-          "date": "2026-10-24",
-          "kickoff_utc": "2026-10-24T14:00Z",
-          "comp": "eng.3",
-          "opp": "Notts County",
-          "is_home": false,
-          "hts": 0,
-          "htc": 1,
-          "fts": 1,
-          "ftc": 1,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
-        {
           "id": "espn_sched_401880819",
           "date": "2026-10-27",
           "kickoff_utc": "2026-10-27T19:45Z",
@@ -53862,6 +53848,20 @@
           "ftc": 1,
           "own_odds": 0.0,
           "cor_ft": 0
+        },
+        {
+          "id": "espn_E2_401880052",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T15:00Z",
+          "comp": "E2",
+          "opp": "Milton Keynes Dons",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 2,
+          "ftc": 0,
+          "own_odds": 1.67,
+          "cor_ft": 0
         }
       ],
       "last_espn_sync_utc": "2026-12-19T15:50:33Z"
@@ -53869,20 +53869,6 @@
     "Milton Keynes Dons": {
       "league": "E2_2026",
       "games": [
-        {
-          "id": "espn_sched_401880832",
-          "date": "2026-10-27",
-          "kickoff_utc": "2026-10-27T19:45Z",
-          "comp": "eng.3",
-          "opp": "Bromley",
-          "is_home": true,
-          "hts": 1,
-          "htc": 1,
-          "fts": 4,
-          "ftc": 1,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
         {
           "id": "espn_sched_401880761",
           "date": "2026-10-31",
@@ -54035,6 +54021,20 @@
           "fts": 1,
           "ftc": 1,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_E2_401880052",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T15:00Z",
+          "comp": "E2",
+          "opp": "Stockport County",
+          "is_home": false,
+          "hts": 0,
+          "htc": 0,
+          "fts": 0,
+          "ftc": 2,
+          "own_odds": 4.6,
           "cor_ft": 0
         }
       ],
@@ -54392,20 +54392,6 @@
       "league": "E2_2026",
       "games": [
         {
-          "id": "espn_sched_401880803",
-          "date": "2026-10-10",
-          "kickoff_utc": "2026-10-10T14:00Z",
-          "comp": "eng.3",
-          "opp": "Luton Town",
-          "is_home": true,
-          "hts": 0,
-          "htc": 2,
-          "fts": 1,
-          "ftc": 4,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
-        {
           "id": "espn_sched_401880791",
           "date": "2026-10-17",
           "kickoff_utc": "2026-10-17T14:00Z",
@@ -54558,6 +54544,20 @@
           "ftc": 0,
           "own_odds": 0.0,
           "cor_ft": 0
+        },
+        {
+          "id": "espn_E2_401880050",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T15:00Z",
+          "comp": "E2",
+          "opp": "Doncaster Rovers",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 0,
+          "ftc": 1,
+          "own_odds": 1.95,
+          "cor_ft": 0
         }
       ],
       "last_espn_sync_utc": "2026-12-19T15:50:33Z"
@@ -54565,20 +54565,6 @@
     "Doncaster Rovers": {
       "league": "E2_2026",
       "games": [
-        {
-          "id": "espn_sched_401880785",
-          "date": "2026-10-20",
-          "kickoff_utc": "2026-10-20T18:45Z",
-          "comp": "eng.3",
-          "opp": "Stockport County",
-          "is_home": true,
-          "hts": 0,
-          "htc": 0,
-          "fts": 0,
-          "ftc": 2,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
         {
           "id": "espn_sched_401880773",
           "date": "2026-10-24",
@@ -54732,6 +54718,20 @@
           "ftc": 0,
           "own_odds": 0.0,
           "cor_ft": 0
+        },
+        {
+          "id": "espn_E2_401880050",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T15:00Z",
+          "comp": "E2",
+          "opp": "Wycombe Wanderers",
+          "is_home": false,
+          "hts": 0,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 0,
+          "own_odds": 3.5,
+          "cor_ft": 0
         }
       ],
       "last_espn_sync_utc": "2026-12-19T15:50:33Z"
@@ -54739,20 +54739,6 @@
     "Accrington Stanley": {
       "league": "E3_2026",
       "games": [
-        {
-          "id": "espn_sched_401881324",
-          "date": "2026-10-17",
-          "kickoff_utc": "2026-10-17T14:00Z",
-          "comp": "eng.4",
-          "opp": "Gillingham",
-          "is_home": true,
-          "hts": 2,
-          "htc": 1,
-          "fts": 3,
-          "ftc": 1,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
         {
           "id": "espn_sched_401881301",
           "date": "2026-10-20",
@@ -54906,6 +54892,20 @@
           "ftc": 0,
           "own_odds": 0.0,
           "cor_ft": 0
+        },
+        {
+          "id": "espn_E3_401881216",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T15:00Z",
+          "comp": "E3",
+          "opp": "Chesterfield",
+          "is_home": true,
+          "hts": 2,
+          "htc": 0,
+          "fts": 3,
+          "ftc": 1,
+          "own_odds": 3.6,
+          "cor_ft": 0
         }
       ],
       "last_espn_sync_utc": "2026-12-19T15:50:33Z"
@@ -54913,20 +54913,6 @@
     "Chesterfield": {
       "league": "E3_2026",
       "games": [
-        {
-          "id": "espn_sched_401881309",
-          "date": "2026-10-20",
-          "kickoff_utc": "2026-10-20T18:45Z",
-          "comp": "eng.4",
-          "opp": "Colchester United",
-          "is_home": true,
-          "hts": 1,
-          "htc": 0,
-          "fts": 1,
-          "ftc": 1,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
         {
           "id": "espn_sched_401881297",
           "date": "2026-10-24",
@@ -55079,6 +55065,20 @@
           "fts": 1,
           "ftc": 0,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_E3_401881216",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T15:00Z",
+          "comp": "E3",
+          "opp": "Accrington Stanley",
+          "is_home": false,
+          "hts": 0,
+          "htc": 2,
+          "fts": 1,
+          "ftc": 3,
+          "own_odds": 2.0,
           "cor_ft": 0
         }
       ],
@@ -57176,20 +57176,6 @@
       "league": "E3_2026",
       "games": [
         {
-          "id": "espn_sched_401906348",
-          "date": "2026-10-13",
-          "kickoff_utc": "2026-10-13T18:00Z",
-          "comp": "eng.trophy",
-          "opp": "Fulham U21",
-          "is_home": true,
-          "hts": 3,
-          "htc": 0,
-          "fts": 3,
-          "ftc": 2,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
-        {
           "id": "espn_sched_401881314",
           "date": "2026-10-17",
           "kickoff_utc": "2026-10-17T14:00Z",
@@ -57342,6 +57328,20 @@
           "ftc": 0,
           "own_odds": 0.0,
           "cor_ft": 0
+        },
+        {
+          "id": "espn_E3_401881206",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T15:00Z",
+          "comp": "E3",
+          "opp": "Shrewsbury Town",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 2,
+          "own_odds": 1.77,
+          "cor_ft": 0
         }
       ],
       "last_espn_sync_utc": "2026-12-19T15:50:33Z"
@@ -57349,20 +57349,6 @@
     "Shrewsbury Town": {
       "league": "E3_2026",
       "games": [
-        {
-          "id": "espn_sched_401881315",
-          "date": "2026-10-17",
-          "kickoff_utc": "2026-10-17T11:30Z",
-          "comp": "eng.4",
-          "opp": "Bristol Rovers",
-          "is_home": true,
-          "hts": 0,
-          "htc": 0,
-          "fts": 1,
-          "ftc": 0,
-          "own_odds": 0.0,
-          "cor_ft": 0
-        },
         {
           "id": "espn_sched_401881308",
           "date": "2026-10-20",
@@ -57515,6 +57501,20 @@
           "fts": 2,
           "ftc": 3,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_E3_401881206",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T15:00Z",
+          "comp": "E3",
+          "opp": "Walsall",
+          "is_home": false,
+          "hts": 0,
+          "htc": 0,
+          "fts": 2,
+          "ftc": 1,
+          "own_odds": 4.3,
           "cor_ft": 0
         }
       ],
