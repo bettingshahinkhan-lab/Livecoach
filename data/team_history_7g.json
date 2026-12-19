@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "Monster_Master_Backtest_v15.csv (2026-27 Season)",
-    "updated_utc": "2026-12-19T16:25:33Z",
+    "updated_utc": "2026-12-19T16:30:58Z",
     "leagues": [
       "E0_2026",
       "E1_2026",
@@ -8308,20 +8308,6 @@
       "league": "D1_2026",
       "games": [
         {
-          "id": "espn_sched_401884787",
-          "date": "2026-09-19",
-          "opp": "SC Freiburg",
-          "is_home": true,
-          "hts": 2,
-          "htc": 1,
-          "fts": 2,
-          "ftc": 2,
-          "own_odds": 2.4,
-          "cor_ft": 3,
-          "kickoff_utc": "2026-09-19T13:30Z",
-          "comp": "ger.1"
-        },
-        {
           "id": "espn_sched_401884780",
           "date": "2026-10-10",
           "opp": "RB Leipzig",
@@ -8473,6 +8459,20 @@
           "fts": 2,
           "ftc": 2,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_D1_401884698",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T14:30Z",
+          "comp": "D1",
+          "opp": "Leverkusen",
+          "is_home": false,
+          "hts": 0,
+          "htc": 1,
+          "fts": 1,
+          "ftc": 4,
+          "own_odds": 5.75,
           "cor_ft": 0
         }
       ],
@@ -16524,20 +16524,6 @@
       "league": "D1_2026",
       "games": [
         {
-          "id": "espn_sched_401884760",
-          "date": "2026-10-25",
-          "opp": "TSG Hoffenheim",
-          "is_home": false,
-          "hts": 0,
-          "htc": 0,
-          "fts": 0,
-          "ftc": 3,
-          "own_odds": 2.3,
-          "cor_ft": 3,
-          "kickoff_utc": "2026-10-25T14:30Z",
-          "comp": "ger.1"
-        },
-        {
           "id": "espn_sched_401917033",
           "date": "2026-10-28",
           "kickoff_utc": "2026-10-28T19:45Z",
@@ -16690,6 +16676,20 @@
           "cor_ft": 0,
           "kickoff_utc": "2026-12-13T18:30Z",
           "comp": "ger.1"
+        },
+        {
+          "id": "espn_D1_401884698",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T14:30Z",
+          "comp": "D1",
+          "opp": "Ein Frankfurt",
+          "is_home": true,
+          "hts": 1,
+          "htc": 0,
+          "fts": 4,
+          "ftc": 1,
+          "own_odds": 1.4,
+          "cor_ft": 0
         }
       ],
       "last_espn_sync_utc": "2026-12-19T15:20:32Z"

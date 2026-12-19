@@ -3645,6 +3645,58 @@
       "o05_win": true,
       "o15_win": true,
       "settled_utc": "2026-12-19T16:25:33Z"
+    },
+    {
+      "event_id": "401884698",
+      "league_code": "D1",
+      "league_name_fa": "بوندس‌لیگا آلمان",
+      "espn_slug": "ger.1",
+      "date_utc": "2026-12-19",
+      "kickoff_utc": "2026-12-19T14:30Z",
+      "evaluated_utc": "2026-12-19T15:20:32Z",
+      "home_name": "Bayer Leverkusen",
+      "away_name": "Eintracht Frankfurt",
+      "lh": 1,
+      "la": 0,
+      "oh": 1.4,
+      "oa": 5.75,
+      "inv_sum": 0.888,
+      "odds_source": "espn_closing_prematch",
+      "signal_grade": "TITANIUM_DUAL",
+      "has_over_confirm": true,
+      "is_titanium": true,
+      "is_dual_green": true,
+      "is_red_shield": false,
+      "sh_tier": "TITANIUM",
+      "dg_rules": [
+        "DG06"
+      ],
+      "o15_diamond": false,
+      "gr_tier": "TITANIUM",
+      "grt_rules": [
+        "GRT04"
+      ],
+      "g_reasons": [],
+      "red_shields": [],
+      "was_alerted": true,
+      "shots_h": 4,
+      "shots_a": 5,
+      "sot_h": 2,
+      "sot_a": 0,
+      "corners_h": 3,
+      "corners_a": 2,
+      "red_h": 0,
+      "red_a": 0,
+      "home_7g_range": "2026-11-21..2026-12-13 (7G)",
+      "away_7g_range": "2026-11-01..2026-12-12 (7G)",
+      "home_7g": "1030 1040 0131 1245 0121 2020 1040",
+      "away_7g": "1122 1121 1052 1122 1010 1122 1131",
+      "fth": 4,
+      "fta": 1,
+      "g2h": 4,
+      "o05_win": true,
+      "o15_win": true,
+      "settled_utc": "2026-12-19T16:30:58Z"
     }
   ]
 }
