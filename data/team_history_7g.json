@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "Monster_Master_Backtest_v15.csv (2026-27 Season)",
-    "updated_utc": "2026-12-19T17:30:45Z",
+    "updated_utc": "2026-12-19T17:54:54Z",
     "leagues": [
       "E0_2026",
       "E1_2026",
@@ -739,20 +739,6 @@
       "league": "T1_2026",
       "games": [
         {
-          "id": "espn_sched_401888303",
-          "date": "2026-09-07",
-          "opp": "Caykur Rizespor",
-          "is_home": false,
-          "hts": 0,
-          "htc": 0,
-          "fts": 1,
-          "ftc": 0,
-          "own_odds": 4.1,
-          "cor_ft": 7,
-          "kickoff_utc": "2026-09-07T17:00Z",
-          "comp": "tur.1"
-        },
-        {
           "id": "espn_sched_401888296",
           "date": "2026-09-12",
           "opp": "Goztepe",
@@ -904,6 +890,20 @@
           "fts": 1,
           "ftc": 2,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_T1_401888216",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T16:00Z",
+          "comp": "T1",
+          "opp": "Galatasaray",
+          "is_home": false,
+          "hts": 0,
+          "htc": 1,
+          "fts": 1,
+          "ftc": 1,
+          "own_odds": 11.0,
           "cor_ft": 0
         }
       ],
@@ -7036,67 +7036,7 @@
       "league": "I1_2026",
       "games": [
         {
-          "id": "csv_I1_2026_2026-09-04_Genoa_Como",
-          "date": "2026-09-04",
-          "opp": "Genoa",
-          "is_home": false,
-          "hts": 3,
-          "htc": 1,
-          "fts": 4,
-          "ftc": 1,
-          "own_odds": 1.75,
-          "cor_ft": 4
-        },
-        {
-          "id": "csv_I1_2026_2026-09-14_Como_Parma",
-          "date": "2026-09-14",
-          "opp": "Parma",
-          "is_home": true,
-          "hts": 1,
-          "htc": 0,
-          "fts": 2,
-          "ftc": 1,
-          "own_odds": 1.22,
-          "cor_ft": 11
-        },
-        {
-          "id": "csv_I1_2026_2026-09-20_Frosinone_Como",
-          "date": "2026-09-20",
-          "opp": "Frosinone",
-          "is_home": false,
-          "hts": 0,
-          "htc": 2,
-          "fts": 0,
-          "ftc": 2,
-          "own_odds": 1.5,
-          "cor_ft": 8
-        },
-        {
-          "id": "csv_I1_2026_2026-10-11_Como_Roma",
-          "date": "2026-10-11",
-          "opp": "Roma",
-          "is_home": true,
-          "hts": 0,
-          "htc": 0,
-          "fts": 0,
-          "ftc": 0,
-          "own_odds": 2.6,
-          "cor_ft": 6
-        },
-        {
-          "id": "csv_I1_2026_2026-10-18_Fiorentina_Como",
-          "date": "2026-10-18",
-          "opp": "Fiorentina",
-          "is_home": false,
-          "hts": 2,
-          "htc": 1,
-          "fts": 3,
-          "ftc": 1,
-          "own_odds": 2.05,
-          "cor_ft": 5
-        },
-        {
-          "id": "csv_I1_2026_2026-10-24_Como_Sassuolo",
+          "id": "espn_sched_401874961",
           "date": "2026-10-24",
           "opp": "Sassuolo",
           "is_home": true,
@@ -7105,10 +7045,12 @@
           "fts": 2,
           "ftc": 0,
           "own_odds": 1.5,
-          "cor_ft": 6
+          "cor_ft": 6,
+          "kickoff_utc": "2026-10-24T13:00Z",
+          "comp": "ita.1"
         },
         {
-          "id": "csv_I1_2026_2026-10-27_Torino_Como",
+          "id": "espn_sched_401874786",
           "date": "2026-10-27",
           "opp": "Torino",
           "is_home": false,
@@ -7117,10 +7059,12 @@
           "fts": 3,
           "ftc": 1,
           "own_odds": 1.75,
-          "cor_ft": 6
+          "cor_ft": 6,
+          "kickoff_utc": "2026-10-27T19:45Z",
+          "comp": "ita.1"
         },
         {
-          "id": "csv_I1_2026_2026-11-01_Como_Venezia",
+          "id": "espn_sched_401875002",
           "date": "2026-11-01",
           "opp": "Venezia",
           "is_home": true,
@@ -7129,22 +7073,40 @@
           "fts": 1,
           "ftc": 0,
           "own_odds": 1.3,
-          "cor_ft": 8
+          "cor_ft": 8,
+          "kickoff_utc": "2026-11-01T11:30Z",
+          "comp": "ita.1"
         },
         {
-          "id": "csv_I1_2026_2026-11-08_Inter_Como",
+          "id": "espn_sched_401915305",
+          "date": "2026-11-04",
+          "kickoff_utc": "2026-11-04T20:00Z",
+          "comp": "uefa.champions",
+          "opp": "Lens",
+          "is_home": false,
+          "hts": 3,
+          "htc": 0,
+          "fts": 9,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401874808",
           "date": "2026-11-08",
-          "opp": "Inter",
+          "opp": "Internazionale",
           "is_home": false,
           "hts": 0,
           "htc": 2,
           "fts": 0,
           "ftc": 2,
           "own_odds": 3.4,
-          "cor_ft": 2
+          "cor_ft": 2,
+          "kickoff_utc": "2026-11-08T17:00Z",
+          "comp": "ita.1"
         },
         {
-          "id": "csv_I1_2026_2026-11-21_Como_Cagliari",
+          "id": "espn_sched_401875056",
           "date": "2026-11-21",
           "opp": "Cagliari",
           "is_home": true,
@@ -7153,9 +7115,96 @@
           "fts": 2,
           "ftc": 0,
           "own_odds": 1.27,
-          "cor_ft": 3
+          "cor_ft": 3,
+          "kickoff_utc": "2026-11-21T14:00Z",
+          "comp": "ita.1"
+        },
+        {
+          "id": "espn_sched_401915296",
+          "date": "2026-11-24",
+          "kickoff_utc": "2026-11-24T20:00Z",
+          "comp": "uefa.champions",
+          "opp": "AEK Athens",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401874994",
+          "date": "2026-11-29",
+          "kickoff_utc": "2026-11-29T19:45Z",
+          "comp": "ita.1",
+          "opp": "Juventus",
+          "is_home": true,
+          "hts": 1,
+          "htc": 0,
+          "fts": 3,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401912495",
+          "date": "2026-12-02",
+          "kickoff_utc": "2026-12-02T20:00Z",
+          "comp": "ita.coppa_italia",
+          "opp": "Cremonese",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 0,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401874975",
+          "date": "2026-12-05",
+          "kickoff_utc": "2026-12-05T14:00Z",
+          "comp": "ita.1",
+          "opp": "Monza",
+          "is_home": false,
+          "hts": 0,
+          "htc": 1,
+          "fts": 0,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401915283",
+          "date": "2026-12-09",
+          "kickoff_utc": "2026-12-09T17:45Z",
+          "comp": "uefa.champions",
+          "opp": "Real Betis",
+          "is_home": false,
+          "hts": 0,
+          "htc": 0,
+          "fts": 0,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401874821",
+          "date": "2026-12-12",
+          "kickoff_utc": "2026-12-12T19:45Z",
+          "comp": "ita.1",
+          "opp": "Bologna",
+          "is_home": true,
+          "hts": 0,
+          "htc": 1,
+          "fts": 2,
+          "ftc": 1,
+          "own_odds": 0.0,
+          "cor_ft": 0
         }
-      ]
+      ],
+      "last_espn_sync_utc": "2026-12-19T17:54:54Z"
     },
     "Corum": {
       "league": "T1_2026",
@@ -11284,20 +11333,6 @@
       "league": "T1_2026",
       "games": [
         {
-          "id": "espn_sched_401888274",
-          "date": "2026-10-17",
-          "opp": "Genclerbirligi",
-          "is_home": false,
-          "hts": 0,
-          "htc": 0,
-          "fts": 1,
-          "ftc": 0,
-          "own_odds": 1.27,
-          "cor_ft": 10,
-          "kickoff_utc": "2026-10-17T13:00Z",
-          "comp": "tur.1"
-        },
-        {
           "id": "espn_sched_401915396",
           "date": "2026-10-21",
           "kickoff_utc": "2026-10-21T16:45Z",
@@ -11449,6 +11484,20 @@
           "fts": 4,
           "ftc": 0,
           "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_T1_401888216",
+          "date": "2026-12-19",
+          "kickoff_utc": "2026-12-19T16:00Z",
+          "comp": "T1",
+          "opp": "Alanyaspor",
+          "is_home": true,
+          "hts": 1,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 1,
+          "own_odds": 1.21,
           "cor_ft": 0
         }
       ],
@@ -18913,55 +18962,21 @@
       "league": "I1_2026",
       "games": [
         {
-          "id": "csv_I1_2026_2026-09-12_Lazio_Milan",
-          "date": "2026-09-12",
-          "opp": "Lazio",
+          "id": "espn_sched_401915552",
+          "date": "2026-10-22",
+          "kickoff_utc": "2026-10-22T19:00Z",
+          "comp": "uefa.europa",
+          "opp": "AFC Bournemouth",
           "is_home": false,
           "hts": 0,
           "htc": 2,
-          "fts": 2,
-          "ftc": 2,
-          "own_odds": 2.25,
-          "cor_ft": 5
+          "fts": 0,
+          "ftc": 3,
+          "own_odds": 0.0,
+          "cor_ft": 0
         },
         {
-          "id": "csv_I1_2026_2026-09-20_Milan_Lecce",
-          "date": "2026-09-20",
-          "opp": "Lecce",
-          "is_home": true,
-          "hts": 1,
-          "htc": 0,
-          "fts": 3,
-          "ftc": 0,
-          "own_odds": 1.27,
-          "cor_ft": 2
-        },
-        {
-          "id": "csv_I1_2026_2026-10-11_Sassuolo_Milan",
-          "date": "2026-10-11",
-          "opp": "Sassuolo",
-          "is_home": false,
-          "hts": 0,
-          "htc": 0,
-          "fts": 1,
-          "ftc": 1,
-          "own_odds": 1.75,
-          "cor_ft": 5
-        },
-        {
-          "id": "csv_I1_2026_2026-10-18_Milan_Atalanta",
-          "date": "2026-10-18",
-          "opp": "Atalanta",
-          "is_home": true,
-          "hts": 2,
-          "htc": 0,
-          "fts": 3,
-          "ftc": 2,
-          "own_odds": 1.8,
-          "cor_ft": 2
-        },
-        {
-          "id": "csv_I1_2026_2026-10-25_Udinese_Milan",
+          "id": "espn_sched_401874779",
           "date": "2026-10-25",
           "opp": "Udinese",
           "is_home": false,
@@ -18970,10 +18985,12 @@
           "fts": 2,
           "ftc": 0,
           "own_odds": 1.67,
-          "cor_ft": 4
+          "cor_ft": 4,
+          "kickoff_utc": "2026-10-25T19:45Z",
+          "comp": "ita.1"
         },
         {
-          "id": "csv_I1_2026_2026-10-28_Milan_Bologna",
+          "id": "espn_sched_401874993",
           "date": "2026-10-28",
           "opp": "Bologna",
           "is_home": true,
@@ -18982,22 +18999,40 @@
           "fts": 2,
           "ftc": 4,
           "own_odds": 1.62,
-          "cor_ft": 2
+          "cor_ft": 2,
+          "kickoff_utc": "2026-10-28T17:30Z",
+          "comp": "ita.1"
         },
         {
-          "id": "csv_I1_2026_2026-10-31_Milan_Inter",
+          "id": "espn_sched_401874795",
           "date": "2026-10-31",
-          "opp": "Inter",
+          "opp": "Internazionale",
           "is_home": true,
           "hts": 3,
           "htc": 1,
           "fts": 3,
           "ftc": 1,
           "own_odds": 3.6,
-          "cor_ft": 3
+          "cor_ft": 3,
+          "kickoff_utc": "2026-10-31T19:45Z",
+          "comp": "ita.1"
         },
         {
-          "id": "csv_I1_2026_2026-11-08_Genoa_Milan",
+          "id": "espn_sched_401915534",
+          "date": "2026-11-05",
+          "kickoff_utc": "2026-11-05T17:45Z",
+          "comp": "uefa.europa",
+          "opp": "Ferencvaros",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 0,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401875018",
           "date": "2026-11-08",
           "opp": "Genoa",
           "is_home": false,
@@ -19006,10 +19041,12 @@
           "fts": 2,
           "ftc": 1,
           "own_odds": 1.8,
-          "cor_ft": 0
+          "cor_ft": 0,
+          "kickoff_utc": "2026-11-08T14:00Z",
+          "comp": "ita.1"
         },
         {
-          "id": "csv_I1_2026_2026-11-22_Milan_Frosinone",
+          "id": "espn_sched_401874989",
           "date": "2026-11-22",
           "opp": "Frosinone",
           "is_home": true,
@@ -19018,10 +19055,68 @@
           "fts": 5,
           "ftc": 1,
           "own_odds": 1.53,
-          "cor_ft": 2
+          "cor_ft": 2,
+          "kickoff_utc": "2026-11-22T17:00Z",
+          "comp": "ita.1"
         },
         {
-          "id": "csv_I1_2026_2026-12-13_Napoli_Milan",
+          "id": "espn_sched_401915521",
+          "date": "2026-11-26",
+          "kickoff_utc": "2026-11-26T17:45Z",
+          "comp": "uefa.europa",
+          "opp": "Olympiacos",
+          "is_home": false,
+          "hts": 0,
+          "htc": 1,
+          "fts": 4,
+          "ftc": 2,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401875019",
+          "date": "2026-11-30",
+          "kickoff_utc": "2026-11-30T19:45Z",
+          "comp": "ita.1",
+          "opp": "Cagliari",
+          "is_home": false,
+          "hts": 1,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401874995",
+          "date": "2026-12-06",
+          "kickoff_utc": "2026-12-06T19:45Z",
+          "comp": "ita.1",
+          "opp": "Parma",
+          "is_home": true,
+          "hts": 0,
+          "htc": 0,
+          "fts": 1,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401915493",
+          "date": "2026-12-10",
+          "kickoff_utc": "2026-12-10T20:00Z",
+          "comp": "uefa.europa",
+          "opp": "Sunderland",
+          "is_home": true,
+          "hts": 3,
+          "htc": 0,
+          "fts": 3,
+          "ftc": 0,
+          "own_odds": 0.0,
+          "cor_ft": 0
+        },
+        {
+          "id": "espn_sched_401875028",
           "date": "2026-12-13",
           "opp": "Napoli",
           "is_home": false,
@@ -19030,9 +19125,12 @@
           "fts": 1,
           "ftc": 1,
           "own_odds": 3.1,
-          "cor_ft": 0
+          "cor_ft": 0,
+          "kickoff_utc": "2026-12-13T19:45Z",
+          "comp": "ita.1"
         }
-      ]
+      ],
+      "last_espn_sync_utc": "2026-12-19T17:54:54Z"
     },
     "Millwall": {
       "league": "E1_2026",
