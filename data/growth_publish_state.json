@@ -1,0 +1,219 @@
+{
+  "telegraph_token": "70d26c3e11cf6b417ad1aaced57484c1837ab75d4d6935bc6d3fd960701f",
+  "published_days": {
+    "2026-12-22": {
+      "sig": "66-2-68",
+      "youtube": "https://www.youtube.com/shorts/RXGdTUzeJR8",
+      "telegraph": "https://telegra.ph/2nd-Half-Coach-Verified-Report-2026-12-22-66W-2L-971-12-22",
+      "blogger": null,
+      "ts_utc": "2026-12-22T12:20:39Z"
+    },
+    "2026-12-23": {
+      "sig": "67-2-69",
+      "youtube": "https://www.youtube.com/shorts/LUVmAUgRm0Y",
+      "telegraph": "https://telegra.ph/2nd-Half-Coach-Verified-Report-2026-12-23-67W-2L-971-12-22-3",
+      "blogger": "https://secondhalfgoals.blogspot.com/2026/12/verified-2nd-half-goals-results-2026-12.html",
+      "ts_utc": "2026-12-22T21:39:57Z"
+    },
+    "2026-12-24": {
+      "sig": "68-2-70",
+      "youtube": "https://www.youtube.com/shorts/0J4r_MVFCA0",
+      "telegraph": "https://telegra.ph/2nd-Half-Coach-Verified-Report-2026-12-24-68W-2L-971-12-23",
+      "blogger": "https://secondhalfgoals.blogspot.com/2026/12/verified-2nd-half-goals-results-2026-12_01927505665.html",
+      "ts_utc": "2026-12-23T21:18:29Z"
+    },
+    "2026-12-27": {
+      "sig": "85-5-90",
+      "youtube": "https://www.youtube.com/shorts/GvIIz0cdqVs",
+      "telegraph": "https://telegra.ph/Live-Football-Strategy--Verified-Over-05-2H-Report-2026-12-27-85W-5L-944-12-26",
+      "blogger": "https://secondhalfgoals.blogspot.com/2026/12/football-betting-strategy-live-over-05.html",
+      "ts_utc": "2026-12-26T21:13:01Z"
+    }
+  },
+  "history": [
+    {
+      "date_irst": "2026-12-22",
+      "sig": "66-2-68",
+      "youtube": null,
+      "telegraph": "https://telegra.ph/2nd-Half-Coach-Verified-Report-2026-12-22-66W-2L-971-12-22",
+      "blogger": null
+    },
+    {
+      "date_irst": "2026-12-22",
+      "sig": "66-2-68",
+      "youtube": "https://www.youtube.com/shorts/RXGdTUzeJR8",
+      "telegraph": null,
+      "blogger": null
+    },
+    {
+      "date_irst": "2026-12-23",
+      "sig": "67-2-69",
+      "youtube": "https://www.youtube.com/shorts/LUVmAUgRm0Y",
+      "telegraph": "https://telegra.ph/2nd-Half-Coach-Verified-Report-2026-12-23-67W-2L-971-12-22",
+      "blogger": null
+    },
+    {
+      "date_irst": "2026-12-23",
+      "sig": "67-2-69",
+      "youtube": null,
+      "telegraph": "https://telegra.ph/2nd-Half-Coach-Verified-Report-2026-12-23-67W-2L-971-12-22-2",
+      "blogger": null
+    },
+    {
+      "date_irst": "2026-12-23",
+      "sig": "67-2-69",
+      "youtube": null,
+      "telegraph": "https://telegra.ph/2nd-Half-Coach-Verified-Report-2026-12-23-67W-2L-971-12-22-3",
+      "blogger": "https://secondhalfgoals.blogspot.com/2026/12/verified-2nd-half-goals-results-2026-12.html"
+    },
+    {
+      "type": "match_short",
+      "date_irst": "2026-12-23",
+      "match_key": "2026-12-23|Sporting CP|Estoril|0-1|3-1",
+      "youtube": "https://www.youtube.com/shorts/2ctlG_Ozemc"
+    },
+    {
+      "type": "match_short",
+      "date_irst": "2026-12-23",
+      "match_key": "2026-12-20|Rayo Vallecano|Málaga|1-1|3-2",
+      "youtube": "https://www.youtube.com/shorts/dbWcEr6qLaY"
+    },
+    {
+      "type": "daily_recap",
+      "date_irst": "2026-12-24",
+      "sig": "68-2-70",
+      "youtube": "https://www.youtube.com/shorts/0J4r_MVFCA0",
+      "telegraph": "https://telegra.ph/2nd-Half-Coach-Verified-Report-2026-12-24-68W-2L-971-12-23",
+      "blogger": "https://secondhalfgoals.blogspot.com/2026/12/verified-2nd-half-goals-results-2026-12_01927505665.html"
+    },
+    {
+      "type": "edu_short",
+      "date_irst": "2026-12-24",
+      "edu_id": "ep01_130_rule",
+      "youtube": "https://www.youtube.com/shorts/jsx7Peg6Xgw",
+      "blogger": "https://secondhalfgoals.blogspot.com/2026/12/football-betting-strategy-why-90-lose.html",
+      "telegraph": "https://telegra.ph/Football-Betting-Strategy-Why-90-Lose-on-Parlays--How-the-45-Minute-Flat-Stake-Rule-Works-12-24"
+    },
+    {
+      "type": "edu_short",
+      "date_irst": "2026-12-25",
+      "edu_id": "ep02_45_min_edge",
+      "youtube": "https://www.youtube.com/shorts/vsKBFz4Ezg0",
+      "blogger": "https://secondhalfgoals.blogspot.com/2026/12/live-in-play-football-strategy-why.html",
+      "telegraph": "https://telegra.ph/Live-In-Play-Football-Strategy-Why-Waiting-Until-Halftime-Beats-Pre-Match-Guessing-12-25"
+    },
+    {
+      "type": "long_edu",
+      "date_irst": "2026-12-26",
+      "week": "2026-W52",
+      "ep_id": "lf01_parlay_math_vs_flat",
+      "youtube": "https://www.youtube.com/watch?v=JVy7jhXxonA",
+      "dur": 166.75,
+      "clips": 3
+    },
+    {
+      "type": "match_short",
+      "date_irst": "2026-12-26",
+      "match_key": "2026-12-26|Club Brugge|Royal Charleroi SC|1-0|2-2",
+      "youtube": "https://www.youtube.com/shorts/Rq43K4SCrTw"
+    },
+    {
+      "type": "match_short",
+      "date_irst": "2026-12-26",
+      "match_key": "2026-12-26|Celtic|Motherwell|0-0|1-1",
+      "youtube": "https://www.youtube.com/shorts/2Ji5livNxy8"
+    },
+    {
+      "type": "daily_recap",
+      "date_irst": "2026-12-27",
+      "sig": "85-5-90",
+      "youtube": "https://www.youtube.com/shorts/GvIIz0cdqVs",
+      "telegraph": "https://telegra.ph/Live-Football-Strategy--Verified-Over-05-2H-Report-2026-12-27-85W-5L-944-12-26",
+      "blogger": "https://secondhalfgoals.blogspot.com/2026/12/football-betting-strategy-live-over-05.html"
+    }
+  ],
+  "published_match_keys": {
+    "2026-12-23|Sporting CP|Estoril|0-1|3-1": {
+      "url": "https://www.youtube.com/shorts/2ctlG_Ozemc",
+      "date_irst": "2026-12-23",
+      "league": "Primeira Liga",
+      "match": "Sporting CP vs Estoril",
+      "ts_utc": "2026-12-23T19:02:08Z"
+    },
+    "2026-12-20|Rayo Vallecano|Málaga|1-1|3-2": {
+      "url": "https://www.youtube.com/shorts/dbWcEr6qLaY",
+      "date_irst": "2026-12-23",
+      "league": "La Liga",
+      "match": "Rayo Vallecano vs Málaga",
+      "ts_utc": "2026-12-23T19:45:02Z"
+    },
+    "2026-12-26|Club Brugge|Royal Charleroi SC|1-0|2-2": {
+      "url": "https://www.youtube.com/shorts/Rq43K4SCrTw",
+      "date_irst": "2026-12-26",
+      "league": "Belgian Pro League",
+      "match": "Club Brugge vs Royal Charleroi SC",
+      "ts_utc": "2026-12-26T14:59:47Z"
+    },
+    "2026-12-26|Celtic|Motherwell|0-0|1-1": {
+      "url": "https://www.youtube.com/shorts/2Ji5livNxy8",
+      "date_irst": "2026-12-26",
+      "league": "Scottish Prem",
+      "match": "Celtic vs Motherwell",
+      "ts_utc": "2026-12-26T19:14:31Z"
+    }
+  },
+  "match_shorts_by_day": {
+    "2026-12-23": [
+      "https://www.youtube.com/shorts/2ctlG_Ozemc",
+      "https://www.youtube.com/shorts/dbWcEr6qLaY"
+    ],
+    "2026-12-26": [
+      "https://www.youtube.com/shorts/Rq43K4SCrTw",
+      "https://www.youtube.com/shorts/2Ji5livNxy8"
+    ]
+  },
+  "last_recap_sig": "85-5-90",
+  "published_edu_ids": {
+    "ep01_130_rule": {
+      "url": "https://www.youtube.com/shorts/jsx7Peg6Xgw",
+      "blogger": "https://secondhalfgoals.blogspot.com/2026/12/football-betting-strategy-why-90-lose.html",
+      "telegraph": "https://telegra.ph/Football-Betting-Strategy-Why-90-Lose-on-Parlays--How-the-45-Minute-Flat-Stake-Rule-Works-12-24",
+      "date_irst": "2026-12-24",
+      "ts_utc": "2026-12-24T20:11:47Z"
+    },
+    "ep02_45_min_edge": {
+      "url": "https://www.youtube.com/shorts/vsKBFz4Ezg0",
+      "blogger": "https://secondhalfgoals.blogspot.com/2026/12/live-in-play-football-strategy-why.html",
+      "telegraph": "https://telegra.ph/Live-In-Play-Football-Strategy-Why-Waiting-Until-Halftime-Beats-Pre-Match-Guessing-12-25",
+      "date_irst": "2026-12-25",
+      "ts_utc": "2026-12-25T09:23:32Z"
+    }
+  },
+  "edu_shorts_by_day": {
+    "2026-12-24": [
+      "https://www.youtube.com/shorts/jsx7Peg6Xgw"
+    ],
+    "2026-12-25": [
+      "https://www.youtube.com/shorts/vsKBFz4Ezg0"
+    ]
+  },
+  "published_long_edu_ids": {
+    "lf01_parlay_math_vs_flat": {
+      "url": "https://www.youtube.com/watch?v=JVy7jhXxonA",
+      "date_irst": "2026-12-26",
+      "week": "2026-W52",
+      "ts_utc": "2026-12-26T13:04:22Z"
+    }
+  },
+  "published_long_weekly_ids": {},
+  "long_videos_by_week": {
+    "2026-W52": [
+      "https://www.youtube.com/watch?v=JVy7jhXxonA"
+    ]
+  },
+  "used_broll_ids": [
+    "pixabay:205193",
+    "pixabay:202749",
+    "pixabay:10827"
+  ]
+}

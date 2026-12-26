@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#080A0F">
+<title>2nd Half Coach — Live Verified Desk</title>
+<script src="https://telegram.org/js/telegram-web-app.js" async></script>
+<style>
+:root{
+  --bg:#080A0F;
+  --bg2:#0E121B;
+  --card:rgba(18,23,34,.86);
+  --card-solid:#121722;
+  --border:rgba(212,175,55,.18);
+  --border-soft:rgba(255,255,255,.07);
+  --gold:#E5C158;
+  --gold-dim:#B8922E;
+  --gold-glow:rgba(229,193,88,.22);
+  --green:#10B981;
+  --green-bright:#34D399;
+  --green-bg:rgba(16,185,129,.12);
+  --red:#EF4444;
+  --red-bg:rgba(239,68,68,.12);
+  --diamond:#60A5FA;
+  --diamond-bg:rgba(96,165,250,.13);
+  --text:#F3F5F9;
+  --muted:#8C96AA;
+  --subtle:#5C667A;
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,Inter,sans-serif;line-height:1.45;overflow-x:hidden;min-height:100vh}
+body{
+  background-image:
+    radial-gradient(600px 320px at 85% -10%, rgba(229,193,88,.11), transparent 65%),
+    radial-gradient(500px 300px at 10% 10%, rgba(16,185,129,.09), transparent 60%);
+  padding-bottom:158px;
+}
+.wrap{max-width:520px;margin:0 auto;padding:14px 14px 20px}
+.num{font-variant-numeric:tabular-nums}
+
+/* Header */
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}
+.brand{display:flex;align-items:center;gap:10px}
+.logo{
+  width:40px;height:40px;border-radius:12px;
+  background:linear-gradient(135deg,#1B2232,#0B0E15);
+  border:1px solid rgba(229,193,88,.45);
+  display:flex;align-items:center;justify-content:center;
+  font-weight:900;font-size:15px;letter-spacing:-.5px;color:var(--gold);
+  box-shadow:0 6px 20px rgba(229,193,88,.14);flex-shrink:0;
+}
+.brand-title{font-size:15px;font-weight:800;letter-spacing:.4px;color:#fff}
+.brand-sub{font-size:11px;color:var(--muted);letter-spacing:.3px}
+.live-pill{
+  display:inline-flex;align-items:center;gap:6px;
+  padding:5px 10px;border-radius:999px;
+  background:rgba(16,185,129,.12);border:1px solid rgba(16,185,129,.35);
+  font-size:10px;font-weight:700;letter-spacing:.5px;color:var(--green-bright);
+  white-space:nowrap;
+}
+.pulse{width:7px;height:7px;border-radius:50%;background:var(--green-bright);box-shadow:0 0 0 0 rgba(52,211,153,.7);animation:pulse 1.8s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(52,211,153,.7)}70%{box-shadow:0 0 0 8px rgba(52,211,153,0)}100%{box-shadow:0 0 0 0 rgba(52,211,153,0)}}
+
+/* Cards */
+.card{
+  background:var(--card);border:1px solid var(--border-soft);
+  border-radius:var(--radius);padding:16px;margin-bottom:12px;
+  backdrop-filter:blur(10px);
+}
+.card-gold{
+  border-color:var(--border);
+  background:linear-gradient(180deg,rgba(22,28,42,.95),rgba(13,17,26,.95));
+  box-shadow:0 12px 34px rgba(0,0,0,.45), inset 0 1px 0 rgba(229,193,88,.14);
+}
+.sec-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;gap:8px}
+.sec-title{font-size:13px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;color:var(--gold)}
+.sec-meta{font-size:11px;color:var(--muted)}
+
+/* Hero Win Rate */
+.hero-grid{display:grid;grid-template-columns:126px 1fr;gap:14px;align-items:center}
+.ring-box{position:relative;width:126px;height:126px;display:flex;align-items:center;justify-content:center}
+.ring-svg{width:126px;height:126px;transform:rotate(-90deg)}
+.ring-bg{fill:none;stroke:rgba(255,255,255,.07);stroke-width:10}
+.ring-fg{fill:none;stroke:url(#goldGreen);stroke-width:10;stroke-linecap:round;transition:stroke-dashoffset .8s cubic-bezier(.22,1,.36,1)}
+.ring-center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.ring-pct{font-size:25px;font-weight:900;color:#fff;letter-spacing:-.5px}
+.ring-lbl{font-size:9.5px;font-weight:700;letter-spacing:.8px;color:var(--gold);text-transform:uppercase;margin-top:1px}
+.hero-right{display:flex;flex-direction:column;gap:8px}
+.market-tag{
+  display:inline-flex;align-items:center;gap:5px;align-self:flex-start;
+  padding:4px 9px;border-radius:8px;background:rgba(229,193,88,.11);
+  border:1px solid rgba(229,193,88,.26);font-size:11px;font-weight:700;color:var(--gold);
+}
+.kpi-mini{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.kpi{
+  background:rgba(255,255,255,.03);border:1px solid var(--border-soft);
+  border-radius:11px;padding:8px 10px;
+}
+.kpi-v{font-size:15px;font-weight:800;color:#fff}
+.kpi-v.pos{color:var(--green-bright)}
+.kpi-v.gold{color:var(--gold)}
+.kpi-k{font-size:10px;color:var(--muted);margin-top:1px;letter-spacing:.2px}
+.trust-strip{
+  margin-top:12px;padding-top:10px;border-top:1px solid var(--border-soft);
+  display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px;
+  font-size:11px;color:var(--muted);
+}
+.trust-strip b{color:var(--text)}
+
+/* Simulator */
+.sim-top{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:8px}
+.sim-bank-lbl{font-size:12px;color:var(--muted)}
+.sim-bank-val{font-size:22px;font-weight:900;color:var(--gold)}
+input[type=range]{
+  -webkit-appearance:none;appearance:none;width:100%;height:7px;border-radius:999px;
+  background:linear-gradient(90deg,var(--gold),var(--green));outline:none;margin:6px 0 10px;
+}
+input[type=range]::-webkit-slider-thumb{
+  -webkit-appearance:none;appearance:none;width:22px;height:22px;border-radius:50%;
+  background:#fff;border:3px solid var(--gold);box-shadow:0 2px 12px rgba(229,193,88,.55);cursor:pointer;
+}
+.presets{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:12px}
+.pill-btn{
+  background:rgba(255,255,255,.04);border:1px solid var(--border-soft);
+  color:var(--muted);font-size:11.5px;font-weight:700;padding:7px 4px;border-radius:9px;
+  cursor:pointer;transition:.16s ease;text-align:center;
+}
+.pill-btn.active{background:rgba(229,193,88,.16);border-color:var(--gold);color:var(--gold)}
+.ctrl-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
+.ctrl-box label{display:block;font-size:10.5px;color:var(--muted);margin-bottom:5px;font-weight:600}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;background:rgba(0,0,0,.35);padding:3px;border-radius:10px;border:1px solid var(--border-soft)}
+.seg button{
+  background:transparent;border:none;color:var(--muted);font-size:11.5px;font-weight:700;
+  padding:6px 2px;border-radius:7px;cursor:pointer;transition:.15s;
+}
+.seg button.active{background:var(--gold);color:#090B10}
+.sim-out{
+  display:grid;grid-template-columns:1.25fr 1fr;gap:8px;margin-bottom:12px;
+}
+.sim-big{
+  background:linear-gradient(135deg,rgba(16,185,129,.16),rgba(16,185,129,.04));
+  border:1px solid rgba(52,211,153,.35);border-radius:12px;padding:11px 12px;
+}
+.sim-big-k{font-size:10.5px;color:var(--green-bright);font-weight:700;text-transform:uppercase;letter-spacing:.4px}
+.sim-big-v{font-size:23px;font-weight:900;color:#fff;margin-top:2px}
+.sim-big-sub{font-size:11px;color:var(--green-bright);font-weight:700}
+.sim-sub-col{display:flex;flex-direction:column;gap:6px}
+.sim-mini{
+  background:rgba(255,255,255,.03);border:1px solid var(--border-soft);
+  border-radius:10px;padding:7px 10px;display:flex;justify-content:space-between;align-items:center;
+  font-size:11.5px;
+}
+.sim-mini span{color:var(--muted)}
+.sim-mini b{color:#fff}
+
+/* SVG Equity Curve */
+.chart-wrap{
+  background:rgba(5,7,11,.6);border:1px solid var(--border-soft);
+  border-radius:12px;padding:10px 10px 6px;position:relative;
+}
+.chart-hdr{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;font-size:11px;color:var(--muted)}
+.chart-hdr b{color:var(--green-bright)}
+#equitySvg{width:100%;height:132px;display:block}
+.chart-note{font-size:10px;color:var(--subtle);margin-top:6px;text-align:center}
+
+/* Tiers */
+.tiers-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.tier-card{
+  background:rgba(255,255,255,.03);border:1px solid var(--border-soft);
+  border-radius:13px;padding:11px 9px;text-align:center;cursor:pointer;transition:.16s;
+}
+.tier-card:active{transform:scale(.97)}
+.tier-card.t-D{border-color:rgba(96,165,250,.32);background:linear-gradient(180deg,rgba(96,165,250,.09),rgba(14,18,27,.6))}
+.tier-card.t-G{border-color:rgba(16,185,129,.32);background:linear-gradient(180deg,rgba(16,185,129,.09),rgba(14,18,27,.6))}
+.tier-card.t-E{border-color:rgba(255,255,255,.12)}
+.tier-icon{font-size:18px;line-height:1}
+.tier-name{font-size:10.5px;font-weight:800;letter-spacing:.6px;margin-top:4px;color:#fff}
+.tier-wr{font-size:19px;font-weight:900;margin-top:3px;color:var(--green-bright)}
+.tier-rec{font-size:11px;color:var(--muted);margin-top:1px}
+.tier-bar{height:4px;background:rgba(255,255,255,.08);border-radius:99px;margin-top:7px;overflow:hidden}
+.tier-fill{height:100%;border-radius:99px;background:var(--green-bright)}
+.tier-card.t-D .tier-fill{background:var(--diamond)}
+.tier-card.t-E .tier-fill{background:var(--gold)}
+
+/* Filter & Log */
+.filters{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;margin-bottom:10px;scrollbar-width:none}
+.filters::-webkit-scrollbar{display:none}
+.f-chip{
+  flex:0 0 auto;padding:6px 11px;border-radius:999px;font-size:11.5px;font-weight:700;
+  background:rgba(255,255,255,.04);border:1px solid var(--border-soft);color:var(--muted);
+  cursor:pointer;transition:.15s;
+}
+.f-chip.active{background:rgba(229,193,88,.16);border-color:var(--gold);color:var(--gold)}
+.log-list{display:flex;flex-direction:column;gap:7px}
+.pick-row{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+  background:rgba(255,255,255,.025);border:1px solid var(--border-soft);
+  border-radius:12px;padding:10px 11px;
+}
+.pick-row.loss{border-color:rgba(239,68,68,.28);background:rgba(239,68,68,.04)}
+.pick-left{min-width:0;flex:1}
+.pick-meta{display:flex;align-items:center;gap:6px;font-size:10.5px;color:var(--muted);margin-bottom:3px}
+.b-tag{padding:1px 6px;border-radius:5px;font-size:9.5px;font-weight:800;letter-spacing:.3px}
+.b-D{background:var(--diamond-bg);color:var(--diamond)}
+.b-G{background:var(--green-bg);color:var(--green-bright)}
+.b-E{background:rgba(255,255,255,.08);color:#D1D5DB}
+.pick-teams{font-size:13px;font-weight:700;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pick-scores{font-size:11px;color:var(--muted);margin-top:2px}
+.pick-scores b{color:var(--text)}
+.res-pill{
+  flex-shrink:0;padding:5px 9px;border-radius:8px;font-size:11px;font-weight:800;letter-spacing:.4px;
+}
+.res-win{background:var(--green-bg);color:var(--green-bright);border:1px solid rgba(52,211,153,.3)}
+.res-loss{background:var(--red-bg);color:#FCA5A5;border:1px solid rgba(239,68,68,.35)}
+.more-btn{
+  width:100%;margin-top:10px;padding:10px;border-radius:11px;
+  background:rgba(255,255,255,.04);border:1px solid var(--border-soft);
+  color:var(--gold);font-size:12px;font-weight:700;cursor:pointer;
+}
+
+/* FAQ */
+.faq-item{border-bottom:1px solid var(--border-soft)}
+.faq-item:last-child{border-bottom:none}
+.faq-q{
+  width:100%;background:none;border:none;color:#fff;text-align:left;
+  padding:11px 2px;font-size:12.5px;font-weight:700;display:flex;justify-content:space-between;align-items:center;
+  gap:10px;cursor:pointer;
+}
+.faq-q span.ico{color:var(--gold);font-size:15px;transition:.2s}
+.faq-item.open .faq-q span.ico{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 2px 11px;font-size:12px;color:var(--muted);line-height:1.55}
+.faq-item.open .faq-a{display:block}
+
+/* Sticky Bottom CTA */
+.sticky-cta{
+  position:fixed;left:0;right:0;bottom:0;z-index:40;
+  background:linear-gradient(180deg,rgba(8,10,15,0),rgba(8,10,15,.96) 20%,#080A0F 100%);
+  padding:12px 14px calc(50px + env(safe-area-inset-bottom,0px));
+}
+.sticky-inner{max-width:520px;margin:0 auto}
+.cta-row{display:grid;grid-template-columns:1fr auto;gap:8px}
+.btn-vip{
+  display:flex;align-items:center;justify-content:center;gap:7px;
+  padding:13px 14px;border-radius:13px;border:none;cursor:pointer;
+  background:linear-gradient(135deg,#F2D377,#D4AF37,#B68C22);
+  color:#090B10;font-size:13.5px;font-weight:900;letter-spacing:.2px;
+  box-shadow:0 8px 24px rgba(229,193,88,.34);text-decoration:none;
+}
+.btn-vip:active{transform:scale(.985)}
+.btn-free{
+  display:flex;align-items:center;justify-content:center;padding:13px 13px;
+  border-radius:13px;background:#141A27;border:1px solid rgba(229,193,88,.32);
+  color:var(--gold);font-size:12.5px;font-weight:800;text-decoration:none;cursor:pointer;
+  white-space:nowrap;
+}
+.tip-line{
+  text-align:center;font-size:10.5px;font-style:italic;color:var(--muted);
+  margin-top:6px;letter-spacing:.15px;
+}
+
+@media (max-width:360px){
+  .hero-grid{grid-template-columns:108px 1fr;gap:10px}
+  .ring-box,.ring-svg{width:108px;height:108px}
+  .ring-pct{font-size:21px}
+  .sim-big-v{font-size:19px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <!-- TOP BAR -->
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">2H</div>
+      <div>
+        <div class="brand-title">2ND HALF COACH</div>
+        <div class="brand-sub">Live Verified Desk • @Coach2H</div>
+      </div>
+    </div>
+    <div class="live-pill"><span class="pulse"></span>ZERO DELETED PICKS</div>
+  </header>
+
+  <!-- HERO PERFORMANCE CARD -->
+  <section class="card card-gold">
+    <div class="hero-grid">
+      <div class="ring-box">
+        <svg class="ring-svg" viewBox="0 0 120 120">
+          <defs>
+            <linearGradient id="goldGreen" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#E5C158"/>
+              <stop offset="100%" stop-color="#34D399"/>
+            </linearGradient>
+          </defs>
+          <circle class="ring-bg" cx="60" cy="60" r="50"/>
+          <circle id="wrArc" class="ring-fg" cx="60" cy="60" r="50" stroke-dasharray="314.16" stroke-dashoffset="314.16"/>
+        </svg>
+        <div class="ring-center">
+          <div id="heroWr" class="ring-pct num">--%</div>
+          <div class="ring-lbl">Win Rate</div>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="market-tag">🎯 Over 0.5 Goals (2nd Half)</div>
+        <div class="kpi-mini">
+          <div class="kpi">
+            <div id="heroRec" class="kpi-v num">--</div>
+            <div class="kpi-k">Verified Record</div>
+          </div>
+          <div class="kpi">
+            <div id="heroUnits" class="kpi-v pos num">--</div>
+            <div class="kpi-k">Flat Profit @1.30</div>
+          </div>
+          <div class="kpi">
+            <div id="heroRoi" class="kpi-v gold num">--</div>
+            <div class="kpi-k">Return (ROI)</div>
+          </div>
+          <div class="kpi">
+            <div id="heroStreak" class="kpi-v num">--</div>
+            <div class="kpi-k">Best Win Streak</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="trust-strip">
+      <span>📋 Permanent FT Archive • <b id="heroCount">0</b> settled picks</span>
+      <span id="updatedLbl">Synced live</span>
+    </div>
+  </section>
+
+  <!-- PERSONAL PROFIT SIMULATOR + LIVE EQUITY CURVE -->
+  <section class="card">
+    <div class="sec-head">
+      <div class="sec-title">💰 Personal Profit Calculator</div>
+      <div class="sec-meta">Based on verified archive</div>
+    </div>
+
+    <div class="sim-top">
+      <span class="sim-bank-lbl">Your Starting Bankroll</span>
+      <span id="bankVal" class="sim-bank-val num">$500</span>
+    </div>
+    <input id="bankSlider" type="range" min="100" max="10000" step="50" value="500" aria-label="Bankroll">
+    <div class="presets" id="bankPresets">
+      <button type="button" class="pill-btn" data-bank="250">$250</button>
+      <button type="button" class="pill-btn active" data-bank="500">$500</button>
+      <button type="button" class="pill-btn" data-bank="1000">$1,000</button>
+      <button type="button" class="pill-btn" data-bank="2500">$2,500</button>
+    </div>
+
+    <div class="ctrl-row">
+      <div class="ctrl-box">
+        <label>Flat Stake per Pick</label>
+        <div class="seg" id="stakeSeg">
+          <button type="button" data-stake="0.02">2%</button>
+          <button type="button" class="active" data-stake="0.03">3%</button>
+          <button type="button" data-stake="0.05">5%</button>
+        </div>
+      </div>
+      <div class="ctrl-box">
+        <label>Target Live Odds</label>
+        <div class="seg" id="oddsSeg">
+          <button type="button" data-odds="1.25">1.25</button>
+          <button type="button" class="active" data-odds="1.30">1.30</button>
+          <button type="button" data-odds="1.40">1.40</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="sim-out">
+      <div class="sim-big">
+        <div class="sim-big-k">Verified Net Profit</div>
+        <div id="simProfit" class="sim-big-v num">+$0.00</div>
+        <div id="simGrowth" class="sim-big-sub num">+0.0% bankroll growth</div>
+      </div>
+      <div class="sim-sub-col">
+        <div class="sim-mini"><span>Stake / Pick</span><b id="simStake" class="num">$15.00</b></div>
+        <div class="sim-mini"><span>Profit / Win</span><b id="simWinAmt" class="num">+$4.50</b></div>
+        <div class="sim-mini"><span>Ending Bank</span><b id="simEndBank" class="num">$726.50</b></div>
+      </div>
+    </div>
+
+    <div class="chart-wrap">
+      <div class="chart-hdr">
+        <span>📈 Cumulative Equity Curve</span>
+        <b id="chartEndLbl" class="num">+$0.00</b>
+      </div>
+      <svg id="equitySvg" viewBox="0 0 460 132" preserveAspectRatio="none"></svg>
+      <div class="chart-note">Flat-stake discipline across all verified settled selections. Past performance does not guarantee future results.</div>
+    </div>
+  </section>
+
+  <!-- 3-TIER BREAKDOWN -->
+  <section class="card">
+    <div class="sec-head">
+      <div class="sec-title">🏆 Tier Performance</div>
+      <div class="sec-meta">Tap a tier to filter log</div>
+    </div>
+    <div class="tiers-grid">
+      <div class="tier-card t-D" data-tier-jump="D">
+        <div class="tier-icon">💎</div>
+        <div class="tier-name">DIAMOND</div>
+        <div id="tDWr" class="tier-wr num">--%</div>
+        <div id="tDRec" class="tier-rec num">--</div>
+        <div class="tier-bar"><div id="tDFill" class="tier-fill" style="width:0%"></div></div>
+      </div>
+      <div class="tier-card t-G" data-tier-jump="G">
+        <div class="tier-icon">🟢</div>
+        <div class="tier-name">GREEN</div>
+        <div id="tGWr" class="tier-wr num">--%</div>
+        <div id="tGRec" class="tier-rec num">--</div>
+        <div class="tier-bar"><div id="tGFill" class="tier-fill" style="width:0%"></div></div>
+      </div>
+      <div class="tier-card t-E" data-tier-jump="E">
+        <div class="tier-icon">⚪</div>
+        <div class="tier-name">ENTRY</div>
+        <div id="tEWr" class="tier-wr num">--%</div>
+        <div id="tERec" class="tier-rec num">--</div>
+        <div class="tier-bar"><div id="tEFill" class="tier-fill" style="width:0%"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRANSPARENT VERIFIED LOG -->
+  <section class="card" id="logSection">
+    <div class="sec-head">
+      <div class="sec-title">📋 Verified Settled Log</div>
+      <div class="sec-meta">Every Win &amp; Loss Kept</div>
+    </div>
+    <div class="filters" id="filterBar">
+      <button type="button" class="f-chip active" data-filter="ALL">All</button>
+      <button type="button" class="f-chip" data-filter="WIN">✅ Wins</button>
+      <button type="button" class="f-chip" data-filter="LOSS">❌ Losses</button>
+      <button type="button" class="f-chip" data-filter="D">💎 Diamond</button>
+      <button type="button" class="f-chip" data-filter="G">🟢 Green</button>
+      <button type="button" class="f-chip" data-filter="E">⚪ Entry</button>
+    </div>
+    <div id="logList" class="log-list"></div>
+    <button type="button" id="moreBtn" class="more-btn" style="display:none">Load More Results</button>
+  </section>
+
+  <!-- ZERO-SUPPORT INSTANT FAQ -->
+  <section class="card">
+    <div class="sec-head">
+      <div class="sec-title">⚡ Quick Desk Guide</div>
+      <div class="sec-meta">Instant Answers</div>
+    </div>
+    <div class="faq-item open">
+      <button type="button" class="faq-q">How do I receive live halftime selections?<span class="ico">+</span></button>
+      <div class="faq-a">Live selections are posted exclusively during halftime in Telegram — 3 free daily picks on <b>@Coach2H</b> and 100% of daily selections inside the private <b>VIP Desk</b>. This desk displays verified settled results only.</div>
+    </div>
+    <div class="faq-item">
+      <button type="button" class="faq-q">What do 💎 Diamond, 🟢 Green &amp; ⚪ Entry mean?<span class="ico">+</span></button>
+      <div class="faq-a">They represent our analyst desk's conviction tiers for <b>Over 0.5 Goals (2nd Half)</b>: <b>💎 Diamond</b> is our highest-conviction tier, <b>🟢 Green</b> is strong confirmation, and <b>⚪ Entry</b> is standard qualifying value.</div>
+    </div>
+    <div class="faq-item">
+      <button type="button" class="faq-q">Why "Odds 1.19 – 1.45 with patience"?<span class="ico">+</span></button>
+      <div class="faq-a">Waiting patiently 5 to 15 minutes into the 2nd half lets live Over 0.5 odds rise into the profitable <b>1.19 – 1.45</b> window while avoiding low-value entries and emotional accumulators.</div>
+    </div>
+    <div class="faq-item">
+      <button type="button" class="faq-q">How does instant VIP access ($15/mo) work?<span class="ico">+</span></button>
+      <div class="faq-a">Tap <b>Unlock VIP Desk</b> below for 100% automated USDT checkout. Immediately after confirmation, your private invite link is delivered automatically — zero manual waiting.</div>
+    </div>
+    <div class="faq-item">
+      <button type="button" class="faq-q">Are losses ever edited or removed?<span class="ico">+</span></button>
+      <div class="faq-a">Never. Every qualifying selection is locked at halftime and permanently settled at full time. Tap the <b>❌ Losses</b> filter above to inspect every single loss transparently.</div>
+    </div>
+  </section>
+</div>
+
+<!-- STICKY BOTTOM CONVERSION BAR -->
+<div class="sticky-cta">
+  <div class="sticky-inner">
+    <div class="cta-row">
+      <a id="vipCtaBtn" class="btn-vip" href="https://t.me/send?start=SBUlCk_zb-ex8zZmVk">💎 Unlock VIP Desk — $15/mo</a>
+      <a id="freeCtaBtn" class="btn-free" href="https://t.me/Coach2H">📣 @Coach2H</a>
+    </div>
+    <div class="tip-line">💡 Profitable Bet Tip: Odds 1.19 – 1.45 with patience.</div>
+  </div>
+</div>
+
+<script>
+const CONFIG = {
+  VIP_URL: "https://t.me/send?start=SBUlCk_zb-ex8zZmVk",
+  VIP_TG_URL: "tg://resolve?domain=send&start=SBUlCk_zb-ex8zZmVk",
+  FREE_CHANNEL_URL: "https://t.me/Coach2H",
+  FREE_TG_URL: "tg://resolve?domain=Coach2H",
+    STATS_SOURCES: [
+    "/api/stats.json",
+    "./live_stats.json"
+  ]
+
+};
+
+const FALLBACK_DATA = {"brand":"2nd Half Coach","handle":"@Coach2H","market":"Over 0.5 Goals (2nd Half)","updated_utc":"2026-12-21T11:10:18Z","updated_label":"Dec 21, 11:10 UTC","summary":{"w":57,"l":2,"n":59,"wr":96.6,"u130":15.1,"roi130":25.6,"best_streak":39,"cur_streak":0,"days":5},"tiers":{"D":{"w":6,"l":0,"n":6,"wr":100.0,"u130":1.8},"G":{"w":12,"l":0,"n":12,"wr":100.0,"u130":3.6},"E":{"w":39,"l":2,"n":41,"wr":95.1,"u130":9.7}},"daily":[{"d":"2026-12-16","w":1,"l":0,"n":1},{"d":"2026-12-17","w":4,"l":0,"n":4},{"d":"2026-12-18","w":11,"l":0,"n":11},{"d":"2026-12-19","w":29,"l":1,"n":30},{"d":"2026-12-20","w":12,"l":1,"n":13}],"picks":[{"d":"2026-12-16","ds":"Dec 16","lg":"Saudi Pro League","h":"Al Fayha","a":"Al Nassr","ht":"1-2","ft":"2-4","g2":3,"b":"G","w":1},{"d":"2026-12-17","ds":"Dec 17","lg":"Indian Super League","h":"Mumbai City FC","a":"Mohun Bagan Super Giant","ht":"2-1","ft":"2-2","g2":1,"b":"E","w":1},{"d":"2026-12-17","ds":"Dec 17","lg":"Indian Super League","h":"Bengaluru FC","a":"East Bengal FC","ht":"2-3","ft":"3-3","g2":1,"b":"E","w":1},{"d":"2026-12-17","ds":"Dec 17","lg":"Saudi Pro League","h":"Al Hilal","a":"Abha","ht":"0-0","ft":"1-0","g2":1,"b":"G","w":1},{"d":"2026-12-17","ds":"Dec 17","lg":"Conference League","h":"Ajax Amsterdam","a":"Getafe","ht":"1-0","ft":"1-2","g2":2,"b":"E","w":1},{"d":"2026-12-18","ds":"Dec 18","lg":"Serie A","h":"Frosinone","a":"Lazio","ht":"0-2","ft":"2-6","g2":6,"b":"E","w":1},{"d":"2026-12-18","ds":"Dec 18","lg":"Eerste Divisie","h":"FC Dordrecht","a":"FC Den Bosch","ht":"0-2","ft":"2-2","g2":2,"b":"E","w":1},{"d":"2026-12-18","ds":"Dec 18","lg":"Eerste Divisie","h":"De Graafschap","a":"Heracles Almelo","ht":"0-1","ft":"0-3","g2":2,"b":"G","w":1},{"d":"2026-12-18","ds":"Dec 18","lg":"Eerste Divisie","h":"FC Volendam","a":"FC Emmen","ht":"1-0","ft":"1-1","g2":1,"b":"G","w":1},{"d":"2026-12-18","ds":"Dec 18","lg":"Eerste Divisie","h":"MVV Maastricht","a":"TOP Oss","ht":"1-2","ft":"1-4","g2":2,"b":"E","w":1},{"d":"2026-12-18","ds":"Dec 18","lg":"Eerste Divisie","h":"NAC Breda","a":"Roda JC Kerkrade","ht":"1-0","ft":"2-0","g2":1,"b":"E","w":1},{"d":"2026-12-18","ds":"Dec 18","lg":"Eerste Divisie","h":"RKC Waalwijk","a":"Jong Ajax","ht":"3-0","ft":"6-1","g2":4,"b":"G","w":1},{"d":"2026-12-18","ds":"Dec 18","lg":"Eerste Divisie","h":"Jong PSV","a":"FC Eindhoven","ht":"0-1","ft":"1-2","g2":2,"b":"E","w":1},{"d":"2026-12-18","ds":"Dec 18","lg":"Bundesliga","h":"Bayern Munich","a":"Werder Bremen","ht":"1-0","ft":"2-0","g2":1,"b":"E","w":1},{"d":"2026-12-18","ds":"Dec 18","lg":"Serie B","h":"Hellas Verona","a":"Cremonese","ht":"0-1","ft":"2-2","g2":3,"b":"E","w":1},{"d":"2026-12-18","ds":"Dec 18","lg":"Serie A","h":"Lecce","a":"Internazionale","ht":"0-3","ft":"1-5","g2":3,"b":"E","w":1},{"d":"2026-12-19","ds":"Dec 19","lg":"2. Bundesliga","h":"St. Pauli","a":"Hertha Berlin","ht":"0-2","ft":"1-4","g2":3,"b":"E","w":1},{"d":"2026-12-19","ds":"Dec 19","lg":"Championship","h":"Swansea City","a":"Preston North End","ht":"1-0","ft":"1-1","g2":1,"b":"E","w":1},{"d":"2026-12-19","ds":"Dec 19","lg":"Championship","h":"Bristol City","a":"Cardiff City","ht":"1-1","ft":"1-4","g2":3,"b":"E","w":1},{"d":"2026-12-19","ds":"Dec 19","lg":"League One","h":"Barnsley","a":"Huddersfield Town","ht":"2-1","ft":"3-4","g2":4,"b":"E","w":1},{"d":"2026-12-19","ds":"Dec 19","lg":"La Liga","h":"Sevilla","a":"Racing Santander","ht":"2-0","ft":"4-0","g2":2,"b":"E","w":1},{"d":"2026-12-19","ds":"Dec 19","lg":"Serie B","h":"Benevento","a":"Pisa","ht":"2-1","ft":"4-1","g2":2,"b":"E","w":1},{"d":"2026-12-19","ds":"Dec 19","lg":"Bundesliga","h":"SV Elversberg","a":"Hamburg SV","ht":"0-0","ft":"1-1","g2":2,"b":"E","w":1},{"d":"2026-12-19","ds":"Dec 19","lg":"Bundesliga","h":"Mainz","a":"FC Cologne","ht":"2-1","ft":"2-2","g2":1,"b":"E","w":1},{"d":"2026-12-19","ds":"Dec 19","lg":"Bundesliga","h":"FC Augsburg","a":"SC Paderborn 07","ht":"0-1","ft":"3-2","g2":4,"b":"G","w":1},{"d":"2026-12-19","ds":"Dec 19","lg":"Bundesliga","h":"Bayer Leverkusen","a":"Eintracht Frankfurt","ht":"1-0","ft":"4-1","g2":4,"b":"D","w":1},{"d":"2026-12-19","ds":"Dec 19","lg":"Premier League","h":"AFC Bournemouth","a":"Coventry City","ht":"1-0","ft":"1-1","g2":1,"b":"E","w":1},{"d":"2026-12-19","ds":"Dec 19","lg":"Pro League","h":"Waasland-Beveren","a":"KV Mechelen","ht":"0-1","ft":"1-1","g2":1,"b":"E","w":1},{"d":"2026-12-19","ds":"Dec 19","lg":"League One","h":"Wigan Athletic","a":"Peterborough United","ht":"0-1","ft":"1-1","g2":1,"b":"E","w":1},{"d":"2026-12-19","ds":"Dec 19","lg":"League One","h":"Reading","a":"Leicester City","ht":"1-1","ft":"2-1","g2":1,"b":"E","w":1},{"d":"2026-12-19","ds":"Dec 19","lg":"League One","h":"Plymouth Argyle","a":"Mansfield Town","ht":"1-2","ft":"2-2","g2":1,"b":"E","w":1},{"d":"2026-12-19","ds":"Dec 19","lg":"Championship","h":"Southampton","a":"Blackburn Rovers","ht":"1-1","ft":"3-2","g2":3,"b":"G","w":1},{"d":"2026-12-19","ds":"Dec 19","lg":"League Two","h":"Gillingham","a":"Cheltenham Town","ht":"0-0","ft":"1-0","g2":1,"b":"E","w":1},{"d":"2026-12-19","ds":"Dec 19","lg":"Scottish Premiership","h":"Dundee United","a":"Kilmarnock","ht":"0-0","ft":"1-0","g2":1,"b":"E","w":1},{"d":"2026-12-19","ds":"Dec 19","lg":"Premier League","h":"Manchester City","a":"Hull City","ht":"1-0","ft":"2-1","g2":2,"b":"G","w":1},{"d":"2026-12-19","ds":"Dec 19","lg":"Eerste Divisie","h":"VVV-Venlo","a":"Jong FC Utrecht","ht":"1-0","ft":"2-3","g2":4,"b":"G","w":1},{"d":"2026-12-19","ds":"Dec 19","lg":"Süper Lig","h":"Galatasaray","a":"Alanyaspor","ht":"1-0","ft":"1-1","g2":1,"b":"E","w":1},{"d":"2026-12-19","ds":"Dec 19","lg":"La Liga 2","h":"Real Sociedad II","a":"Córdoba","ht":"1-2","ft":"2-2","g2":1,"b":"E","w":1},{"d":"2026-12-19","ds":"Dec 19","lg":"Bundesliga","h":"RB Leipzig","a":"Borussia Dortmund","ht":"1-0","ft":"2-0","g2":1,"b":"G","w":1},{"d":"2026-12-19","ds":"Dec 19","lg":"La Liga","h":"Osasuna","a":"Villarreal","ht":"1-3","ft":"1-3","g2":0,"b":"E","w":0},{"d":"2026-12-19","ds":"Dec 19","lg":"Eerste Divisie","h":"Almere City","a":"Vitesse","ht":"0-0","ft":"0-1","g2":1,"b":"E","w":1},{"d":"2026-12-19","ds":"Dec 19","lg":"Serie A","h":"AS Roma","a":"Juventus","ht":"0-2","ft":"0-3","g2":1,"b":"E","w":1},{"d":"2026-12-19","ds":"Dec 19","lg":"Pro League","h":"Lommel SK","a":"RAAL La Louvière","ht":"1-1","ft":"3-3","g2":4,"b":"E","w":1},{"d":"2026-12-19","ds":"Dec 19","lg":"Pro League","h":"Royal Charleroi SC","a":"Racing Genk","ht":"1-1","ft":"2-3","g2":3,"b":"E","w":1},{"d":"2026-12-19","ds":"Dec 19","lg":"La Liga 2","h":"Almería","a":"Real Valladolid","ht":"0-3","ft":"1-3","g2":1,"b":"E","w":1},{"d":"2026-12-19","ds":"Dec 19","lg":"La Liga","h":"Barcelona","a":"Real Sociedad","ht":"2-0","ft":"3-0","g2":1,"b":"D","w":1},{"d":"2026-12-20","ds":"Dec 20","lg":"Scottish Premiership","h":"Aberdeen","a":"Celtic","ht":"0-2","ft":"0-3","g2":1,"b":"D","w":1},{"d":"2026-12-20","ds":"Dec 20","lg":"2. Bundesliga","h":"1. FC Heidenheim 1846","a":"TSV Eintracht Braunschweig","ht":"1-1","ft":"3-2","g2":3,"b":"E","w":1},{"d":"2026-12-20","ds":"Dec 20","lg":"2. Bundesliga","h":"Hannover 96","a":"Kaiserslautern","ht":"2-1","ft":"3-1","g2":1,"b":"E","w":1},{"d":"2026-12-20","ds":"Dec 20","lg":"La Liga","h":"Rayo Vallecano","a":"Málaga","ht":"1-1","ft":"3-2","g2":3,"b":"D","w":1},{"d":"2026-12-20","ds":"Dec 20","lg":"Premier League","h":"Brighton & Hove Albion","a":"Ipswich Town","ht":"1-0","ft":"4-0","g2":3,"b":"E","w":1},{"d":"2026-12-20","ds":"Dec 20","lg":"Pro League","h":"Sint-Truidense","a":"KV Kortrijk","ht":"2-0","ft":"5-1","g2":4,"b":"E","w":1},{"d":"2026-12-20","ds":"Dec 20","lg":"Super League Greece","h":"Olympiacos","a":"Panetolikos","ht":"1-0","ft":"4-0","g2":3,"b":"G","w":1},{"d":"2026-12-20","ds":"Dec 20","lg":"Süper Lig","h":"Besiktas","a":"Caykur Rizespor","ht":"1-0","ft":"3-0","g2":2,"b":"D","w":1},{"d":"2026-12-20","ds":"Dec 20","lg":"National League","h":"Carlisle United","a":"Aldershot Town","ht":"2-0","ft":"3-2","g2":3,"b":"D","w":1},{"d":"2026-12-20","ds":"Dec 20","lg":"Premier League","h":"Arsenal","a":"Manchester United","ht":"2-1","ft":"3-2","g2":2,"b":"E","w":1},{"d":"2026-12-20","ds":"Dec 20","lg":"Super League Greece","h":"OFI Crete","a":"Kalamata","ht":"0-0","ft":"1-0","g2":1,"b":"G","w":1},{"d":"2026-12-20","ds":"Dec 20","lg":"Pro League","h":"Union St.-Gilloise","a":"Club Brugge","ht":"2-1","ft":"2-2","g2":1,"b":"E","w":1},{"d":"2026-12-20","ds":"Dec 20","lg":"Super League Greece","h":"Aris","a":"AEK Athens","ht":"0-0","ft":"0-0","g2":0,"b":"E","w":0}]};
+
+const state = {
+  data: FALLBACK_DATA,
+  bankroll: 500,
+  stakePct: 0.03,
+  odds: 1.30,
+  filter: "ALL",
+  shown: 15
+};
+
+const tg = () => (window.Telegram && window.Telegram.WebApp) ? window.Telegram.WebApp : null;
+
+function haptic(type) {
+  try {
+    const w = tg();
+    if (w && w.HapticFeedback) {
+      if (type === "select") w.HapticFeedback.selectionChanged();
+      else w.HapticFeedback.impactOccurred("light");
+    }
+  } catch (_) {}
+}
+
+function handleLinkClick(e, httpsUrl, tgUrl) {
+  haptic("tap");
+  const w = tg();
+  if (w && w.initData && typeof w.openTelegramLink === "function") {
+    e.preventDefault();
+    w.openTelegramLink(httpsUrl);
+    return;
+  }
+  const isMobile = /Android|iPhone|iPad|iPod|Telegram/i.test(navigator.userAgent);
+  if (isMobile && tgUrl) {
+    e.preventDefault();
+    let opened = false;
+    const onHide = () => { opened = true; };
+    document.addEventListener("visibilitychange", onHide, { once: true });
+    window.location.href = tgUrl;
+    setTimeout(() => {
+      document.removeEventListener("visibilitychange", onHide);
+      if (!opened && !document.hidden) {
+        window.location.href = httpsUrl;
+      }
+    }, 900);
+  }
+}
+
+function fmtUsd(v, signed) {
+  const abs = Math.abs(v);
+  const str = abs.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  if (!signed) return "$" + str;
+  return (v >= 0 ? "+$" : "-$") + str;
+}
+
+function esc(s) {
+  return String(s || "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+}
+
+function renderHero() {
+  const s = state.data.summary || { w:0, l:0, n:0, wr:0, u130:0, roi130:0, best_streak:0 };
+  document.getElementById("heroWr").textContent = s.wr.toFixed(1) + "%";
+  document.getElementById("heroRec").textContent = `${s.w}W - ${s.l}L`;
+  const uEl = document.getElementById("heroUnits");
+  uEl.textContent = (s.u130 >= 0 ? "+" : "") + s.u130.toFixed(2) + "u";
+  uEl.className = "kpi-v num " + (s.u130 >= 0 ? "pos" : "");
+  document.getElementById("heroRoi").textContent = (s.roi130 >= 0 ? "+" : "") + s.roi130.toFixed(1) + "%";
+  document.getElementById("heroStreak").textContent = `${s.best_streak}W`;
+  document.getElementById("heroCount").textContent = String(s.n);
+  document.getElementById("updatedLbl").textContent = state.data.updated_label ? `Synced ${state.data.updated_label}` : "Synced live";
+
+  const circ = 2 * Math.PI * 50;
+  const offset = circ * (1 - Math.max(0, Math.min(100, s.wr)) / 100);
+  requestAnimationFrame(() => {
+    document.getElementById("wrArc").style.strokeDashoffset = offset.toFixed(2);
+  });
+
+  const t = state.data.tiers || { D:{n:0}, G:{n:0}, E:{n:0} };
+  const map = {
+    ALL: `All (${s.n})`,
+    WIN: `✅ Wins (${s.w})`,
+    LOSS: `❌ Losses (${s.l})`,
+    D: `💎 Diamond (${t.D.n})`,
+    G: `🟢 Green (${t.G.n})`,
+    E: `⚪ Entry (${t.E.n})`
+  };
+  document.querySelectorAll("#filterBar .f-chip").forEach(btn => {
+    const k = btn.dataset.filter;
+    if (map[k]) btn.textContent = map[k];
+  });
+}
+
+function renderTiers() {
+  const t = state.data.tiers || {};
+  ["D","G","E"].forEach(k => {
+    const info = t[k] || { w:0, l:0, n:0, wr:0 };
+    document.getElementById(`t${k}Wr`).textContent = info.n ? info.wr.toFixed(1) + "%" : "—";
+    document.getElementById(`t${k}Rec`).textContent = `${info.w}/${info.n}`;
+    document.getElementById(`t${k}Fill`).style.width = `${Math.max(0, Math.min(100, info.wr))}%`;
+  });
+}
+
+function renderSimulator() {
+  const picks = state.data.picks || [];
+  const stake = state.bankroll * state.stakePct;
+  const winProfit = stake * (state.odds - 1);
+
+  let cum = 0;
+  const pts = [0];
+  for (let i = 0; i < picks.length; i++) {
+    cum += picks[i].w === 1 ? winProfit : -stake;
+    pts.push(cum);
+  }
+  const endBank = state.bankroll + cum;
+  const growth = state.bankroll > 0 ? (cum / state.bankroll) * 100 : 0;
+
+  document.getElementById("bankVal").textContent = "$" + state.bankroll.toLocaleString("en-US");
+  const pEl = document.getElementById("simProfit");
+  pEl.textContent = fmtUsd(cum, true);
+  pEl.style.color = cum >= 0 ? "#FFFFFF" : "#FCA5A5";
+  const gEl = document.getElementById("simGrowth");
+  gEl.textContent = `${growth >= 0 ? "+" : ""}${growth.toFixed(1)}% bankroll growth`;
+  gEl.style.color = cum >= 0 ? "var(--green-bright)" : "#FCA5A5";
+  document.getElementById("simStake").textContent = fmtUsd(stake, false);
+  document.getElementById("simWinAmt").textContent = fmtUsd(winProfit, true);
+  document.getElementById("simEndBank").textContent = fmtUsd(endBank, false);
+  document.getElementById("chartEndLbl").textContent = fmtUsd(cum, true);
+
+  drawEquityCurve(pts);
+}
+
+function drawEquityCurve(pts) {
+  const svg = document.getElementById("equitySvg");
+  const W = 460, H = 132, padX = 8, padY = 14;
+  if (pts.length < 2) {
+    svg.innerHTML = "";
+    return;
+  }
+  const minV = Math.min(0, ...pts);
+  const maxV = Math.max(1, ...pts);
+  const span = (maxV - minV) || 1;
+  const xStep = (W - padX * 2) / (pts.length - 1);
+  const yOf = v => H - padY - ((v - minV) / span) * (H - padY * 2);
+
+  const coords = pts.map((v, i) => [+(padX + i * xStep).toFixed(1), +yOf(v).toFixed(1)]);
+  const lineD = coords.map((c, i) => (i === 0 ? "M" : "L") + c[0] + "," + c[1]).join(" ");
+  const zeroY = +yOf(0).toFixed(1);
+  const areaD = `${lineD} L${coords[coords.length - 1][0]},${zeroY} L${coords[0][0]},${zeroY} Z`;
+
+  let markers = "";
+  for (let i = 1; i < pts.length; i++) {
+    if (pts[i] < pts[i - 1]) {
+      markers += `<circle cx="${coords[i][0]}" cy="${coords[i][1]}" r="3" fill="#EF4444" stroke="#080A0F" stroke-width="1.2"/>`;
+    }
+  }
+  const last = coords[coords.length - 1];
+  markers += `<circle cx="${last[0]}" cy="${last[1]}" r="6.5" fill="rgba(229,193,88,0.28)"/>`;
+  markers += `<circle cx="${last[0]}" cy="${last[1]}" r="3.6" fill="#E5C158" stroke="#080A0F" stroke-width="1.4"/>`;
+
+  svg.innerHTML = `
+    <defs>
+      <linearGradient id="eqFill" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#34D399" stop-opacity="0.34"/>
+        <stop offset="100%" stop-color="#10B981" stop-opacity="0.0"/>
+      </linearGradient>
+      <linearGradient id="eqStroke" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="#E5C158"/>
+        <stop offset="100%" stop-color="#34D399"/>
+      </linearGradient>
+    </defs>
+    <line x1="${padX}" y1="${zeroY}" x2="${W - padX}" y2="${zeroY}" stroke="rgba(255,255,255,0.12)" stroke-dasharray="3 4" stroke-width="1"/>
+    <path d="${areaD}" fill="url(#eqFill)"/>
+    <path d="${lineD}" fill="none" stroke="url(#eqStroke)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+    ${markers}
+  `;
+}
+
+function renderLog() {
+  const all = (state.data.picks || []).slice().reverse();
+  const f = state.filter;
+  const filtered = all.filter(p => {
+    if (f === "ALL") return true;
+    if (f === "WIN") return p.w === 1;
+    if (f === "LOSS") return p.w === 0;
+    return p.b === f;
+  });
+
+  const listEl = document.getElementById("logList");
+  const slice = filtered.slice(0, state.shown);
+  const badgeMeta = { D: ["💎 DIAMOND", "b-D"], G: ["🟢 GREEN", "b-G"], E: ["⚪ ENTRY", "b-E"] };
+
+  if (!slice.length) {
+    listEl.innerHTML = `<div style="text-align:center;color:var(--muted);padding:18px;font-size:12.5px">No matching settled selections yet.</div>`;
+  } else {
+    listEl.innerHTML = slice.map(p => {
+      const bm = badgeMeta[p.b] || badgeMeta.E;
+      const isWin = p.w === 1;
+      return `
+        <div class="pick-row ${isWin ? "" : "loss"}">
+          <div class="pick-left">
+            <div class="pick-meta">
+              <span class="b-tag ${bm[1]}">${bm[0]}</span>
+              <span>${esc(p.ds || p.d)}</span>
+              <span>•</span>
+              <span>${esc(p.lg)}</span>
+            </div>
+            <div class="pick-teams">${esc(p.h)} vs ${esc(p.a)}</div>
+            <div class="pick-scores num">HT <b>${esc(p.ht)}</b> ➜ FT <b>${esc(p.ft)}</b> (+${p.g2} in 2H)</div>
+          </div>
+          <div class="res-pill ${isWin ? "res-win" : "res-loss"}">${isWin ? "✅ WIN" : "❌ LOSS"}</div>
+        </div>`;
+    }).join("");
+  }
+
+  const moreBtn = document.getElementById("moreBtn");
+  if (filtered.length > state.shown) {
+    moreBtn.style.display = "block";
+    moreBtn.textContent = `Load More (${filtered.length - state.shown} remaining)`;
+  } else {
+    moreBtn.style.display = "none";
+  }
+}
+
+function bindEvents() {
+  const slider = document.getElementById("bankSlider");
+  slider.addEventListener("input", e => {
+    state.bankroll = Number(e.target.value);
+    document.querySelectorAll("#bankPresets .pill-btn").forEach(b => {
+      b.classList.toggle("active", Number(b.dataset.bank) === state.bankroll);
+    });
+    renderSimulator();
+  });
+
+  document.getElementById("bankPresets").addEventListener("click", e => {
+    const btn = e.target.closest(".pill-btn");
+    if (!btn) return;
+    haptic("select");
+    state.bankroll = Number(btn.dataset.bank);
+    slider.value = String(state.bankroll);
+    document.querySelectorAll("#bankPresets .pill-btn").forEach(b => b.classList.toggle("active", b === btn));
+    renderSimulator();
+  });
+
+  document.getElementById("stakeSeg").addEventListener("click", e => {
+    const btn = e.target.closest("button");
+    if (!btn) return;
+    haptic("select");
+    state.stakePct = Number(btn.dataset.stake);
+    document.querySelectorAll("#stakeSeg button").forEach(b => b.classList.toggle("active", b === btn));
+    renderSimulator();
+  });
+
+  document.getElementById("oddsSeg").addEventListener("click", e => {
+    const btn = e.target.closest("button");
+    if (!btn) return;
+    haptic("select");
+    state.odds = Number(btn.dataset.odds);
+    document.querySelectorAll("#oddsSeg button").forEach(b => b.classList.toggle("active", b === btn));
+    renderSimulator();
+  });
+
+  document.getElementById("filterBar").addEventListener("click", e => {
+    const chip = e.target.closest(".f-chip");
+    if (!chip) return;
+    haptic("select");
+    state.filter = chip.dataset.filter;
+    state.shown = 15;
+    document.querySelectorAll("#filterBar .f-chip").forEach(c => c.classList.toggle("active", c === chip));
+    renderLog();
+  });
+
+  document.querySelectorAll("[data-tier-jump]").forEach(card => {
+    card.addEventListener("click", () => {
+      haptic("select");
+      const k = card.dataset.tierJump;
+      state.filter = k;
+      state.shown = 15;
+      document.querySelectorAll("#filterBar .f-chip").forEach(c => c.classList.toggle("active", c.dataset.filter === k));
+      renderLog();
+      document.getElementById("logSection").scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  });
+
+  document.getElementById("moreBtn").addEventListener("click", () => {
+    haptic("tap");
+    state.shown += 20;
+    renderLog();
+  });
+
+  document.querySelectorAll(".faq-q").forEach(q => {
+    q.addEventListener("click", () => {
+      haptic("select");
+      q.parentElement.classList.toggle("open");
+    });
+  });
+
+  const vipBtn = document.getElementById("vipCtaBtn");
+  const freeBtn = document.getElementById("freeCtaBtn");
+  vipBtn.href = CONFIG.VIP_URL;
+  freeBtn.href = CONFIG.FREE_CHANNEL_URL;
+  vipBtn.addEventListener("click", e => handleLinkClick(e, CONFIG.VIP_URL, CONFIG.VIP_TG_URL));
+  freeBtn.addEventListener("click", e => handleLinkClick(e, CONFIG.FREE_CHANNEL_URL, CONFIG.FREE_TG_URL));
+}
+
+async function fetchJsonWithTimeout(url, timeoutMs) {
+  const ctrl = typeof AbortController !== "undefined" ? new AbortController() : null;
+  const timer = ctrl ? setTimeout(() => ctrl.abort(), timeoutMs) : null;
+  try {
+    const res = await fetch(url, { cache: "no-store", signal: ctrl ? ctrl.signal : undefined });
+    if (!res.ok) return null;
+    const json = await res.json();
+    if (json && json.summary && Array.isArray(json.picks)) return json;
+    return null;
+  } catch (_) {
+    return null;
+  } finally {
+    if (timer) clearTimeout(timer);
+  }
+}
+
+async function fetchFreshStats() {
+  const bust = Math.floor(Date.now() / 60000);
+  for (const baseUrl of CONFIG.STATS_SOURCES) {
+    const json = await fetchJsonWithTimeout(`${baseUrl}?t=${bust}`, 4000);
+    if (json) {
+      state.data = json;
+      renderHero();
+      renderTiers();
+      renderSimulator();
+      renderLog();
+      return;
+    }
+  }
+}
+
+function init() {
+  try {
+    const w = tg();
+    if (w) {
+      w.ready();
+      w.expand();
+      if (typeof w.setHeaderColor === "function") w.setHeaderColor("#080A0F");
+      if (typeof w.setBackgroundColor === "function") w.setBackgroundColor("#080A0F");
+    }
+  } catch (_) {}
+  bindEvents();
+  renderHero();
+  renderTiers();
+  renderSimulator();
+  renderLog();
+  fetchFreshStats();
+}
+
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", init);
+} else {
+  init();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,145 @@
+name: 2nd Half Coach — 100% Autopilot Growth v4.1 (Shorts + Weekly 16:9 HD + SEO)
+
+on:
+  schedule:
+    # Daily Slot 1: 14:30 UTC (18:00 IRST) -> Winning Match Short #1 (or 1 Off-Day Edu Short)
+    - cron: '30 14 * * *'
+    # Daily Slot 2: 18:30 UTC (22:00 IRST) -> Winning Match Short #2 (skips cleanly on off-days)
+    - cron: '30 18 * * *'
+    # Daily Slot 3: 20:45 UTC (00:15 IRST) -> Daily Recap Short + SEO Blogger + Telegraph
+    - cron: '45 20 * * *'
+    # Weekly Long-Form #1: Monday 16:00 UTC (19:30 IRST) -> Weekly Live Audit & Weekend Case Studies (16:9 HD)
+    - cron: '0 16 * * 1'
+    # Weekly Long-Form #2: Thursday 16:00 UTC (19:30 IRST) -> Deep-Dive Strategy & Bankroll Math (16:9 HD)
+    - cron: '0 16 * * 4'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Run mode (match_short, edu_short, long_edu, long_weekly, autopilot, youtube_only, articles_only, test_dry, test_long_dry)'
+        required: true
+        default: 'test_long_dry'
+        type: choice
+        options:
+          - test_long_dry
+          - long_edu
+          - long_weekly
+          - match_short
+          - edu_short
+          - autopilot
+          - youtube_only
+          - articles_only
+          - test_dry
+      force:
+        description: 'Force publish even if cap/date already posted'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: coach2h-growth-autopilot
+  cancel-in-progress: false
+
+jobs:
+  autopilot-growth:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Checkout Core Vault
+        uses: actions/checkout@v4
+        with:
+          repository: bettingshahinkhan-lab/coach-core-vault
+          token: ${{ secrets.CORE_VAULT_TOKEN }}
+          path: _vault
+
+      - name: Load Core Runtime Files
+        run: |
+          mkdir -p data public_site
+          cp _vault/*.py ./
+          if [ -f _vault/live_backtest_dataset.csv ]; then
+            cp _vault/live_backtest_dataset.csv data/live_backtest_dataset.csv
+          fi
+
+      - name: Setup Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Media & Voice Dependencies
+        timeout-minutes: 3
+        run: |
+          pip install --prefer-binary --default-timeout=30 --retries=2 requests pillow edge-tts
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            sudo DEBIAN_FRONTEND=noninteractive apt-get update -qq
+            sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq ffmpeg
+          fi
+
+      - name: Run 100% Autopilot Publisher v4.1
+        timeout-minutes: 14
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
+          COVERR_API_KEY: ${{ secrets.COVERR_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          BLOGGER_BLOG_ID: ${{ vars.BLOGGER_BLOG_ID || '' }}
+          MINI_APP_URL: ${{ vars.MINI_APP_URL || 'https://coach2h-desk.netlify.app' }}
+          YT_PRIVACY: ${{ vars.YT_PRIVACY || 'public' }}
+          YT_VOICE: ${{ vars.YT_VOICE || 'en-US-AndrewMultilingualNeural' }}
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            if [ "${{ github.event.schedule }}" = "45 20 * * *" ]; then
+              MODE="autopilot"
+            elif [ "${{ github.event.schedule }}" = "0 16 * * 1" ]; then
+              MODE="long_weekly"
+            elif [ "${{ github.event.schedule }}" = "0 16 * * 4" ]; then
+              MODE="long_edu"
+            else
+              MODE="match_short"
+            fi
+          else
+            MODE="${{ github.event.inputs.mode || 'match_short' }}"
+          fi
+
+          FORCE_FLAG=""
+          if [ "${{ github.event.inputs.force }}" = "true" ]; then
+            FORCE_FLAG="--force"
+          fi
+
+          echo "Running growth_agent.py --mode $MODE $FORCE_FLAG"
+          python growth_agent.py --mode "$MODE" $FORCE_FLAG
+
+      - name: Clean Runtime Workspace
+        run: |
+          rm -rf _vault growth_out
+          for f in ./*.py; do
+            [ -e "$f" ] || continue
+            if git ls-files --error-unmatch "$f" >/dev/null 2>&1; then
+              git checkout -- "$f"
+            else
+              rm -f "$f"
+            fi
+          done
+          if git ls-files --error-unmatch data/live_backtest_dataset.csv >/dev/null 2>&1; then
+            git checkout -- data/live_backtest_dataset.csv
+          else
+            rm -f data/live_backtest_dataset.csv
+          fi
+
+      - name: Persist Publish State
+        run: |
+          git config user.name "2nd Half Coach Desk"
+          git config user.email "desk@coach2h.local"
+          [ -f data/growth_publish_state.json ] && git add data/growth_publish_state.json
+          if ! git diff --cached --quiet; then
+            git commit -m "growth: save autopilot publish state"
+            git pull --rebase --autostash || true
+            git push
+          fi

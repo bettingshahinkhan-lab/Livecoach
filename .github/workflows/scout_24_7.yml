@@ -1,0 +1,147 @@
+name: 2nd Half Coach — 24/7 Live Desk (Dual-Channel + Mini-App)
+
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Run mode (preview, pin_post, test, demo, scout, stats, daily, sync)'
+        required: true
+        default: 'preview'
+        type: choice
+        options:
+          - preview
+          - pin_post
+          - test
+          - demo
+          - scout
+          - stats
+          - daily
+          - sync
+
+permissions:
+  contents: write
+
+concurrency:
+  group: head-coach-scout-v42-state
+  cancel-in-progress: false
+
+jobs:
+  scout-24-7:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Checkout Core Vault
+        uses: actions/checkout@v4
+        with:
+          repository: bettingshahinkhan-lab/coach-core-vault
+          token: ${{ secrets.CORE_VAULT_TOKEN }}
+          path: _vault
+
+      - name: Load Core Runtime Files
+        run: |
+          mkdir -p data public_site
+          cp _vault/*.py ./
+          if [ -f _vault/live_backtest_dataset.csv ]; then
+            cp _vault/live_backtest_dataset.csv data/live_backtest_dataset.csv
+          fi
+
+      - name: Setup Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Dependencies
+        run: pip install -r requirements.txt
+
+      - name: Ensure Data Files Exist
+        run: |
+          mkdir -p data public_site
+          [ -f data/daily_odds_cache.json ] || echo '{"date": "", "leagues": {}, "fetched_leagues_today": []}' > data/daily_odds_cache.json
+          [ -f data/pending_matches.json ] || echo '{"pending": {}}' > data/pending_matches.json
+          [ -f data/sent_alerts.json ] || echo '{"sent": {}}' > data/sent_alerts.json
+          [ -f data/settled_history.json ] || echo '{"settled": []}' > data/settled_history.json
+          [ -f data/daily_report_state.json ] || echo '{"last_reported_irst_date": ""}' > data/daily_report_state.json
+          [ -f data/bot_updates_state.json ] || echo '{"last_update_id": 0, "webhook_cleared": false, "reminded_users": {}}' > data/bot_updates_state.json
+          [ -f data/channel_publish_state.json ] || echo '{"free_daily_counts": {}, "published_ht": {}, "settled_ft": {}}' > data/channel_publish_state.json
+
+      - name: Run 2nd Half Coach Live Desk & Public Mini-App Export
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          FREE_CHANNEL_ID: ${{ secrets.FREE_CHANNEL_ID }}
+          VIP_CHANNEL_ID: ${{ secrets.VIP_CHANNEL_ID }}
+          NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
+          NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+          FREE_DAILY_LIMIT: ${{ vars.FREE_DAILY_LIMIT || '3' }}
+          MINI_APP_URL: ${{ vars.MINI_APP_URL || '' }}
+          VIP_PAY_URL: ${{ vars.VIP_PAY_URL || '' }}
+          ALERT_LEVEL: ${{ vars.ALERT_LEVEL || 'all' }}
+          FT_NOTIFY_LEVEL: ${{ vars.FT_NOTIFY_LEVEL || 'all_confirmed' }}
+        run: |
+          MODE="${{ github.event.inputs.mode || 'scout' }}"
+          echo "Running scout_agent.py --mode $MODE"
+          python scout_agent.py --mode "$MODE"
+          if [ -f export_public_stats.py ]; then
+            python export_public_stats.py || true
+          fi
+
+      - name: Run Telegram Menu & VIP Join Reminders
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          VIP_PAY_URL: ${{ vars.VIP_PAY_URL || '' }}
+          MINI_APP_URL: ${{ vars.MINI_APP_URL || '' }}
+        run: |
+          if [ -f telegram_menu.py ]; then
+            python telegram_menu.py
+          fi
+
+      - name: Sync Private Dataset
+        run: |
+          if [ -f data/live_backtest_dataset.csv ]; then
+            cp data/live_backtest_dataset.csv _vault/live_backtest_dataset.csv
+            cd _vault
+            git config user.name "2nd Half Coach Desk"
+            git config user.email "desk@coach2h.local"
+            git add live_backtest_dataset.csv
+            if ! git diff --cached --quiet; then
+              git commit -m "data: sync private dataset"
+              git pull --rebase --autostash || true
+              git push
+            fi
+          fi
+
+      - name: Clean Runtime Workspace
+        run: |
+          rm -rf _vault
+          for f in ./*.py; do
+            [ -e "$f" ] || continue
+            if git ls-files --error-unmatch "$f" >/dev/null 2>&1; then
+              git checkout -- "$f"
+            else
+              rm -f "$f"
+            fi
+          done
+          if git ls-files --error-unmatch data/live_backtest_dataset.csv >/dev/null 2>&1; then
+            git checkout -- data/live_backtest_dataset.csv
+          else
+            rm -f data/live_backtest_dataset.csv
+          fi
+
+      - name: Persist Live State & Public Stats
+        run: |
+          git config user.name "2nd Half Coach Desk"
+          git config user.email "desk@coach2h.local"
+          git add data/daily_odds_cache.json data/pending_matches.json data/settled_history.json data/sent_alerts.json data/team_history_7g.json data/daily_report_state.json data/bot_updates_state.json data/channel_publish_state.json
+          [ -f data/public_stats_deploy.json ] && git add data/public_stats_deploy.json
+          [ -f public_site/live_stats.json ] && git add public_site/live_stats.json
+          if ! git diff --cached --quiet; then
+            git commit -m "data: live desk sync & public stats"
+            git pull --rebase --autostash || true
+            git push
+          fi

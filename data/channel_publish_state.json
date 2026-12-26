@@ -1,0 +1,274 @@
+{
+  "free_daily_counts": {
+    "2026-12-21": 3,
+    "2026-12-22": 3,
+    "2026-12-23": 1,
+    "2026-12-26": 3,
+    "2026-12-27": 2
+  },
+  "published_ht": {
+    "KSA_401900900": {
+      "date_irst": "2026-12-21",
+      "vip": true,
+      "free_mode": "full",
+      "free_slot": 1,
+      "badge": "GREEN",
+      "ts_utc": "2026-12-21T15:35:33Z"
+    },
+    "KSA_401900903": {
+      "date_irst": "2026-12-21",
+      "vip": true,
+      "free_mode": "full",
+      "free_slot": 2,
+      "badge": "ENTRY",
+      "ts_utc": "2026-12-21T17:55:28Z"
+    },
+    "P1_401885360": {
+      "date_irst": "2026-12-21",
+      "vip": false,
+      "free_mode": "full",
+      "free_slot": 3,
+      "badge": "DIAMOND",
+      "ts_utc": "2026-12-21T19:35:32Z"
+    },
+    "SP1_401882765": {
+      "date_irst": "2026-12-22",
+      "vip": true,
+      "free_mode": "full",
+      "free_slot": 1,
+      "badge": "ENTRY",
+      "ts_utc": "2026-12-21T20:55:28Z"
+    },
+    "P1_401885362": {
+      "date_irst": "2026-12-22",
+      "vip": true,
+      "free_mode": "full",
+      "free_slot": 2,
+      "badge": "GREEN",
+      "ts_utc": "2026-12-21T21:40:54Z"
+    },
+    "P1_401885363": {
+      "date_irst": "2026-12-22",
+      "vip": true,
+      "free_mode": "full",
+      "free_slot": 3,
+      "badge": "ENTRY",
+      "ts_utc": "2026-12-22T19:30:55Z"
+    },
+    "P1_401885358": {
+      "date_irst": "2026-12-23",
+      "vip": true,
+      "free_mode": "full",
+      "free_slot": 1,
+      "badge": "DIAMOND",
+      "ts_utc": "2026-12-22T21:45:59Z"
+    },
+    "AUS_401892116": {
+      "date_irst": "2026-12-26",
+      "vip": true,
+      "free_mode": "full",
+      "free_slot": 1,
+      "badge": "ENTRY",
+      "ts_utc": "2026-12-26T09:30:49Z"
+    },
+    "B1_401878906": {
+      "date_irst": "2026-12-26",
+      "vip": true,
+      "free_mode": "full",
+      "free_slot": 2,
+      "badge": "GREEN",
+      "ts_utc": "2026-12-26T13:20:40Z"
+    },
+    "SC0_401878302": {
+      "date_irst": "2026-12-26",
+      "vip": true,
+      "free_mode": "full",
+      "free_slot": 3,
+      "badge": "DIAMOND",
+      "ts_utc": "2026-12-26T15:45:50Z"
+    },
+    "E1_401880076": {
+      "date_irst": "2026-12-26",
+      "vip": true,
+      "free_mode": "teaser",
+      "free_slot": 0,
+      "badge": "ENTRY",
+      "ts_utc": "2026-12-26T15:50:41Z"
+    },
+    "E1_401880074": {
+      "date_irst": "2026-12-26",
+      "vip": true,
+      "free_mode": "teaser",
+      "free_slot": 0,
+      "badge": "ENTRY",
+      "ts_utc": "2026-12-26T15:50:41Z"
+    },
+    "E1_401880069": {
+      "date_irst": "2026-12-26",
+      "vip": true,
+      "free_mode": "teaser",
+      "free_slot": 0,
+      "badge": "ENTRY",
+      "ts_utc": "2026-12-26T15:50:41Z"
+    },
+    "E1_401879679": {
+      "date_irst": "2026-12-26",
+      "vip": true,
+      "free_mode": "teaser",
+      "free_slot": 0,
+      "badge": "ENTRY",
+      "ts_utc": "2026-12-26T15:50:41Z"
+    },
+    "E1_401879678": {
+      "date_irst": "2026-12-26",
+      "vip": true,
+      "free_mode": "teaser",
+      "free_slot": 0,
+      "badge": "ENTRY",
+      "ts_utc": "2026-12-26T15:50:41Z"
+    },
+    "E2_401880046": {
+      "date_irst": "2026-12-26",
+      "vip": true,
+      "free_mode": "teaser",
+      "free_slot": 0,
+      "badge": "GREEN",
+      "ts_utc": "2026-12-26T15:50:41Z"
+    },
+    "E2_401880045": {
+      "date_irst": "2026-12-26",
+      "vip": true,
+      "free_mode": "teaser",
+      "free_slot": 0,
+      "badge": "GREEN",
+      "ts_utc": "2026-12-26T15:50:41Z"
+    },
+    "E2_401880044": {
+      "date_irst": "2026-12-26",
+      "vip": true,
+      "free_mode": "teaser",
+      "free_slot": 0,
+      "badge": "ENTRY",
+      "ts_utc": "2026-12-26T15:50:41Z"
+    },
+    "E2_401880040": {
+      "date_irst": "2026-12-26",
+      "vip": true,
+      "free_mode": "teaser",
+      "free_slot": 0,
+      "badge": "ENTRY",
+      "ts_utc": "2026-12-26T15:50:41Z"
+    },
+    "E2_401880039": {
+      "date_irst": "2026-12-26",
+      "vip": true,
+      "free_mode": "teaser",
+      "free_slot": 0,
+      "badge": "ENTRY",
+      "ts_utc": "2026-12-26T15:50:41Z"
+    },
+    "E3_401880699": {
+      "date_irst": "2026-12-26",
+      "vip": true,
+      "free_mode": "teaser",
+      "free_slot": 0,
+      "badge": "ENTRY",
+      "ts_utc": "2026-12-26T15:50:41Z"
+    },
+    "E3_401880697": {
+      "date_irst": "2026-12-26",
+      "vip": true,
+      "free_mode": "teaser",
+      "free_slot": 0,
+      "badge": "ENTRY",
+      "ts_utc": "2026-12-26T15:50:41Z"
+    },
+    "EC_401889131": {
+      "date_irst": "2026-12-26",
+      "vip": true,
+      "free_mode": "teaser",
+      "free_slot": 0,
+      "badge": "DIAMOND",
+      "ts_utc": "2026-12-26T15:50:41Z"
+    },
+    "SC1_401878497": {
+      "date_irst": "2026-12-26",
+      "vip": true,
+      "free_mode": "teaser",
+      "free_slot": 0,
+      "badge": "DIAMOND",
+      "ts_utc": "2026-12-26T15:50:41Z"
+    },
+    "E3_401880693": {
+      "date_irst": "2026-12-26",
+      "vip": true,
+      "free_mode": "teaser",
+      "free_slot": 0,
+      "badge": "ENTRY",
+      "ts_utc": "2026-12-26T15:55:33Z"
+    },
+    "E0_401878733": {
+      "date_irst": "2026-12-26",
+      "vip": true,
+      "free_mode": "teaser",
+      "free_slot": 0,
+      "badge": "ENTRY",
+      "ts_utc": "2026-12-26T18:20:39Z"
+    },
+    "SC0_401878298": {
+      "date_irst": "2026-12-26",
+      "vip": true,
+      "free_mode": "teaser",
+      "free_slot": 0,
+      "badge": "DIAMOND",
+      "ts_utc": "2026-12-26T18:35:31Z"
+    },
+    "B1_401878898": {
+      "date_irst": "2026-12-27",
+      "vip": true,
+      "free_mode": "full",
+      "free_slot": 1,
+      "badge": "GREEN",
+      "ts_utc": "2026-12-26T20:35:29Z"
+    },
+    "E0_401878732": {
+      "date_irst": "2026-12-27",
+      "vip": true,
+      "free_mode": "full",
+      "free_slot": 2,
+      "badge": "ENTRY",
+      "ts_utc": "2026-12-26T20:50:40Z"
+    }
+  },
+  "settled_ft": {
+    "KSA_401900900": "2026-12-21",
+    "KSA_401900903": "2026-12-21",
+    "P1_401885360": "2026-12-22",
+    "SP1_401882765": "2026-12-22",
+    "P1_401885362": "2026-12-22",
+    "P1_401885363": "2026-12-23",
+    "P1_401885358": "2026-12-23",
+    "AUS_401892116": "2026-12-26",
+    "B1_401878906": "2026-12-26",
+    "SC1_401878497": "2026-12-26",
+    "SC0_401878302": "2026-12-26",
+    "E1_401880074": "2026-12-26",
+    "E1_401880069": "2026-12-26",
+    "E2_401880046": "2026-12-26",
+    "E2_401880045": "2026-12-26",
+    "E2_401880044": "2026-12-26",
+    "E2_401880040": "2026-12-26",
+    "E2_401880039": "2026-12-26",
+    "E3_401880697": "2026-12-26",
+    "E3_401880693": "2026-12-26",
+    "E1_401880076": "2026-12-26",
+    "E1_401879679": "2026-12-26",
+    "E1_401879678": "2026-12-26",
+    "E3_401880699": "2026-12-26",
+    "EC_401889131": "2026-12-26",
+    "E0_401878733": "2026-12-26",
+    "SC0_401878298": "2026-12-26",
+    "B1_401878898": "2026-12-27",
+    "E0_401878732": "2026-12-27"
+  }
+}
