@@ -1024,13 +1024,13 @@
         "event_id": "401915248",
         "home_team": "Cartaginés",
         "away_team": "Alajuelense",
-        "oh": 2.1,
-        "od": 3.05,
-        "oa": 3.55,
+        "oh": 2.15,
+        "od": 2.95,
+        "oa": 3.6,
         "opening_oh": 2.1,
         "opening_oa": 3.5,
         "commence_time": "2026-12-27T02:00Z",
-        "captured_utc": "2026-12-26T23:01:01Z",
+        "captured_utc": "2026-12-26T23:15:39Z",
         "source": "espn_closing_prematch",
         "is_prematch_locked": true
       }
