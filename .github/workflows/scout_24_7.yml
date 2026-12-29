@@ -115,11 +115,16 @@ jobs:
             python export_public_stats.py || true
           fi
 
-      - name: Run Telegram Menu, VIP Reminders & YouTube Thumbnail Gate
+      - name: Run Telegram Menu, Coach Settlements, VIP Reminders & YouTube Gate
         continue-on-error: true
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          FREE_CHANNEL_ID: ${{ secrets.FREE_CHANNEL_ID }}
+          VIP_CHANNEL_ID: ${{ secrets.VIP_CHANNEL_ID }}
+          NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
+          NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+          FREE_DAILY_LIMIT: ${{ vars.FREE_DAILY_LIMIT || '3' }}
           GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
           GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
           GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
