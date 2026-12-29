@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://coach2h-desk.netlify.app/sitemap.xml

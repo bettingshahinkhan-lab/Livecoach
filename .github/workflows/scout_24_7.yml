@@ -1,0 +1,220 @@
+name: 2nd Half Coach — 24/7 Live Desk (Dual-Channel + Mini-App)
+
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Run mode (preview, pin_post, test, demo, scout, stats, daily, sync)'
+        required: true
+        default: 'preview'
+        type: choice
+        options:
+          - preview
+          - pin_post
+          - test
+          - demo
+          - scout
+          - stats
+          - daily
+          - sync
+
+permissions:
+  contents: write
+
+concurrency:
+  group: head-coach-scout-v42-state
+  cancel-in-progress: false
+
+jobs:
+  scout-24-7:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Checkout Core Vault
+        uses: actions/checkout@v4
+        with:
+          repository: bettingshahinkhan-lab/coach-core-vault
+          token: ${{ secrets.CORE_VAULT_TOKEN }}
+          path: _vault
+
+      - name: Load Core Runtime Files & Private State
+        run: |
+          mkdir -p data public_site _vault/state
+          cp _vault/*.py ./
+          if [ -f _vault/live_backtest_dataset.csv ]; then
+            cp _vault/live_backtest_dataset.csv data/live_backtest_dataset.csv
+          fi
+          # Vault state is the authoritative source of truth.
+          # On the very first migration tick, any file not yet in _vault/state/
+          # automatically falls back to existing data/ so zero live/pending data is lost.
+          for f in _vault/state/*.json; do
+            [ -e "$f" ] || continue
+            cp "$f" "data/$(basename "$f")"
+          done
+
+      - name: Setup Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Dependencies
+        run: pip install -r requirements.txt
+
+      - name: Ensure Data Files Exist
+        run: |
+          mkdir -p data public_site
+          [ -f data/daily_odds_cache.json ] || echo '{"date": "", "leagues": {}, "fetched_leagues_today": []}' > data/daily_odds_cache.json
+          [ -f data/pending_matches.json ] || echo '{"pending": {}}' > data/pending_matches.json
+          [ -f data/sent_alerts.json ] || echo '{"sent": {}}' > data/sent_alerts.json
+          [ -f data/settled_history.json ] || echo '{"settled": []}' > data/settled_history.json
+          [ -f data/daily_report_state.json ] || echo '{"last_reported_irst_date": ""}' > data/daily_report_state.json
+          [ -f data/bot_updates_state.json ] || echo '{"last_update_id": 0, "webhook_cleared": false, "reminded_users": {}}' > data/bot_updates_state.json
+          [ -f data/channel_publish_state.json ] || echo '{"free_daily_counts": {}, "published_ht": {}, "settled_ft": {}}' > data/channel_publish_state.json
+          if [ -f data/growth_publish_state.json ]; then
+            sha256sum data/growth_publish_state.json | awk '{print $1}' > /tmp/gps_before.sha
+          else
+            echo "" > /tmp/gps_before.sha
+          fi
+
+      - name: Run 2nd Half Coach Live Desk & Public Mini-App Export
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          FREE_CHANNEL_ID: ${{ secrets.FREE_CHANNEL_ID }}
+          VIP_CHANNEL_ID: ${{ secrets.VIP_CHANNEL_ID }}
+          NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
+          NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+          FREE_DAILY_LIMIT: ${{ vars.FREE_DAILY_LIMIT || '3' }}
+          MINI_APP_URL: ${{ vars.MINI_APP_URL || '' }}
+          VIP_PAY_URL: ${{ vars.VIP_PAY_URL || '' }}
+          ALERT_LEVEL: ${{ vars.ALERT_LEVEL || 'all' }}
+          FT_NOTIFY_LEVEL: ${{ vars.FT_NOTIFY_LEVEL || 'all_confirmed' }}
+        run: |
+          MODE="${{ github.event.inputs.mode || 'scout' }}"
+          echo "Running scout_agent.py --mode $MODE"
+          set +e
+          python scout_agent.py --mode "$MODE" > /tmp/scout_run.log 2>&1
+          SCOUT_RC=$?
+          set -e
+          # Print ONLY safe non-sensitive status lines to public Actions logs
+          # (hides live match names, VIP tiers, odds, InvSum, Pressure, and block rules)
+          grep -E '^\[(SCOUT|IDLE EXIT|DAILY 24H|SYNC DONE|TEST MODE|STATS MODE|PREVIEW|DEMO MODE|7G CLEANUP)' /tmp/scout_run.log || true
+          if [ "$SCOUT_RC" -ne 0 ]; then
+            echo "ERROR: scout_agent exited with code $SCOUT_RC"
+            grep -E '(Error|Exception):' /tmp/scout_run.log | tail -n 5 || true
+            rm -f /tmp/scout_run.log
+            exit "$SCOUT_RC"
+          fi
+          rm -f /tmp/scout_run.log
+
+          if [ -f export_public_stats.py ]; then
+            python export_public_stats.py || true
+          fi
+
+      - name: Run Telegram Menu, VIP Reminders & YouTube Thumbnail Gate
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
+          YT_PRIVACY: ${{ vars.YT_PRIVACY || 'public' }}
+          VIP_PAY_URL: ${{ vars.VIP_PAY_URL || '' }}
+          MINI_APP_URL: ${{ vars.MINI_APP_URL || '' }}
+        run: |
+          if [ -f telegram_menu.py ]; then
+            set +e
+            python telegram_menu.py > /tmp/menu_run.log 2>&1
+            MENU_RC=$?
+            set -e
+            echo "[TELEGRAM MENU] Completed (exit=$MENU_RC)"
+            if [ "$MENU_RC" -ne 0 ]; then
+              grep -E '(Error|Exception):' /tmp/menu_run.log | tail -n 3 || true
+            fi
+            rm -f /tmp/menu_run.log
+            exit "$MENU_RC"
+          fi
+
+      - name: Sync Private Vault (Dataset + All Sensitive State)
+        run: |
+          mkdir -p _vault/state
+          if [ -f data/live_backtest_dataset.csv ]; then
+            cp data/live_backtest_dataset.csv _vault/live_backtest_dataset.csv
+          fi
+
+          # Sync all private JSON state files to _vault/state/
+          # For shared growth_publish_state.json, only overwrite if missing in vault or actually changed this tick
+          GPS_BEFORE=$(cat /tmp/gps_before.sha 2>/dev/null || true)
+          GPS_AFTER=""
+          if [ -f data/growth_publish_state.json ]; then
+            GPS_AFTER=$(sha256sum data/growth_publish_state.json | awk '{print $1}')
+          fi
+
+          for f in data/*.json; do
+            [ -e "$f" ] || continue
+            base=$(basename "$f")
+            if [ "$base" = "growth_publish_state.json" ]; then
+              if [ ! -f "_vault/state/$base" ] || [ "$GPS_AFTER" != "$GPS_BEFORE" ]; then
+                cp "$f" "_vault/state/$base"
+              fi
+            else
+              cp "$f" "_vault/state/$base"
+            fi
+          done
+
+          cd _vault
+          git config user.name "2nd Half Coach Desk"
+          git config user.email "desk@coach2h.local"
+          [ -f live_backtest_dataset.csv ] && git add live_backtest_dataset.csv
+          git add state/
+          if ! git diff --cached --quiet; then
+            git commit -m "vault: sync live desk state & dataset"
+            PUSHED=0
+            for i in 1 2 3; do
+              if git pull --rebase --autostash && git push; then
+                PUSHED=1
+                break
+              fi
+              sleep 3
+            done
+            if [ "$PUSHED" -ne 1 ]; then
+              echo "ERROR: Failed to push private vault state after 3 attempts."
+              exit 1
+            fi
+          fi
+
+      - name: Clean Runtime Workspace
+        if: always()
+        run: |
+          rm -rf _vault /tmp/gps_before.sha /tmp/scout_run.log /tmp/menu_run.log
+          for f in ./*.py; do
+            [ -e "$f" ] || continue
+            if git ls-files --error-unmatch "$f" >/dev/null 2>&1; then
+              git checkout -- "$f"
+            else
+              rm -f "$f"
+            fi
+          done
+          rm -rf data
+
+      - name: Persist Public Stats Only
+        run: |
+          git config user.name "2nd Half Coach Desk"
+          git config user.email "desk@coach2h.local"
+          # Guarantee zero private data/ files remain tracked in public Livecoach repo
+          git rm -rf --ignore-unmatch data >/dev/null 2>&1 || true
+          [ -f public_site/live_stats.json ] && git add public_site/live_stats.json
+          if ! git diff --cached --quiet; then
+            git commit -m "stats: sync public live stats"
+            for i in 1 2 3; do
+              if git pull --rebase --autostash && git push; then
+                break
+              fi
+              sleep 3
+            done
+          fi
